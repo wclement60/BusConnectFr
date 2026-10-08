@@ -1,0 +1,50 @@
+[
+  {
+    "path": "src/components/interactive-map/VehicleTimeline.tsx",
+    "sha256": "413986883606d919e6f89b291c0e588b1284ed7f84efd6724504ec3d8b4f5d66"
+  },
+  {
+    "path": "src/lib/interactiveMap/journeyDistance.ts",
+    "sha256": "7fd28dca74c607c85f63dee6770afe442c992017fae1f604b4c992316cecac72"
+  },
+  {
+    "path": "src/lib/interactiveMap/journeyPresentation.ts",
+    "sha256": "be1eb20e9a8014815156abba7c68a55e215c5ff56c9a236223daf321d2bc5e84"
+  },
+  {
+    "path": "src/lib/interactiveMap/journeyProgress.ts",
+    "sha256": "04d337a803d6a9b356f079149320eb3e074aaed57acb448d026c3e98fcde37af"
+  },
+  {
+    "path": "src/lib/interactiveMap/realtime.ts",
+    "sha256": "8b5aaa23ea2e969ce9c32832fe242128a4177c8f4e77dc5c489f900aac710c0c"
+  },
+  {
+    "path": "src/lib/interactiveMap/types.ts",
+    "sha256": "f5980b52770ede8bac77ccd4c5817154717dc0a757e0c7f9483395d492ae04e6"
+  },
+  {
+    "path": "tests/fixtures/axo-stop-progress-samples.json",
+    "sha256": "8240e01152ee0d964dc3d1c98aa2f93e1452e41f2705f8ecb30341e226bb34e9"
+  },
+  {
+    "path": "tests/interactive-map-continuous-client.test.cjs",
+    "sha256": "7597949759c9a54d3e1ca461d9ac492a80ed1ea8071e30bd6b4cb15fd30bb1e3"
+  },
+  {
+    "path": "tests/interactive-map-journey-distance.test.cjs",
+    "sha256": "ecec061e94d606d5789dc587b5dafe371f2fdb98493b5de0166ca69e6ee3d73f"
+  },
+  {
+    "path": "tests/interactive-map-journey-presentation.test.cjs",
+    "sha256": "e11d1b7be19a88d218300a25889d08e82a791feffadde3aa206b98ada2a51b51"
+  },
+  {
+    "path": "tests/interactive-map-journey-progress.test.cjs",
+    "sha256": "dc7ce70ec1e4b342c5ff3be94672e1a75e026168d60ff1af7802bb066d9d9822"
+  },
+  {
+    "path": "tests/interactive-map-realtime.test.cjs",
+    "sha256": "240c0256f56a90435a68d859356b653c5505391196772ded43b37a22d3965eaf"
+  }
+]

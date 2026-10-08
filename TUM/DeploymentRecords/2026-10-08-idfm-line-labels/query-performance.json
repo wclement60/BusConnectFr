@@ -1,0 +1,61 @@
+{
+  "checkedAt": "2026-10-07T23:14:41.911Z",
+  "networkId": "IDFM",
+  "version": "c0d98d36fae57165933c5fd7b82ffa9ddb76eccca5dc00d4995773f64b192dd0",
+  "method": "Exact final helper, immutable published SQLite readOnly; process timeout15s, heap128MiB, SQLite cache8MiB; OS cache not flushed",
+  "helperSha256": "406261ef866aff28dadbb347e2b34eeb6371acb787b064c85c16f5b4008dfe61",
+  "pages": [
+    {
+      "offset": 0,
+      "rows": 1000,
+      "enriched": 987,
+      "milliseconds": 1473,
+      "jsonBytes": 314062,
+      "rss": 67985408
+    },
+    {
+      "offset": 1000,
+      "rows": 1000,
+      "enriched": 872,
+      "milliseconds": 1884,
+      "jsonBytes": 299492,
+      "rss": 83111936
+    },
+    {
+      "offset": 2000,
+      "rows": 26,
+      "enriched": 24,
+      "milliseconds": 438,
+      "jsonBytes": 7515,
+      "rss": 83111936
+    }
+  ],
+  "samples": [
+    {
+      "route_id": "IDFM:C01371",
+      "route_short_name": "1",
+      "route_long_name": "1",
+      "route_display_name": "Château de Vincennes ↔ La Défense"
+    },
+    {
+      "route_id": "IDFM:C01372",
+      "route_short_name": "2",
+      "route_long_name": "2",
+      "route_display_name": "Barbès - Rochechouart / Nation / Porte Dauphine / Père Lachaise"
+    },
+    {
+      "route_id": "IDFM:C01680",
+      "route_short_name": "35",
+      "route_long_name": "35",
+      "route_display_name": "Gare du Nord ↔ Mairie d'Aubervilliers"
+    },
+    {
+      "route_id": "IDFM:C01742",
+      "route_short_name": "A",
+      "route_long_name": "A",
+      "route_display_name": "Boissy-Saint-Léger / Bussy-Saint-Georges / Cergy le Haut / La Défense / La Varenne - Chennevières / Le Vésinet - Le Pecq / Marne-la-Vallée - Chessy / Nanterre - Préfecture / Poissy / Rueil-Malmaison / Saint-Germain-en-Laye / Sartrouville / Torcy"
+    }
+  ],
+  "singleRERMilliseconds": 472,
+  "singleRERMatchesCatalogue": true
+}

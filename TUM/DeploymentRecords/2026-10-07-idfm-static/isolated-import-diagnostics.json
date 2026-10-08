@@ -1,0 +1,181 @@
+{
+  "checkedAt": "2026-10-07T16:06:00Z",
+  "networkId": "IDFM",
+  "published": false,
+  "firstAttempt": {
+    "unit": "busconnect-idfm-validation-20261007.service",
+    "outcome": "failed",
+    "exitCode": 1,
+    "failureUTC": "2026-10-07T15:53:04Z",
+    "specificCause": "unavailable: previous CLI emitted only generic failure",
+    "memoryPeakBytes": 805306368,
+    "oomKernelLogEntries": 0,
+    "artifacts": "No report or snapshot; staging cleaned; metadata SQLite only"
+  },
+  "secondAttempt": {
+    "unit": "busconnect-idfm-validation-20261007-v2.service",
+    "candidate": "20261007-idfm-candidate-v2",
+    "output": "/var/tmp/busconnect-idfm-validation-20261007-v2",
+    "outcome": "failed",
+    "exitCode": 1,
+    "validationStartedUTC": "2026-10-07T16:04:52Z",
+    "failureUTC": "2026-10-07T16:05:29Z",
+    "diagnosticCode": "gtfs_missing_endpoint_time",
+    "meaning": "At least one first/last stop occurrence is missing arrival_time or departure_time; no data was fabricated or published.",
+    "parsedSupportedCsvBytes": 1248436063,
+    "cpuSeconds": 386.635,
+    "memoryMaxBytes": 805306368,
+    "memoryPeakBytes": 805306368,
+    "heapMiB": 512,
+    "cpuQuotaPercent": 100,
+    "nice": 10,
+    "sqliteTemporaryStorage": "FILE",
+    "snapshotLimitBytes": 3221225472,
+    "lastObservedOOMEvents": {
+      "oom": 0,
+      "oom_kill": 0,
+      "oom_group_kill": 0
+    },
+    "oomKernelLogEntries": 0
+  },
+  "availabilityReadings": [
+    {
+      "phase": "parsing",
+      "health": {
+        "status": 200,
+        "seconds": 0.074162
+      },
+      "STAR_routes_limit1": {
+        "status": 200,
+        "seconds": 0.099206
+      }
+    },
+    {
+      "phase": "after_validation_failure",
+      "health": {
+        "status": 200,
+        "seconds": 0.068875
+      },
+      "STAR_routes_limit1": {
+        "status": 200,
+        "seconds": 0.07647
+      }
+    }
+  ],
+  "tests": {
+    "server": {
+      "passed": 251,
+      "failed": 0
+    },
+    "iosPositions": {
+      "Europe/Paris": 31,
+      "America/Los_Angeles": 31
+    }
+  },
+  "remaining": "Production activation intentionally pending cache materialization and retention safeguards plus real itinerary validation; five-mode identity/calendar/stop/event checks succeeded.",
+  "thirdAttempt": {
+    "schemaVersion": 1,
+    "mode": "isolated",
+    "published": false,
+    "elapsedSeconds": 531.6,
+    "networkId": "IDFM",
+    "version": "c0d98d36fae57165933c5fd7b82ffa9ddb76eccca5dc00d4995773f64b192dd0",
+    "generatedAt": "2026-10-07T16:26:52.629Z",
+    "counts": {
+      "agency": 63,
+      "routes": 2026,
+      "stops": 53445,
+      "trips": 557448,
+      "stop_times": 12382509,
+      "calendar": 1092,
+      "calendar_dates": 2914,
+      "shapes": 3476662
+    },
+    "timezone": "Europe/Paris",
+    "importPolicy": "idfm-flex-windows-v1",
+    "excludedServices": {
+      "reason": "flex_reservation_windows_unsupported",
+      "trips": 14,
+      "stopTimes": 1444,
+      "transfers": 0,
+      "samples": [
+        {
+          "trip_id": "IDFM:stif:local-258842-C02749-1",
+          "route_id": "IDFM:C02749"
+        },
+        {
+          "trip_id": "IDFM:stif:local-258842-C02749-2",
+          "route_id": "IDFM:C02749"
+        },
+        {
+          "trip_id": "IDFM:stif:local-258842-C02749-4",
+          "route_id": "IDFM:C02749"
+        },
+        {
+          "trip_id": "IDFM:stif:local-258842-C02749-5",
+          "route_id": "IDFM:C02749"
+        },
+        {
+          "trip_id": "IDFM:stif:local-258842-C02749-6",
+          "route_id": "IDFM:C02749"
+        },
+        {
+          "trip_id": "IDFM:stif:local-258842-C02749-6-2026-10-25",
+          "route_id": "IDFM:C02749"
+        },
+        {
+          "trip_id": "IDFM:stif:local-258842-C02749-7",
+          "route_id": "IDFM:C02749"
+        },
+        {
+          "trip_id": "IDFM:stif:local-258842-C02749-7-2026-10-25",
+          "route_id": "IDFM:C02749"
+        },
+        {
+          "trip_id": "IDFM:stif:local-263296-C02641-45373",
+          "route_id": "IDFM:C02641"
+        },
+        {
+          "trip_id": "IDFM:stif:local-263296-C02641-45374",
+          "route_id": "IDFM:C02641"
+        },
+        {
+          "trip_id": "IDFM:stif:local-263296-C02641-45375",
+          "route_id": "IDFM:C02641"
+        },
+        {
+          "trip_id": "IDFM:stif:local-263296-C02641-45376",
+          "route_id": "IDFM:C02641"
+        },
+        {
+          "trip_id": "IDFM:stif:local-263296-C02641-45377",
+          "route_id": "IDFM:C02641"
+        },
+        {
+          "trip_id": "IDFM:stif:local-263296-C02641-45378",
+          "route_id": "IDFM:C02641"
+        }
+      ],
+      "samplesTruncated": false,
+      "auditTables": [
+        "excluded_flex_trips",
+        "excluded_flex_stop_times",
+        "excluded_flex_windows",
+        "excluded_flex_transfers"
+      ]
+    },
+    "serviceStart": "20261004",
+    "serviceEnd": "20261105",
+    "snapshot": {
+      "bytes": 2959417344,
+      "sha256": "188b9e10c7ba07b43c1264eca6098fed655bfe220f8a1d8b855008ebb7f60d7c"
+    },
+    "unit": "busconnect-idfm-validation-20261007-v3.service",
+    "outcome": "succeeded",
+    "completedAt": "2026-10-07T16:27:27Z",
+    "cpuSeconds": 452.3,
+    "memoryPeakBytes": 805306368,
+    "oomEvents": 0,
+    "freeMiBAfter": 18469
+  }
+}

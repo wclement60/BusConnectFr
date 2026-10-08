@@ -1,0 +1,17 @@
+{
+  "name": "bus-data-pipeline",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Telecharge le GTFS bus (PAN), genere les horaires par arret et les pousse vers Supabase Storage.",
+  "scripts": {
+    "build": "node build.js",
+    "upload": "node upload.js",
+    "verify": "node verify.js",
+    "daily": "node build.js && node upload.js",
+    "all": "node build.js && node upload.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.39.3",
+    "adm-zip": "^0.5.17"
+  }
+}

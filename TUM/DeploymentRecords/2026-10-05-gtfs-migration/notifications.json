@@ -1,0 +1,87 @@
+{
+  "verifiedAt": "2026-10-05T14:00:55.157Z",
+  "project": "feemilcayxlszizvedii",
+  "functions": [
+    {
+      "name": "notify-trip-cancellation",
+      "versionBefore": 49,
+      "versionAfter": 51,
+      "status": "ACTIVE",
+      "verifyJWT": true,
+      "unauthenticatedStatus": 401
+    },
+    {
+      "name": "notify-trip-delay",
+      "versionBefore": 38,
+      "versionAfter": 40,
+      "status": "ACTIVE",
+      "verifyJWT": true,
+      "unauthenticatedStatus": 401
+    },
+    {
+      "name": "notify-bus-approaching",
+      "versionBefore": 43,
+      "versionAfter": 45,
+      "status": "ACTIVE",
+      "verifyJWT": true,
+      "unauthenticatedStatus": 401
+    }
+  ],
+  "files": [
+    {
+      "path": "functions/notify-trip-cancellation/index.ts",
+      "sha256": "faf40041195f72bbb3447143064d442378d4c32e081163304057927656bb5b70"
+    },
+    {
+      "path": "functions/_shared/networkDisplayName.ts",
+      "sha256": "dea5129e76f855c82b43edfc5dac936adb0e4fe23ba38a8c06db74898ba723b3"
+    },
+    {
+      "path": "functions/_shared/gtfsNotificationContext.ts",
+      "sha256": "aa48362fe0d72eb50b16a44633c2fe601a302ae1cd3d4124b27e3af7f79b8638"
+    },
+    {
+      "path": "functions/_shared/favoriteTripRecipients.ts",
+      "sha256": "924ff7ce4b79b1a1751d6631c7bedd9f922f5f8d7c51047fa3cfdfbd0acda748"
+    },
+    {
+      "path": "functions/_shared/pushDelivery.ts",
+      "sha256": "07f050668fdef25fbb10878ed760a7f056172360e722bde791a2cc9a78fb08bf"
+    },
+    {
+      "path": "functions/_shared/tripNotificationEvents.ts",
+      "sha256": "88b6030c36a127ac3f39ce6568c6aa7ab7e8321d30fca7cae1e37e6a3398fb7f"
+    },
+    {
+      "path": "functions/notify-trip-delay/index.ts",
+      "sha256": "f99fad6af6195dd291855d93d03929fd0709e3763aedd3e4ed09f63536a5d8d7"
+    },
+    {
+      "path": "functions/_shared/tripDelayContext.ts",
+      "sha256": "dc51ae4abac3c3a13a67f13e8966027e6be6a58229195480458f086461df3783"
+    },
+    {
+      "path": "functions/notify-bus-approaching/index.ts",
+      "sha256": "021d60ffd9cb28de84c448ca490e6b48f18207b79e4f819a4fa7a1010d4e0cd0"
+    },
+    {
+      "path": "functions/_shared/gtfsFavoriteCandidates.ts",
+      "sha256": "0554f7b9e5820db8c4a4fb0aef37c5477e2d7bb45f4ca00aa5c20b135af95765"
+    },
+    {
+      "path": "functions/_shared/favoriteTripAlerts.ts",
+      "sha256": "0d1b25d7e4b3378f2fb4d4099178394d630e0e0e216957f8910c6d72283de560"
+    },
+    {
+      "path": "functions/_shared/favoriteTripAuthorization.ts",
+      "sha256": "40b7188b21eba8504856afd9af16c910b3165a930b166c569b7d7de280c80235"
+    },
+    {
+      "path": "functions/_shared/favoriteTripSources.ts",
+      "sha256": "e64f3437f6bb1834d90fd4f69854f82a24e4f4f94ffd842de692403a28f23057"
+    }
+  ],
+  "temporarySecretRemoved": true,
+  "manualNotificationInvocations": 0,
+  "localTests": 49
+}

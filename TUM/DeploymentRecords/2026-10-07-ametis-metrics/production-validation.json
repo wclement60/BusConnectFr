@@ -1,0 +1,76 @@
+{
+  "host": "https://www.busconnect.fr",
+  "verifiedAt": "2026-10-07T15:05:35.432Z",
+  "proofs": [
+    {
+      "network": "KEOL",
+      "line": "N3",
+      "vehicle": "731",
+      "journeyId": "2-N3-2-B-163300",
+      "status": "ready",
+      "recordedAt": "2026-10-07T15:05:23.000Z",
+      "scheduledStops": 27,
+      "realtimeStops": 27,
+      "elapsedMs": 341,
+      "examples": [
+        {
+          "name": "Cité Providence",
+          "scheduled": "2026-10-07T15:06:00.000Z",
+          "expected": "2026-10-07T15:06:00.000Z"
+        },
+        {
+          "name": "Charassain",
+          "scheduled": "2026-10-07T15:08:00.000Z",
+          "expected": "2026-10-07T15:07:59.000Z"
+        }
+      ]
+    },
+    {
+      "network": "KEOL",
+      "line": "7",
+      "vehicle": "135",
+      "journeyId": "2-7-11-B-161701",
+      "status": "ready",
+      "recordedAt": "2026-10-07T15:05:23.000Z",
+      "scheduledStops": 53,
+      "realtimeStops": 45,
+      "elapsedMs": 217,
+      "examples": [
+        {
+          "name": "Clos de l'Avre",
+          "scheduled": "2026-10-07T15:05:27.000Z",
+          "expected": "2026-10-07T15:05:58.000Z"
+        },
+        {
+          "name": "Terrière",
+          "scheduled": "2026-10-07T15:06:50.000Z",
+          "expected": "2026-10-07T15:07:22.000Z"
+        }
+      ]
+    },
+    {
+      "network": "STAR",
+      "line": "C1",
+      "vehicle": "602",
+      "journeyId": "6_MERCREDI-17818881",
+      "sourceVersion": "6db36f2cf1463554b3d8598aee2be75735e8ff52c6cb9a26b74e43281788f71c",
+      "status": "ready",
+      "recordedAt": "2026-10-07T15:05:30.000Z",
+      "scheduledStops": 41,
+      "realtimeStops": 41,
+      "elapsedMs": 524,
+      "examples": [
+        {
+          "name": "Gares",
+          "scheduled": "2026-10-07T15:12:00.000Z",
+          "expected": "2026-10-07T15:09:26.000Z"
+        },
+        {
+          "name": "Laënnec",
+          "scheduled": "2026-10-07T15:14:05.000Z",
+          "expected": "2026-10-07T15:11:26.000Z"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,262 @@
+{
+  "sourceURL": "http://gtfsidfm.clarifygdps.com/gtfs-rt-trips-idfm",
+  "capturedAt": "2026-09-28T11:39:04.952611Z",
+  "description": "Three unchanged event timestamps per mode from the public aggregate. Aimed clocks are present only when that protobuf event explicitly publishes delay. Collection dates reproduce the bounded proxy contract; no vehicle observation is fabricated.",
+  "cases": [
+    {
+      "mode": "bus",
+      "routeId": "IDFM:C01680",
+      "envelope": {
+        "source": "idfm-gtfs",
+        "fetchedAt": "2026-09-28T11:39:05Z",
+        "feedTimestamp": "2026-09-28T11:38:07Z",
+        "expiresAt": "2026-09-28T11:40:05Z",
+        "calls": [
+          {
+            "id": "gtfs:IDFM:RCPLAINESAINTDENIS:50163912|2026-09-28|STIF:StopPoint:Q:22843:|4",
+            "journeyRef": "gtfs:IDFM:RCPLAINESAINTDENIS:50163912",
+            "lineRef": "STIF:Line::C01680:",
+            "stopRef": "STIF:StopPoint:Q:22843:",
+            "serviceDay": "2026-09-28",
+            "monitored": true,
+            "isCancelled": false,
+            "order": 4,
+            "directionRef": 1,
+            "expectedArrival": "2026-09-28T11:40:46Z",
+            "expectedDeparture": "2026-09-28T11:40:46Z"
+          },
+          {
+            "id": "gtfs:IDFM:RCPLAINESAINTDENIS:50163912|2026-09-28|STIF:StopPoint:Q:8454:|5",
+            "journeyRef": "gtfs:IDFM:RCPLAINESAINTDENIS:50163912",
+            "lineRef": "STIF:Line::C01680:",
+            "stopRef": "STIF:StopPoint:Q:8454:",
+            "serviceDay": "2026-09-28",
+            "monitored": true,
+            "isCancelled": false,
+            "order": 5,
+            "directionRef": 1,
+            "expectedArrival": "2026-09-28T11:42:46Z",
+            "expectedDeparture": "2026-09-28T11:42:46Z"
+          },
+          {
+            "id": "gtfs:IDFM:RCPLAINESAINTDENIS:50163912|2026-09-28|STIF:StopPoint:Q:22837:|6",
+            "journeyRef": "gtfs:IDFM:RCPLAINESAINTDENIS:50163912",
+            "lineRef": "STIF:Line::C01680:",
+            "stopRef": "STIF:StopPoint:Q:22837:",
+            "serviceDay": "2026-09-28",
+            "monitored": true,
+            "isCancelled": false,
+            "order": 6,
+            "directionRef": 1,
+            "expectedArrival": "2026-09-28T11:45:46Z",
+            "expectedDeparture": "2026-09-28T11:45:46Z"
+          }
+        ]
+      }
+    },
+    {
+      "mode": "metro",
+      "routeId": "IDFM:C01372",
+      "envelope": {
+        "source": "idfm-gtfs",
+        "fetchedAt": "2026-09-28T11:39:05Z",
+        "feedTimestamp": "2026-09-28T11:38:07Z",
+        "expiresAt": "2026-09-28T11:40:05Z",
+        "calls": [
+          {
+            "id": "gtfs:IDFM:RATP:COU_RATP_02JOCAMELIA4_2026_Daup06Nat213-14|2026-09-28|STIF:StopPoint:Q:22124:|2",
+            "journeyRef": "gtfs:IDFM:RATP:COU_RATP_02JOCAMELIA4_2026_Daup06Nat213-14",
+            "lineRef": "STIF:Line::C01372:",
+            "stopRef": "STIF:StopPoint:Q:22124:",
+            "serviceDay": "2026-09-28",
+            "monitored": true,
+            "isCancelled": false,
+            "order": 2,
+            "directionRef": 1,
+            "expectedArrival": "2026-09-28T11:41:39Z",
+            "expectedDeparture": "2026-09-28T11:41:52Z"
+          },
+          {
+            "id": "gtfs:IDFM:RATP:COU_RATP_02JOCAMELIA4_2026_Daup06Nat213-14|2026-09-28|STIF:StopPoint:Q:463117:|3",
+            "journeyRef": "gtfs:IDFM:RATP:COU_RATP_02JOCAMELIA4_2026_Daup06Nat213-14",
+            "lineRef": "STIF:Line::C01372:",
+            "stopRef": "STIF:StopPoint:Q:463117:",
+            "serviceDay": "2026-09-28",
+            "monitored": true,
+            "isCancelled": false,
+            "order": 3,
+            "directionRef": 1,
+            "expectedArrival": "2026-09-28T11:42:49Z",
+            "expectedDeparture": "2026-09-28T11:43:03Z"
+          },
+          {
+            "id": "gtfs:IDFM:RATP:COU_RATP_02JOCAMELIA4_2026_Daup06Nat213-14|2026-09-28|STIF:StopPoint:Q:22113:|4",
+            "journeyRef": "gtfs:IDFM:RATP:COU_RATP_02JOCAMELIA4_2026_Daup06Nat213-14",
+            "lineRef": "STIF:Line::C01372:",
+            "stopRef": "STIF:StopPoint:Q:22113:",
+            "serviceDay": "2026-09-28",
+            "monitored": true,
+            "isCancelled": false,
+            "order": 4,
+            "directionRef": 1,
+            "expectedArrival": "2026-09-28T11:43:55Z",
+            "expectedDeparture": "2026-09-28T11:44:09Z"
+          }
+        ]
+      }
+    },
+    {
+      "mode": "rer",
+      "routeId": "IDFM:C01742",
+      "envelope": {
+        "source": "idfm-gtfs",
+        "fetchedAt": "2026-09-28T11:39:05Z",
+        "feedTimestamp": "2026-09-28T11:38:07Z",
+        "expiresAt": "2026-09-28T11:40:05Z",
+        "calls": [
+          {
+            "id": "gtfs:IDFM:TN:SNCF:6fb8385f-1f4b-4667-9a7a-f36292721e9b|2026-09-28|STIF:StopArea:SP:43101:|18",
+            "journeyRef": "gtfs:IDFM:TN:SNCF:6fb8385f-1f4b-4667-9a7a-f36292721e9b",
+            "lineRef": "STIF:Line::C01742:",
+            "stopRef": "STIF:StopArea:SP:43101:",
+            "serviceDay": "2026-09-28",
+            "monitored": true,
+            "isCancelled": false,
+            "order": 18,
+            "directionRef": 0,
+            "expectedArrival": "2026-09-28T11:41:24Z",
+            "expectedDeparture": "2026-09-28T11:41:49Z"
+          },
+          {
+            "id": "gtfs:IDFM:TN:SNCF:6fb8385f-1f4b-4667-9a7a-f36292721e9b|2026-09-28|STIF:StopArea:SP:474082:|19",
+            "journeyRef": "gtfs:IDFM:TN:SNCF:6fb8385f-1f4b-4667-9a7a-f36292721e9b",
+            "lineRef": "STIF:Line::C01742:",
+            "stopRef": "STIF:StopArea:SP:474082:",
+            "serviceDay": "2026-09-28",
+            "monitored": true,
+            "isCancelled": false,
+            "order": 19,
+            "directionRef": 0,
+            "expectedArrival": "2026-09-28T11:43:52Z",
+            "expectedDeparture": "2026-09-28T11:44:27Z"
+          },
+          {
+            "id": "gtfs:IDFM:TN:SNCF:6fb8385f-1f4b-4667-9a7a-f36292721e9b|2026-09-28|STIF:StopArea:SP:58937:|20",
+            "journeyRef": "gtfs:IDFM:TN:SNCF:6fb8385f-1f4b-4667-9a7a-f36292721e9b",
+            "lineRef": "STIF:Line::C01742:",
+            "stopRef": "STIF:StopArea:SP:58937:",
+            "serviceDay": "2026-09-28",
+            "monitored": true,
+            "isCancelled": false,
+            "order": 20,
+            "directionRef": 0,
+            "expectedArrival": "2026-09-28T11:46:42Z",
+            "expectedDeparture": "2026-09-28T11:47:12Z"
+          }
+        ]
+      }
+    },
+    {
+      "mode": "train",
+      "routeId": "IDFM:C01737",
+      "envelope": {
+        "source": "idfm-gtfs",
+        "fetchedAt": "2026-09-28T11:39:05Z",
+        "feedTimestamp": "2026-09-28T11:38:07Z",
+        "expiresAt": "2026-09-28T11:40:05Z",
+        "calls": [
+          {
+            "id": "gtfs:IDFM:TN:SNCF:4b58708b-ed28-425f-a58e-006b7bdce93c|2026-09-28|STIF:StopArea:SP:47918:|10",
+            "journeyRef": "gtfs:IDFM:TN:SNCF:4b58708b-ed28-425f-a58e-006b7bdce93c",
+            "lineRef": "STIF:Line::C01737:",
+            "stopRef": "STIF:StopArea:SP:47918:",
+            "serviceDay": "2026-09-28",
+            "monitored": true,
+            "isCancelled": false,
+            "order": 10,
+            "directionRef": 0,
+            "expectedArrival": "2026-09-28T11:40:22Z",
+            "expectedDeparture": "2026-09-28T11:41:02Z"
+          },
+          {
+            "id": "gtfs:IDFM:TN:SNCF:4b58708b-ed28-425f-a58e-006b7bdce93c|2026-09-28|STIF:StopArea:SP:47591:|11",
+            "journeyRef": "gtfs:IDFM:TN:SNCF:4b58708b-ed28-425f-a58e-006b7bdce93c",
+            "lineRef": "STIF:Line::C01737:",
+            "stopRef": "STIF:StopArea:SP:47591:",
+            "serviceDay": "2026-09-28",
+            "monitored": true,
+            "isCancelled": false,
+            "order": 11,
+            "directionRef": 0,
+            "expectedArrival": "2026-09-28T11:43:32Z",
+            "expectedDeparture": "2026-09-28T11:44:12Z"
+          },
+          {
+            "id": "gtfs:IDFM:TN:SNCF:4b58708b-ed28-425f-a58e-006b7bdce93c|2026-09-28|STIF:StopArea:SP:47595:|12",
+            "journeyRef": "gtfs:IDFM:TN:SNCF:4b58708b-ed28-425f-a58e-006b7bdce93c",
+            "lineRef": "STIF:Line::C01737:",
+            "stopRef": "STIF:StopArea:SP:47595:",
+            "serviceDay": "2026-09-28",
+            "monitored": true,
+            "isCancelled": false,
+            "order": 12,
+            "directionRef": 0,
+            "expectedArrival": "2026-09-28T11:45:42Z",
+            "expectedDeparture": "2026-09-28T11:46:22Z"
+          }
+        ]
+      }
+    },
+    {
+      "mode": "tram",
+      "routeId": "IDFM:C01389",
+      "envelope": {
+        "source": "idfm-gtfs",
+        "fetchedAt": "2026-09-28T11:39:05Z",
+        "feedTimestamp": "2026-09-28T11:38:07Z",
+        "expiresAt": "2026-09-28T11:40:05Z",
+        "calls": [
+          {
+            "id": "gtfs:IDFM:RATP:COU_RATP_011LAJ01L-Ma-Me-J14T012026_254_545818844|2026-09-28|STIF:StopPoint:Q:22264:|3",
+            "journeyRef": "gtfs:IDFM:RATP:COU_RATP_011LAJ01L-Ma-Me-J14T012026_254_545818844",
+            "lineRef": "STIF:Line::C01389:",
+            "stopRef": "STIF:StopPoint:Q:22264:",
+            "serviceDay": "2026-09-28",
+            "monitored": true,
+            "isCancelled": false,
+            "order": 3,
+            "directionRef": 1,
+            "expectedArrival": "2026-09-28T11:42:00Z",
+            "expectedDeparture": "2026-09-28T11:42:00Z"
+          },
+          {
+            "id": "gtfs:IDFM:RATP:COU_RATP_011LAJ01L-Ma-Me-J14T012026_254_545818844|2026-09-28|STIF:StopPoint:Q:22257:|4",
+            "journeyRef": "gtfs:IDFM:RATP:COU_RATP_011LAJ01L-Ma-Me-J14T012026_254_545818844",
+            "lineRef": "STIF:Line::C01389:",
+            "stopRef": "STIF:StopPoint:Q:22257:",
+            "serviceDay": "2026-09-28",
+            "monitored": true,
+            "isCancelled": false,
+            "order": 4,
+            "directionRef": 1,
+            "expectedArrival": "2026-09-28T11:44:26Z",
+            "expectedDeparture": "2026-09-28T11:44:26Z"
+          },
+          {
+            "id": "gtfs:IDFM:RATP:COU_RATP_011LAJ01L-Ma-Me-J14T012026_254_545818844|2026-09-28|STIF:StopPoint:Q:22259:|5",
+            "journeyRef": "gtfs:IDFM:RATP:COU_RATP_011LAJ01L-Ma-Me-J14T012026_254_545818844",
+            "lineRef": "STIF:Line::C01389:",
+            "stopRef": "STIF:StopPoint:Q:22259:",
+            "serviceDay": "2026-09-28",
+            "monitored": true,
+            "isCancelled": false,
+            "order": 5,
+            "directionRef": 1,
+            "expectedArrival": "2026-09-28T11:46:00Z",
+            "expectedDeparture": "2026-09-28T11:46:00Z"
+          }
+        ]
+      }
+    }
+  ]
+}

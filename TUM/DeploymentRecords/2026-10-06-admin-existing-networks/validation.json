@@ -1,0 +1,77 @@
+{
+  "status": "deployed_and_verified",
+  "recordedAt": "2026-10-06T15:56:03.170953+00:00",
+  "adminUrl": "https://www.busconnect.fr/admin/gtfs-auto-update",
+  "previousDeployment": "dpl_xoGqBRhkuGnWWzEj36FR2gapA3SG",
+  "deployment": {
+    "id": "dpl_2mCBTtraSgawFf7HDSTjNCow79H8",
+    "url": "https://bus-connect-gs5zr8is5-busconnect.vercel.app",
+    "target": "production",
+    "state": "READY"
+  },
+  "source": {
+    "basis": "1198 files verified against preceding production deployment",
+    "scopedApplicationFiles": [
+      {
+        "path": "src/components/admin/GtfsServiceAdminPanel.tsx",
+        "sha256": "e11083867f45810aa876c4d58e03975f36a4a0bbce8674946c6845f886d8e129"
+      },
+      {
+        "path": "src/lib/admin/gtfsServiceServer.ts",
+        "sha256": "466c338ec66eabf7d57bb59ff19358deb6b7baf288316058c3935d05c9cefc9a"
+      },
+      {
+        "path": "src/lib/admin/gtfsExistingNetworks.ts",
+        "sha256": "2575e6ba0046c6c07887bb3e8a7a7623696556791361753909ae9caf97460ad1"
+      },
+      {
+        "path": "src/lib/admin/gtfsExistingNetworksServer.ts",
+        "sha256": "9144025e156c7a608440561f1fe90f9fa9bfe6bd4bf204d65dcd357fc9fa389c"
+      },
+      {
+        "path": "src/app/api/admin/gtfs-service/available-networks/route.ts",
+        "sha256": "8d8a3d9520fdf4623993e875973e64cba62a5bb9f7adec0c77b0e4e9f9324b74"
+      }
+    ]
+  },
+  "behaviour": {
+    "sourceTables": [
+      "agency",
+      "networks"
+    ],
+    "groupBy": "network_id exact, case-sensitive",
+    "canonicalName": "networks.network_name then agency.agency_name then network_id",
+    "noAgencyWrites": true,
+    "noAutomaticImportOrActivation": true,
+    "noExistingMetadataOverwrite": true,
+    "noVpsCodeChange": true,
+    "noIosOrAndroidCodeChange": true
+  },
+  "validation": {
+    "backendTests": 21,
+    "panelAndProgressTests": 12,
+    "typescript": "passed locally and in production build",
+    "eslint": "passed on changed application files and tests",
+    "anonymousHttpStatus": 401,
+    "privateNoStore": true,
+    "browser": {
+      "button": "Configurer un réseau existant",
+      "selectedExistingId": "ILE",
+      "prefilledName": "Ilévia",
+      "idAndNameDisabled": true,
+      "gtfsSourceEmpty": true,
+      "agenciesFilterEmpty": true,
+      "saveDisabledUntilUrlProvided": true,
+      "noConfigurationSaved": true,
+      "configuredIdsSTARandTBMNotRepeatedAsSameIds": true
+    }
+  },
+  "observedCatalogueDetails": [
+    "TRIO 3 remains visible but disabled because its ID includes a space unsupported by the GTFS engine. No ID was changed.",
+    "tbm and TBM are different existing IDs; exact identifiers are preserved rather than merged by display name or letter case."
+  ],
+  "screenshot": {
+    "path": "existing-network-picker.png",
+    "sha256": "ac69b24409958a29ab4a78471b64ea5c52e2db94bc8bfb6b14be76962dc5cc3f"
+  }
+}

@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f8fb">
+  <meta name="description" content="Consultez l’état des données de transport de BusConnect : réseaux disponibles, dernières vérifications et prochaines mises à jour des horaires.">
+  <title>État des réseaux · BusConnect</title>
+  <link rel="stylesheet" href="/status/status.css">
+  <script type="module" src="/status/status.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Aller au contenu</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="https://www.busconnect.fr" aria-label="BusConnect, site principal">
+        <img class="brand-logo" src="/status/busconnect.svg" alt="BusConnect" width="136" height="53">
+      </a>
+      <span class="header-label">État des données</span>
+      <a class="site-link" href="https://www.busconnect.fr">Découvrir BusConnect <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="main" class="page-shell">
+    <section class="hero" aria-labelledby="page-title">
+      <div>
+        <p class="eyebrow"><span class="eyebrow-mark" aria-hidden="true"></span> La transparence, à chaque trajet</p>
+        <h1 id="page-title">L’état de vos réseaux.</h1>
+        <p class="hero-description">Suivez la disponibilité des horaires et les mises à jour<br class="desktop-break"> des données utilisées dans BusConnect.</p>
+      </div>
+      <div class="refresh-area">
+        <button id="refresh-button" class="refresh-button" type="button">
+          <svg class="refresh-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M16 8a6.2 6.2 0 0 0-10.8-2L3.5 8M3.5 8V3.5M3.5 8H8M4 12a6.2 6.2 0 0 0 10.8 2l1.7-2M16.5 12v4.5M16.5 12H12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span id="refresh-label">Actualiser</span>
+        </button>
+        <p id="refreshed-at" class="refreshed-at">Première vérification en cours…</p>
+      </div>
+    </section>
+
+    <section class="overview" aria-label="Vue d’ensemble">
+      <div id="service-banner" class="service-banner tone-neutral">
+        <span id="service-symbol" class="service-symbol" aria-hidden="true">·</span>
+        <div><h2 id="service-title">Vérification de l’état des réseaux</h2><p id="service-description">Récupération des informations de mise à jour…</p></div>
+        <span class="service-label">Données de transport</span>
+      </div>
+      <div class="summary-grid">
+        <div class="summary-item"><span class="summary-label">Réseaux disponibles</span><p><strong id="available-count">—</strong><span id="network-total" class="summary-suffix"></span></p><span class="summary-note">Horaires publiés et accessibles</span></div>
+        <div class="summary-item"><span class="summary-label">Mises à jour automatiques</span><p><strong id="automatic-count">—</strong><span class="summary-suffix">réseaux</span></p><span class="summary-note">Sources vérifiées à intervalles réguliers</span></div>
+        <div class="summary-item"><span class="summary-label">Dernière vérification réussie</span><p><strong id="latest-check">—</strong></p><span id="latest-check-date" class="summary-note">En attente des informations</span></div>
+      </div>
+    </section>
+
+    <div id="fetch-notice" class="fetch-notice" hidden></div>
+    <p id="announcements" class="sr-only" role="status" aria-live="polite"></p>
+
+    <section class="networks-section" aria-labelledby="networks-heading">
+      <div class="section-heading">
+        <div><p class="eyebrow section-eyebrow">Réseau par réseau</p><h2 id="networks-heading">Les réseaux <span id="list-count" class="list-count">—</span></h2></div>
+        <div class="list-controls">
+          <label class="search-field"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" stroke="currentColor" stroke-width="1.5"/><path d="m13 13 4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><span class="sr-only">Rechercher un réseau</span><input id="network-search" type="search" placeholder="Rechercher un réseau" autocomplete="off" maxlength="120"></label>
+          <label class="filter-field"><span class="sr-only">Filtrer les réseaux</span><select id="network-filter"><option value="all">Tous les états</option><option value="available">Disponibles</option><option value="attention">À surveiller</option></select></label>
+        </div>
+      </div>
+      <div id="network-grid" class="network-grid" aria-busy="true"><div class="empty-state loading-state"><span class="loading-orbit" aria-hidden="true"></span><h3>Chargement des réseaux</h3><p>Les informations de chaque réseau arrivent ici.</p></div></div>
+      <noscript><p class="fetch-notice">Activez JavaScript pour consulter l’état des réseaux et les dates de mise à jour.</p></noscript>
+    </section>
+
+    <aside class="explanation" aria-label="Comprendre ces informations">
+      <span class="info-icon" aria-hidden="true">i</span>
+      <div><h2>Une vérification ne signifie pas toujours un nouvel import.</h2><p>BusConnect vérifie régulièrement la source de chaque réseau. Si les données n’ont pas changé, les horaires déjà publiés restent en service. Cette page suit les horaires théoriques ; les retards en temps réel sont affichés dans l’application.</p></div>
+    </aside>
+  </main>
+  <footer class="site-footer"><div><span class="footer-brand">BusConnect</span><span>Les données derrière vos trajets.</span></div><p>Actualisation toutes les 60 secondes lorsque cette page est visible.<br>Dates et heures affichées dans votre fuseau horaire.</p></footer>
+</body>
+</html>

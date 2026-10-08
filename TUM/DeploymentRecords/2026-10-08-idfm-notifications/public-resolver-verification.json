@@ -1,0 +1,39 @@
+{
+  "observedAt": "2026-10-08T01:13:28.548Z",
+  "mode": "public GET only; no notification replay or write",
+  "tripId": "IDFM:RATP:COU_RATP_01DIADELAIDE_2026_Vinc02Vinc01-2",
+  "routeId": "IDFM:C01371",
+  "routeName": "1",
+  "serviceDate": "2026-10-08",
+  "runs": true,
+  "firstStop": "Hôtel de Ville",
+  "firstDeparture": "05:30:00",
+  "lastStop": "La Défense",
+  "requests": [
+    {
+      "url": "https://gtfs.busconnect.fr/v1/networks?idfm_static=1",
+      "status": 200,
+      "durationMs": 49
+    },
+    {
+      "url": "https://gtfs.busconnect.fr/v1/networks/IDFM/manifest?version=c0d98d36fae57165933c5fd7b82ffa9ddb76eccca5dc00d4995773f64b192dd0",
+      "status": 200,
+      "durationMs": 10
+    },
+    {
+      "url": "https://gtfs.busconnect.fr/v1/networks/IDFM/trip?trip_id=IDFM%3ARATP%3ACOU_RATP_01DIADELAIDE_2026_Vinc02Vinc01-2&version=c0d98d36fae57165933c5fd7b82ffa9ddb76eccca5dc00d4995773f64b192dd0",
+      "status": 200,
+      "durationMs": 9
+    },
+    {
+      "url": "https://gtfs.busconnect.fr/v1/networks/IDFM/route?route_id=IDFM%3AC01371&version=c0d98d36fae57165933c5fd7b82ffa9ddb76eccca5dc00d4995773f64b192dd0",
+      "status": 200,
+      "durationMs": 8
+    },
+    {
+      "url": "https://gtfs.busconnect.fr/v1/networks/IDFM/trip-service?trip_id=IDFM%3ARATP%3ACOU_RATP_01DIADELAIDE_2026_Vinc02Vinc01-2&service_date=2026-10-08&version=c0d98d36fae57165933c5fd7b82ffa9ddb76eccca5dc00d4995773f64b192dd0",
+      "status": 200,
+      "durationMs": 21
+    }
+  ]
+}

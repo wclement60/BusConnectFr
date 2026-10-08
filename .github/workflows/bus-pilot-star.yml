@@ -1,0 +1,58 @@
+name: Bus data daily (STAR)
+
+# Chaque nuit : PAN → build horaires STAR → bucket Supabase bus-data (public).
+# Meme secrets que sncf-daily.yml : SUPABASE_URL + SUPABASE_SERVICE_KEY
+
+on:
+  schedule:
+    # 05:00 UTC — apres SNCF (04:15), laisse le temps au PAN de publier
+    - cron: '0 5 * * *'
+  workflow_dispatch:
+    inputs:
+      force_upload:
+        description: 'Forcer upload meme si GTFS inchange'
+        required: false
+        default: 'false'
+        type: boolean
+
+jobs:
+  build-and-upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    defaults:
+      run:
+        working-directory: scripts/bus
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Check Supabase secrets
+        run: |
+          if [ -z "${{ secrets.SUPABASE_URL }}" ] || [ -z "${{ secrets.SUPABASE_SERVICE_KEY }}" ]; then
+            echo "::error::Secrets SUPABASE_URL et SUPABASE_SERVICE_KEY manquants (Settings → Secrets → Actions)"
+            exit 1
+          fi
+
+      - name: Install dependencies
+        run: npm install --no-audit --no-fund
+
+      - name: Build STAR from PAN
+        run: node build.js
+
+      - name: Upload to Supabase Storage (bus-data)
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+          BUCKET: bus-data
+          CONCURRENCY: '32'
+          SKIP_IF_UNCHANGED: '1'
+          FORCE_UPLOAD: ${{ github.event.inputs.force_upload == 'true' && '1' || '0' }}
+        run: node upload.js
+
+      - name: Verify public manifest
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+        run: node verify.js

@@ -1,0 +1,11 @@
+Use case: precise-object-edit. Edit the supplied Bus Connect ad with an extremely small targeted correction. Preserve EVERYTHING in the image including layout, all typography, all 33 city names, headline, logo, footer, map silhouette, textures, colors and the 4:5 aspect ratio.
+
+Only remove these TWO erroneous cyan location dots from the map. Coordinates below refer to the supplied 1122 x 1402 image:
+1. Remove the dot centered at approximately (359, 542), near the Atlantic coast, just southwest of the existing Angers dot at (404, 534). Keep the Angers dot at (404,534) and Le Mans at (435,509).
+2. Remove the dot centered at approximately (649, 782), inland just northwest of Marseille. Keep the true Marseille dot at approximately (666, 802) on the Mediterranean coast, and keep all other coastal dots for Perpignan, Fréjus, Cannes, Nice.
+
+Restore the same dark blue relief texture under the two removed dots. Do not add, move or enlarge any remaining dot. Do not change the map or ANY text. Do not make other edits. Return the corrected finished ad.
+
+Precise image edit. Keep this finished advertisement pixel-for-pixel unchanged EXCEPT add one small cyan location dot for Perpignan on the map. The input is 1122 x 1402. Place this dot centered at pixel x=545, y=831, radius about 4 pixels, the exact same cyan color and size as all the other dots. This spot is inside France just west of the Mediterranean shoreline, just north of the Spanish border at the eastern end of the Pyrenees. ADD EXACTLY THIS ONE DOT. Keep EVERY existing dot, every word, all map textures, geography, all 33 city names, logo and footer entirely unchanged. Do not move or remove any existing points and do not change any text or layout.
+
+Mode: built-in ImageGen.

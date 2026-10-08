@@ -1,0 +1,19 @@
+{
+  "date": "2026-10-07",
+  "status": "PASS",
+  "deployment": "dpl_DsMhMQqNaDTidUFLt84VoWBaVbpW",
+  "website": "https://www.busconnect.fr/plan-interactif",
+  "rollback": "dpl_55kyrX7ZoiWZWpdVpbGXEmmJGH94",
+  "mapTests": 601,
+  "typecheck": "PASS",
+  "targetedLint": "PASS after correcting ref update",
+  "globalTests": {
+    "pass": 2052,
+    "fail": 14,
+    "note": "Pre-existing mock import failures in untouched admin/sitemap files; see preexisting-test-failures.json."
+  },
+  "production": "C1 vehicle602:41 scheduled stops and41 TripUpdate predictions from same VPS GTFS snapshot",
+  "visualQA": "C1 live hours, À l’heure, countdowns, city labels and connections visible on public site",
+  "scope": "Published GTFS networks on interactive map; line timetable pages remain scheduled-only. No app changes or GTFS import.",
+  "cost": "GTFS static source stays VPS; website realtime handler runs on Vercel and coalesces operator feed requests for10seconds per process."
+}

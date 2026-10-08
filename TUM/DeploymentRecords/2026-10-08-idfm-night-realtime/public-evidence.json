@@ -1,0 +1,50 @@
+{
+  "staticURL": "https://gtfs.busconnect.fr/v1/networks/IDFM/trip?trip_id=IDFM:stif:local-264587-C01420-72023",
+  "realtimeURL": "https://bus-connect-idfm-api.vercel.app/api/idfm/gtfs?routeId=IDFM:C01420",
+  "tripId": "IDFM:stif:local-264587-C01420-72023",
+  "version": "c0d98d36fae57165933c5fd7b82ffa9ddb76eccca5dc00d4995773f64b192dd0",
+  "feedTimestamp": "2026-10-07T23:53:01.000Z",
+  "fetchedAt": "2026-10-07T23:53:37.915Z",
+  "exactTripForecastCount": 46,
+  "serviceDays": [
+    "2026-10-07"
+  ],
+  "firstStop": {
+    "stop_id": "IDFM:42080",
+    "stop_sequence": 0,
+    "departure_time": "25:37:00",
+    "stop_name": "Pont de Sèvres"
+  },
+  "sampleCalls": [
+    {
+      "id": "gtfs:IDFM:stif:local-264587-C01420-72023|2026-10-07|STIF:StopPoint:Q:8443:|10",
+      "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72023",
+      "lineRef": "STIF:Line::C01420:",
+      "stopRef": "STIF:StopPoint:Q:8443:",
+      "stopName": "",
+      "destination": "",
+      "serviceDay": "2026-10-07",
+      "order": 10,
+      "directionRef": 0,
+      "expectedArrival": "2026-10-07T23:54:00.000Z",
+      "expectedDeparture": "2026-10-07T23:54:00.000Z",
+      "monitored": true,
+      "isCancelled": false
+    },
+    {
+      "id": "gtfs:IDFM:stif:local-264587-C01420-72023|2026-10-07|STIF:StopPoint:Q:8438:|11",
+      "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72023",
+      "lineRef": "STIF:Line::C01420:",
+      "stopRef": "STIF:StopPoint:Q:8438:",
+      "stopName": "",
+      "destination": "",
+      "serviceDay": "2026-10-07",
+      "order": 11,
+      "directionRef": 0,
+      "expectedArrival": "2026-10-07T23:54:00.000Z",
+      "expectedDeparture": "2026-10-07T23:54:00.000Z",
+      "monitored": true,
+      "isCancelled": false
+    }
+  ]
+}

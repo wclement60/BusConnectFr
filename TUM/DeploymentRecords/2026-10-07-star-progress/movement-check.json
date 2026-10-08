@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "data": "Two real successive C1 GPS snapshots, same journeys, new client matching code",
+  "comparisons": [
+    {
+      "vehicle": "602",
+      "percentBefore": 0,
+      "percentAfter": 0,
+      "diagramBefore": 0,
+      "diagramAfter": 0
+    },
+    {
+      "vehicle": "705",
+      "percentBefore": 17.32981006767849,
+      "percentAfter": 21.103427390233918,
+      "diagramBefore": 6.969085496903506,
+      "diagramAfter": 8.690387025531074
+    },
+    {
+      "vehicle": "733",
+      "percentBefore": 29.149378120669073,
+      "percentAfter": 33.15833030233458,
+      "diagramBefore": 13,
+      "diagramAfter": 14.3530344544507
+    },
+    {
+      "vehicle": "740",
+      "percentBefore": 66.84529424472689,
+      "percentAfter": 70.06974806014327,
+      "diagramBefore": 26.726814726088236,
+      "diagramAfter": 28.535670722623138
+    },
+    {
+      "vehicle": "903",
+      "percentBefore": null,
+      "percentAfter": null,
+      "diagramBefore": null,
+      "diagramAfter": null
+    }
+  ],
+  "note": "Ambiguous or off-route position remains unavailable; a waiting bus correctly stays at0%."
+}

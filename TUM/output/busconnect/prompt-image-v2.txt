@@ -1,0 +1,57 @@
+Use case: ads-marketing / compositing.
+Create a completely redesigned, stylish premium French Facebook ad for Bus Connect, portrait 4:5, ideally 1536 x 1920. The previous white map with a pink Oise inset was rejected. New art direction: deep midnight navy editorial technology campaign, stunning luminous map of France, precise typographic hierarchy, vibrant cyan-blue-pink gradient accents matching the supplied logo. Refined high-end art direction with restrained light and fine details, not a generic glowing sci-fi interface.
+
+INPUTS:
+Image 1 is the complete official Bus Connect logo: exact supporting brand insert, preserve the full design, infinity-shaped "co", two-line arrangement, all letters and original cyan-to-pink gradient. Place it in footer.
+Image 2 is an accurate cartographic reference computed from official French region geometries and the official coordinates of all 33 communes. It is the ONLY geometry source. Preserve the national silhouette, north-up orientation, relative location of Corsica, and exact positions of its 33 location points when scaling the whole map into your design. Do not invent a new France shape or move/spread the points. Important: remove ALL text labels from that reference when incorporating the map; the city names will instead be printed in a balanced uniform alphabetical directory below it. The 13 nearby points north of Paris and south of Amiens naturally form a compact cluster, but remain small and identical to every other dot. Never turn it into a large pink blob. No regions, no region outlines, no region name, no regional inset. In particular the word "OISE" must appear NOWHERE.
+
+COMPOSITION:
+Generous safe margins, 4:5 portrait, bold confident art direction with almost-black navy background, very subtle cyan illumination top left and a small restrained violet-pink light wash lower right.
+Top 20%: short small uppercase kicker "BUS CONNECT EST PRÈS DE VOUS"
+Then a strong oversized editorial headline with giant cyan-to-violet "42" adjacent to "RÉSEAUX DE BUS" in large white type; underneath "Une seule appli." in elegant medium-sized white type. Lots of breathing space. Font: contemporary clean premium grotesk, not cartoon bubble type.
+Center 43%: large accurate France map from image 2, centered. Restyle as a beautifully crafted dark blue glass/metal surface with a thin precise luminous cyan coastline and a subtle violet edge accent on the southeast, refined slight depth but strictly top-down north-up (NO tilted or isometric map; preserve accurate coordinates). Locations are the SAME small crisp cyan illuminated dots, without large bloom. NO routes connecting cities, NO grid or fake roads, NO scattered decorative points, no location labels on map. No single part of the country receives more visual weight or brighter dots. Map should feel like the hero of a luxury app campaign.
+Below map, 27%: the exact 33 names in a three-column typographic directory, all identical white font size and weight, no containers or region groupings. A small section title "LES VILLES DISPONIBLES" is allowed. Each column has 11 entries. Maintain spacing and readability; long names must fit without shrinking just those entries. Thin subdued vertical rules between columns can provide rhythm. Alphabetical order reading down each column:
+COLUMN 1:
+Amiens
+Angers
+Beauvais
+Bordeaux
+Bourges
+Brest
+Cannes
+Chantilly
+Clermont
+Compiègne
+Creil
+COLUMN 2:
+Crépy-en-Valois
+Dunkerque
+Estrées-Saint-Denis
+Fréjus
+Le Havre
+Le Mans
+Lens
+Liancourt
+Lille
+Lisieux
+Marseille
+COLUMN 3:
+Méru
+Montbéliard
+Neuilly-en-Thelle
+Nice
+Noyon
+Perpignan
+Pont-Sainte-Maxence
+Rennes
+Saint-Brieuc
+Senlis
+Yvetot
+
+Footer 10% separated by a fine rule: complete supplied Bus Connect logo at left on same navy background, generous size and no box around it; right has clean white call-to-action "Téléchargez l’appli" and "busconnect.fr". Small secondary line "iOS & Android". Excellent visual balance and precise alignment.
+
+Fidelity checklist: 42 (not 41), all 33 city names above exactly once and with correct accents, no city text on map, no word Oise, no highlighted department, logo faithfully preserved, all location dots exactly follow reference geography. City directory is uniform and alphabetical, no region more prominent. Avoid cheap plastic effects, excessive bloom, illegible text, repetitive badges, schoolbook map aesthetic, extra text, invented cities, watermarks, phone mockups. Produce a single finished ad image.
+
+Mode: built-in image_gen.
+Cartographic source: https://etalab-datasets.geo.data.gouv.fr/contours-administratifs/2025/geojson/regions-1000m.geojson
+Location source: https://geo.api.gouv.fr/decoupage-administratif/communes

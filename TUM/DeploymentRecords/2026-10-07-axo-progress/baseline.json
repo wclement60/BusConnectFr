@@ -1,0 +1,33 @@
+{
+  "deployment": "dpl_9DzjfVNZiqjsLxkUNe86LEaC8GZz",
+  "files": [
+    {
+      "path": "src/lib/interactiveMap/citywayCourseShape.ts",
+      "sha256": "669cae4bad1f9e92dff0087272755e165316fcf38e404c1294a8a0973d295ab1"
+    },
+    {
+      "path": "src/lib/interactiveMap/realtime.ts",
+      "sha256": "52d62d7d579535b832a487f8944ae1a57d001f6073fadf9fbf2e7aceefd7b4ad"
+    },
+    {
+      "path": "src/lib/interactiveMap/journeyPresentation.ts",
+      "sha256": "479d647d6478d00ecadc2b924232963d8a038d49f085fd6163bd4c745b374977"
+    },
+    {
+      "path": "src/lib/interactiveMap/types.ts",
+      "sha256": "fb9d5b530f0dbc128ea0a180bbb2676029a569751d53d9d4437b9b305f0e43e3"
+    },
+    {
+      "path": "tests/interactive-map-cityway-course-shape.test.cjs",
+      "sha256": "cce1908d427187235cbaf516bf79ceef381af6feecdc3219bf3d1eb173b66c4c"
+    },
+    {
+      "path": "tests/interactive-map-realtime.test.cjs",
+      "sha256": "ce05fb3d3516583a9f726631989d4d4e36c853aae81491b4e7d9c26d726da32f"
+    },
+    {
+      "path": "tests/interactive-map-journey-presentation.test.cjs",
+      "sha256": "591b75d3f83420913967e4313467c031d65e381238e609e4f444f02100561fac"
+    }
+  ]
+}

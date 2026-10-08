@@ -1,0 +1,47 @@
+Vercel CLI 59.23.2 (Node.js 24.15.0)
+Fetching deployment "www.busconnect.fr" in busconnect
+> Fetched deployment "bus-connect-knbi4rb67-busconnect.vercel.app" in busconnect [484ms]
+
+  General
+
+    id		dpl_7qn3p3rFLaGxPsDsHmPHS3zmhb2D
+    name	bus-connect-fr
+    target	production
+    status	● Ready
+    url		https://bus-connect-knbi4rb67-busconnect.vercel.app
+    created	Tue Oct 06 2026 18:11:44 GMT+0200 (Central European Summer Time) [22h ago]
+
+
+  Build Machine
+
+    requested build machine standard
+    actual assigned cores   4 vCPU (actual assignment)
+    memory                  8192 MiB
+    selection type          elastic
+    selection source        elastic-algorithm
+
+
+  Duration
+
+    build duration	1m 9s
+    post-build duration	15s
+    billable duration	2m
+    CPU Minutes Usage	8 minutes (2m x 4vCPU)
+
+
+  Aliases
+
+    ╶ https://bus-connect-fr-busconnect.vercel.app
+    
+
+  Builds
+
+    ┌ .        [0ms]
+    ├── λ index (17.72MB) [cdg1]
+    ├── λ _not-found (17.72MB) [cdg1]
+    ├── λ _not-found.rsc (17.72MB) [cdg1]
+    ├── λ a-propos (17.72MB) [cdg1]
+    ├── λ a-propos.rsc (17.72MB) [cdg1]
+    └── 2672 output items hidden
+    
+

@@ -1,0 +1,144 @@
+{
+  "checkedAt": "2026-10-07T16:42:06.225Z",
+  "networkId": "IDFM",
+  "version": "c0d98d36fae57165933c5fd7b82ffa9ddb76eccca5dc00d4995773f64b192dd0",
+  "snapshotBytes": 2959417344,
+  "method": "Real createCloudRuntime/createCloudReader verified local hardlink with isolated store and production query worker limits; in-memory read-only registry, no activation",
+  "materializationTimeoutMs": 60000,
+  "queryTimeoutMs": 5000,
+  "productionHTTPDeadlineMs": 30000,
+  "readings": [
+    {
+      "kind": "cold_hash_link_sql",
+      "milliseconds": 12683,
+      "status": 200,
+      "items": 1
+    },
+    {
+      "kind": "warm_identical_response_cache",
+      "milliseconds": 2,
+      "status": 200,
+      "items": 1
+    },
+    {
+      "kind": "warm_snapshot_different_sql",
+      "milliseconds": 8,
+      "status": 200,
+      "items": 1
+    },
+    {
+      "kind": "rematerialize_after_reader_eviction",
+      "milliseconds": 10,
+      "status": 200,
+      "items": 1
+    },
+    {
+      "kind": "second_rematerialization",
+      "milliseconds": 5,
+      "status": 200,
+      "items": 1
+    }
+  ],
+  "existingService": [
+    {
+      "phase": "before_cold",
+      "resource": "health",
+      "status": 200,
+      "milliseconds": 101
+    },
+    {
+      "phase": "before_cold",
+      "resource": "STAR_routes",
+      "status": 200,
+      "milliseconds": 28
+    },
+    {
+      "phase": "during_cold",
+      "resource": "health",
+      "status": 200,
+      "milliseconds": 27
+    },
+    {
+      "phase": "during_cold",
+      "resource": "STAR_routes",
+      "status": 200,
+      "milliseconds": 7
+    },
+    {
+      "phase": "after_cold",
+      "resource": "health",
+      "status": 200,
+      "milliseconds": 47
+    },
+    {
+      "phase": "after_cold",
+      "resource": "STAR_routes",
+      "status": 200,
+      "milliseconds": 22
+    }
+  ],
+  "peakParentRss": 157421568,
+  "freeBytesBefore": 18815275008,
+  "cache": {
+    "localHits": 1,
+    "sharedHits": 0,
+    "misses": 2,
+    "coalesced": 0,
+    "sharedErrors": 0,
+    "entries": 2,
+    "bytes": 802,
+    "pending": 0,
+    "snapshots": 1,
+    "snapshotBytes": 2959417344,
+    "cachedPhysicalBytes": 0,
+    "snapshotEvictions": 0,
+    "catalogue": {
+      "localHits": 0,
+      "sharedHits": 0,
+      "misses": 0,
+      "coalesced": 0,
+      "sharedErrors": 0,
+      "entries": 0,
+      "bytes": 0,
+      "pending": 0
+    }
+  },
+  "worker": {
+    "spawnCount": 1,
+    "completedCount": 2,
+    "timeoutCount": 0,
+    "active": false,
+    "pid": 27837
+  },
+  "cacheAfterRematerialization": {
+    "localHits": 0,
+    "sharedHits": 0,
+    "misses": 1,
+    "coalesced": 0,
+    "sharedErrors": 0,
+    "entries": 1,
+    "bytes": 414,
+    "pending": 0,
+    "snapshots": 1,
+    "snapshotBytes": 2959417344,
+    "cachedPhysicalBytes": 0,
+    "snapshotEvictions": 0,
+    "catalogue": {
+      "localHits": 0,
+      "sharedHits": 0,
+      "misses": 0,
+      "coalesced": 0,
+      "sharedErrors": 0,
+      "entries": 0,
+      "bytes": 0,
+      "pending": 0
+    }
+  },
+  "freeBytesWithCache": 18806874112,
+  "freeBytesAfterCleanup": 18806923264,
+  "caveats": [
+    "Application snapshot cache cold; OS page cache not forcibly flushed.",
+    "STAR measurements target the separate published service, not another network queued within this isolated runtime.",
+    "First verification after process restart still costs a full SHA-256 pass; reader rematerialization reuses only the same store instance proof."
+  ]
+}

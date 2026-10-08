@@ -1,0 +1,70 @@
+{
+  "tests/interactive-map-journey-progress.test.cjs": {
+    "before": "dc7ce70ec1e4b342c5ff3be94672e1a75e026168d60ff1af7802bb066d9d9822",
+    "after": "cda75e7fffabc20cb058e5670dcc13670d923e9aabfd8386655ece4d17a801d4"
+  },
+  "tests/interactive-map-continuous-client.test.cjs": {
+    "before": "7597949759c9a54d3e1ca461d9ac492a80ed1ea8071e30bd6b4cb15fd30bb1e3",
+    "after": "d6521365010377fd8732f29abd4b3dd30603e82f9054bdbf28b4a120a5b3f920"
+  },
+  "src/lib/interactiveMap/journeyProgress.ts": {
+    "before": "04d337a803d6a9b356f079149320eb3e074aaed57acb448d026c3e98fcde37af",
+    "after": "0425b0ad89f7fb183d4ecf4b93cf1eab1afb4ccd1a341b468ebb5ba2cbf2261a"
+  },
+  "src/components/interactive-map/VehicleTimeline.tsx": {
+    "before": "413986883606d919e6f89b291c0e588b1284ed7f84efd6724504ec3d8b4f5d66",
+    "after": "23a8e764ee35d1226d427b3e1b48ad2f3f561bd9540925704311c2dd36f8c8d0"
+  },
+  "tests/interactive-map-journey-distance.test.cjs": {
+    "before": "ecec061e94d606d5789dc587b5dafe371f2fdb98493b5de0166ca69e6ee3d73f",
+    "after": "9af19e55de7f1039c511ab3ba8e63355882571c786f081032d7819a1b80e2fe3"
+  },
+  "src/lib/interactiveMap/journeyDistance.ts": {
+    "before": "7fd28dca74c607c85f63dee6770afe442c992017fae1f604b4c992316cecac72",
+    "after": "30e9e06ac1e8581a8a064e01a83f04dd2dfa6de6d1e90a32efccbde6016d3b3a"
+  },
+  "tests/interactive-map-journey-presentation.test.cjs": {
+    "before": "e11d1b7be19a88d218300a25889d08e82a791feffadde3aa206b98ada2a51b51",
+    "after": "b2a9f62878cf34f68d2c05a4ad134adeb66034d05e8773f87f258e25250e270a"
+  },
+  "tests/interactive-map-gtfs-trip-updates.test.cjs": {
+    "before": "8f6e2b5a6af244866deb13a4e41db5227222145eb76f8653d88d60a15cdd01de",
+    "after": "121f10268b1fddecedb66f79ef2f873c9557d8753a028b5cb3685f7fde91065c"
+  },
+  "src/lib/interactiveMap/journeyPresentation.ts": {
+    "before": "be1eb20e9a8014815156abba7c68a55e215c5ff56c9a236223daf321d2bc5e84",
+    "after": "d09afc0b6dd9e69ed243e2c005087e92aedddfb000da0609c4ef57cd7d216fac"
+  },
+  "src/lib/interactiveMap/liveUpdates.ts": {
+    "before": "f2a9b3c52051d8525b049e22c99ab1be499ab668a70839c94773b24a9181296f",
+    "after": "d3f00555d569a8fd3ea140790bc3308adaa3686b665dc43c82da0b7c33d486d2"
+  },
+  "src/lib/interactiveMap/gtfsTripUpdates.ts": {
+    "before": "2472c5dfc271bc4450d24d13059b309e84e88667ae4460e29689190ffd32f1f2",
+    "after": "be35da623af067e943b14ce823409be1314ce53dcefeff762228c607b0d6f6f1"
+  },
+  "src/lib/interactiveMap/types.ts": {
+    "before": "f5980b52770ede8bac77ccd4c5817154717dc0a757e0c7f9483395d492ae04e6",
+    "after": "99b9b7ced249b0d3f91ca0ff6608de4af994f47dc45c0d4681cd1e0924e4158b"
+  },
+  "src/lib/interactiveMap/legacyTripUpdates.ts": {
+    "before": null,
+    "after": "0a27ac3d47b42a4598e730eae601802e3d7b844ae586bfe92f0f2b057642a681"
+  },
+  "tests/fixtures/ametis-trip-update.json": {
+    "before": null,
+    "after": "d2acd4477690fe66e47e5cf75b3a8fb045ccba65fb2275b00f22f09eb0b2c4e8"
+  },
+  "tests/fixtures/ametis-trip-update-static.json": {
+    "before": null,
+    "after": "db86a6e27006d19b70b60112852cfa35685e0fecdf191af3b9e7ad29ca06a1a1"
+  },
+  "tests/interactive-map-manual-live-window.test.cjs": {
+    "before": null,
+    "after": "49807728135b123d42604c90703eb68c86c9f5ed08df734d76c0e00498870db4"
+  },
+  "tests/interactive-map-legacy-trip-updates.test.cjs": {
+    "before": null,
+    "after": "086cee6728cb22a4b08987692acaf250bfffb50eaaa03520ba1cd29f04e858ce"
+  }
+}

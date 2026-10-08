@@ -1,0 +1,43 @@
+{
+  "voice": "fr-FR-DeniseNeural",
+  "locale": "fr-FR",
+  "gender": "female",
+  "synthetic": true,
+  "segments": [
+    {
+      "id": "01-intro",
+      "start": 0.42,
+      "deadline": 3.2,
+      "rate": "+12%",
+      "text": "Avec Bus Connect, vos trajets deviennent plus simples."
+    },
+    {
+      "id": "02-departs",
+      "start": 3.64,
+      "deadline": 6.2,
+      "rate": "+5%",
+      "text": "Consultez les prochains passages."
+    },
+    {
+      "id": "03-carte",
+      "start": 6.95,
+      "deadline": 10.0,
+      "rate": "+5%",
+      "text": "Repérez votre bus sur la carte."
+    },
+    {
+      "id": "04-favoris-trafic",
+      "start": 10.5,
+      "deadline": 14.7,
+      "rate": "+7%",
+      "text": "Retrouvez vos arrêts favoris et les infos trafic."
+    },
+    {
+      "id": "05-signature",
+      "start": 15.6,
+      "deadline": 19.2,
+      "rate": "+2%",
+      "text": "Bus Connect. Moins chercher. Mieux bouger."
+    }
+  ]
+}

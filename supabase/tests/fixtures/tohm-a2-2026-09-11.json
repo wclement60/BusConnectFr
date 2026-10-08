@@ -1,0 +1,487 @@
+{
+  "source": "Public Cityway Schedules/Line/76551, service date 2026-09-11; reduced to the two incident journeys.",
+  "1": {
+    "stopHours": [
+      {
+        "order": 1,
+        "stop": {
+          "name": "Gare"
+        },
+        "hours": [
+          {
+            "dateTime": "2026-09-11T16:48:00",
+            "destination": {
+              "id": 10007299,
+              "vehicleJourneyId": 125793055,
+              "name": "Collège Aubrac",
+              "order": 0
+            }
+          }
+        ]
+      },
+      {
+        "order": 2,
+        "stop": {
+          "name": "Bateliers"
+        },
+        "hours": [
+          {
+            "dateTime": "2026-09-11T16:53:00",
+            "destination": {
+              "id": 10007299,
+              "vehicleJourneyId": 125793055,
+              "name": "Collège Aubrac",
+              "order": 0
+            }
+          }
+        ]
+      },
+      {
+        "order": 3,
+        "stop": {
+          "name": "Écluses"
+        },
+        "hours": [
+          {
+            "dateTime": "2026-09-11T16:55:00",
+            "destination": {
+              "id": 10007299,
+              "vehicleJourneyId": 125793055,
+              "name": "Collège Aubrac",
+              "order": 0
+            }
+          }
+        ]
+      },
+      {
+        "order": 4,
+        "stop": {
+          "name": "Oursel"
+        },
+        "hours": [
+          {
+            "dateTime": "2026-09-11T16:56:00",
+            "destination": {
+              "id": 10007299,
+              "vehicleJourneyId": 125793055,
+              "name": "Collège Aubrac",
+              "order": 0
+            }
+          }
+        ]
+      },
+      {
+        "order": 5,
+        "stop": {
+          "name": "La Plaine"
+        },
+        "hours": [
+          {
+            "dateTime": "2026-09-11T16:57:00",
+            "destination": {
+              "id": 10007299,
+              "vehicleJourneyId": 125793055,
+              "name": "Collège Aubrac",
+              "order": 0
+            }
+          }
+        ]
+      },
+      {
+        "order": 6,
+        "stop": {
+          "name": "Charles de Gaulle"
+        },
+        "hours": [
+          {
+            "dateTime": "2026-09-11T16:58:00",
+            "destination": {
+              "id": 10007299,
+              "vehicleJourneyId": 125793055,
+              "name": "Collège Aubrac",
+              "order": 0
+            }
+          }
+        ]
+      },
+      {
+        "order": 7,
+        "stop": {
+          "name": "Vieux moulin"
+        },
+        "hours": [
+          {
+            "dateTime": "2026-09-11T16:59:00",
+            "destination": {
+              "id": 10007299,
+              "vehicleJourneyId": 125793055,
+              "name": "Collège Aubrac",
+              "order": 0
+            }
+          }
+        ]
+      },
+      {
+        "order": 8,
+        "stop": {
+          "name": "Courtes Rayes"
+        },
+        "hours": [
+          {
+            "dateTime": "2026-09-11T17:00:00",
+            "destination": {
+              "id": 10007299,
+              "vehicleJourneyId": 125793055,
+              "name": "Collège Aubrac",
+              "order": 0
+            }
+          }
+        ]
+      },
+      {
+        "order": 9,
+        "stop": {
+          "name": "Grégoire"
+        },
+        "hours": [
+          {
+            "dateTime": "2026-09-11T17:01:00",
+            "destination": {
+              "id": 10007299,
+              "vehicleJourneyId": 125793055,
+              "name": "Collège Aubrac",
+              "order": 0
+            }
+          }
+        ]
+      },
+      {
+        "order": 10,
+        "stop": {
+          "name": "Mairie"
+        },
+        "hours": [
+          {
+            "dateTime": "2026-09-11T17:05:00",
+            "destination": {
+              "id": 10007299,
+              "vehicleJourneyId": 125793055,
+              "name": "Collège Aubrac",
+              "order": 0
+            }
+          }
+        ]
+      },
+      {
+        "order": 11,
+        "stop": {
+          "name": "Marie Bray"
+        },
+        "hours": [
+          {
+            "dateTime": "2026-09-11T17:08:00",
+            "destination": {
+              "id": 10007299,
+              "vehicleJourneyId": 125793055,
+              "name": "Collège Aubrac",
+              "order": 0
+            }
+          }
+        ]
+      },
+      {
+        "order": 12,
+        "stop": {
+          "name": "Vieille montagne"
+        },
+        "hours": [
+          {
+            "dateTime": "2026-09-11T17:10:00",
+            "destination": {
+              "id": 10007299,
+              "vehicleJourneyId": 125793055,
+              "name": "Collège Aubrac",
+              "order": 0
+            }
+          }
+        ]
+      },
+      {
+        "order": 13,
+        "stop": {
+          "name": "Jean de la Fontaine"
+        },
+        "hours": [
+          {
+            "dateTime": "2026-09-11T17:12:00",
+            "destination": {
+              "id": 10007299,
+              "vehicleJourneyId": 125793055,
+              "name": "Collège Aubrac",
+              "order": 0
+            }
+          }
+        ]
+      },
+      {
+        "order": 14,
+        "stop": {
+          "name": "Clément Brassens"
+        },
+        "hours": [
+          {
+            "dateTime": "2026-09-11T17:13:00",
+            "destination": {
+              "id": 10007299,
+              "vehicleJourneyId": 125793055,
+              "name": "Collège Aubrac",
+              "order": 0
+            }
+          }
+        ]
+      },
+      {
+        "order": 15,
+        "stop": {
+          "name": "Collège Aubrac"
+        },
+        "hours": [
+          {
+            "dateTime": "2026-09-11T17:14:00",
+            "destination": {
+              "id": 10007299,
+              "vehicleJourneyId": 125793055,
+              "name": "Collège Aubrac",
+              "order": 0
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "2": {
+    "stopHours": [
+      {
+        "order": 1,
+        "stop": {
+          "name": "Collège Aubrac"
+        },
+        "hours": [
+          {
+            "dateTime": "2026-09-11T16:17:00",
+            "destination": {
+              "id": 10007300,
+              "vehicleJourneyId": 125793054,
+              "name": "Gare",
+              "order": 0
+            }
+          }
+        ]
+      },
+      {
+        "order": 2,
+        "stop": {
+          "name": "Vieille montagne"
+        },
+        "hours": [
+          {
+            "dateTime": "2026-09-11T16:20:00",
+            "destination": {
+              "id": 10007300,
+              "vehicleJourneyId": 125793054,
+              "name": "Gare",
+              "order": 0
+            }
+          }
+        ]
+      },
+      {
+        "order": 3,
+        "stop": {
+          "name": "Marie Bray"
+        },
+        "hours": [
+          {
+            "dateTime": "2026-09-11T16:22:00",
+            "destination": {
+              "id": 10007300,
+              "vehicleJourneyId": 125793054,
+              "name": "Gare",
+              "order": 0
+            }
+          }
+        ]
+      },
+      {
+        "order": 4,
+        "stop": {
+          "name": "Mairie"
+        },
+        "hours": [
+          {
+            "dateTime": "2026-09-11T16:25:00",
+            "destination": {
+              "id": 10007300,
+              "vehicleJourneyId": 125793054,
+              "name": "Gare",
+              "order": 0
+            }
+          }
+        ]
+      },
+      {
+        "order": 5,
+        "stop": {
+          "name": "Bateliers"
+        },
+        "hours": [
+          {
+            "dateTime": "2026-09-11T16:28:00",
+            "destination": {
+              "id": 10007300,
+              "vehicleJourneyId": 125793054,
+              "name": "Gare",
+              "order": 0
+            }
+          }
+        ]
+      },
+      {
+        "order": 6,
+        "stop": {
+          "name": "Écluses"
+        },
+        "hours": [
+          {
+            "dateTime": "2026-09-11T16:30:00",
+            "destination": {
+              "id": 10007300,
+              "vehicleJourneyId": 125793054,
+              "name": "Gare",
+              "order": 0
+            }
+          }
+        ]
+      },
+      {
+        "order": 7,
+        "stop": {
+          "name": "Oursel"
+        },
+        "hours": [
+          {
+            "dateTime": "2026-09-11T16:31:00",
+            "destination": {
+              "id": 10007300,
+              "vehicleJourneyId": 125793054,
+              "name": "Gare",
+              "order": 0
+            }
+          }
+        ]
+      },
+      {
+        "order": 8,
+        "stop": {
+          "name": "La Plaine"
+        },
+        "hours": [
+          {
+            "dateTime": "2026-09-11T16:32:00",
+            "destination": {
+              "id": 10007300,
+              "vehicleJourneyId": 125793054,
+              "name": "Gare",
+              "order": 0
+            }
+          }
+        ]
+      },
+      {
+        "order": 9,
+        "stop": {
+          "name": "Charles de Gaulle"
+        },
+        "hours": [
+          {
+            "dateTime": "2026-09-11T16:33:00",
+            "destination": {
+              "id": 10007300,
+              "vehicleJourneyId": 125793054,
+              "name": "Gare",
+              "order": 0
+            }
+          }
+        ]
+      },
+      {
+        "order": 10,
+        "stop": {
+          "name": "Vieux moulin"
+        },
+        "hours": [
+          {
+            "dateTime": "2026-09-11T16:34:00",
+            "destination": {
+              "id": 10007300,
+              "vehicleJourneyId": 125793054,
+              "name": "Gare",
+              "order": 0
+            }
+          }
+        ]
+      },
+      {
+        "order": 11,
+        "stop": {
+          "name": "Courtes Rayes"
+        },
+        "hours": [
+          {
+            "dateTime": "2026-09-11T16:35:00",
+            "destination": {
+              "id": 10007300,
+              "vehicleJourneyId": 125793054,
+              "name": "Gare",
+              "order": 0
+            }
+          }
+        ]
+      },
+      {
+        "order": 12,
+        "stop": {
+          "name": "Grégoire"
+        },
+        "hours": [
+          {
+            "dateTime": "2026-09-11T16:36:00",
+            "destination": {
+              "id": 10007300,
+              "vehicleJourneyId": 125793054,
+              "name": "Gare",
+              "order": 0
+            }
+          }
+        ]
+      },
+      {
+        "order": 13,
+        "stop": {
+          "name": "Gare"
+        },
+        "hours": [
+          {
+            "dateTime": "2026-09-11T16:40:00",
+            "destination": {
+              "id": 10007300,
+              "vehicleJourneyId": 125793054,
+              "name": "Gare",
+              "order": 0
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

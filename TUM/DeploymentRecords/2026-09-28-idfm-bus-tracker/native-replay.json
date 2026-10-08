@@ -1,0 +1,52 @@
+[
+  {
+    "mode": "bus35",
+    "frozenNow": "2026-09-28T12:18:20Z",
+    "parsedCalls": 124,
+    "nativeCourses": 10,
+    "nativeTemporalPositions": 6,
+    "nativeMapPositions": 6,
+    "approximateMapPositions": 0,
+    "productionEnvelope": true
+  },
+  {
+    "mode": "metro2",
+    "frozenNow": "2026-09-28T12:18:20Z",
+    "parsedCalls": 475,
+    "nativeCourses": 29,
+    "nativeTemporalPositions": 22,
+    "nativeMapPositions": 22,
+    "approximateMapPositions": 0,
+    "productionEnvelope": true
+  },
+  {
+    "mode": "rera",
+    "frozenNow": "2026-09-28T12:18:20Z",
+    "parsedCalls": 1480,
+    "nativeCourses": 80,
+    "nativeTemporalPositions": 12,
+    "nativeMapPositions": 12,
+    "approximateMapPositions": 6,
+    "productionEnvelope": true
+  },
+  {
+    "mode": "trainh",
+    "frozenNow": "2026-09-28T12:18:20Z",
+    "parsedCalls": 512,
+    "nativeCourses": 48,
+    "nativeTemporalPositions": 3,
+    "nativeMapPositions": 3,
+    "approximateMapPositions": 2,
+    "productionEnvelope": true
+  },
+  {
+    "mode": "tramt1",
+    "frozenNow": "2026-09-28T12:18:20Z",
+    "parsedCalls": 571,
+    "nativeCourses": 27,
+    "nativeTemporalPositions": 25,
+    "nativeMapPositions": 25,
+    "approximateMapPositions": 13,
+    "productionEnvelope": true
+  }
+]

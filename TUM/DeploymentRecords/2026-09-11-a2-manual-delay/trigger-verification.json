@@ -1,0 +1,8 @@
+{
+  "trigger": "notify-trip-delay",
+  "enabled": "O",
+  "timeout_before_ms": 5000,
+  "timeout_after_ms": 60000,
+  "configuration_without_timeout_md5_before": "dac8ffe72734b75be2253e4a4e8027fd",
+  "configuration_without_timeout_md5_after": "dac8ffe72734b75be2253e4a4e8027fd"
+}

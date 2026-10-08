@@ -1,0 +1,110 @@
+[
+  {
+    "id": "RCR74",
+    "line": "A",
+    "before": {
+      "mode": "stops",
+      "completion": 88.23529411764706,
+      "timelinePosition": 29,
+      "passedStops": 30,
+      "confirmedStops": 30,
+      "totalStops": 34,
+      "atStop": false
+    },
+    "after": null
+  },
+  {
+    "id": "RCR43",
+    "line": "A",
+    "before": {
+      "mode": "stops",
+      "completion": 64.70588235294117,
+      "timelinePosition": 21,
+      "passedStops": 22,
+      "confirmedStops": 22,
+      "totalStops": 34,
+      "atStop": false
+    },
+    "after": {
+      "mode": "stops",
+      "completion": 79.41176470588235,
+      "timelinePosition": 26,
+      "passedStops": 27,
+      "confirmedStops": 27,
+      "totalStops": 34,
+      "atStop": false
+    }
+  },
+  {
+    "id": "RCR65",
+    "line": "B",
+    "before": {
+      "mode": "stops",
+      "completion": 62.857142857142854,
+      "timelinePosition": 21,
+      "passedStops": 21,
+      "confirmedStops": 22,
+      "totalStops": 35,
+      "atStop": true
+    },
+    "after": {
+      "mode": "stops",
+      "completion": 77.14285714285715,
+      "timelinePosition": 26,
+      "passedStops": 27,
+      "confirmedStops": 27,
+      "totalStops": 35,
+      "atStop": false
+    }
+  },
+  {
+    "id": "RCR55",
+    "line": "C2",
+    "before": {
+      "mode": "stops",
+      "completion": 39.39393939393939,
+      "timelinePosition": 12,
+      "passedStops": 13,
+      "confirmedStops": 13,
+      "totalStops": 33,
+      "atStop": false
+    },
+    "after": {
+      "mode": "stops",
+      "completion": 60.60606060606061,
+      "timelinePosition": 19,
+      "passedStops": 20,
+      "confirmedStops": 20,
+      "totalStops": 33,
+      "atStop": false
+    }
+  },
+  {
+    "id": "RCR72",
+    "line": "C1",
+    "before": {
+      "mode": "stops",
+      "completion": 87.87878787878788,
+      "timelinePosition": 28,
+      "passedStops": 29,
+      "confirmedStops": 29,
+      "totalStops": 33,
+      "atStop": false
+    },
+    "after": null
+  },
+  {
+    "id": "RCR46",
+    "line": "D",
+    "before": {
+      "mode": "distance",
+      "completion": 95.28744139007833,
+      "timelinePosition": 11.8807314251504,
+      "passedStops": 0,
+      "confirmedStops": 0,
+      "totalStops": 0,
+      "atStop": false
+    },
+    "after": null
+  }
+]

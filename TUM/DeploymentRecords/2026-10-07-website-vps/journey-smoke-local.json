@@ -1,0 +1,100 @@
+{
+  "site": "http://127.0.0.1:3007",
+  "status": 200,
+  "ms": 2618,
+  "request": {
+    "from": {
+      "id": "stop:STAR:7-3028",
+      "label": "Rosa Parks",
+      "lat": 48.08553,
+      "lon": -1.604044,
+      "stopId": "7-3028",
+      "networkId": "STAR",
+      "category": "stop"
+    },
+    "to": {
+      "id": "stop:STAR:7-1093",
+      "label": "Horizons",
+      "lat": 48.111743,
+      "lon": -1.689677,
+      "stopId": "7-1093",
+      "networkId": "STAR",
+      "category": "stop"
+    },
+    "date": "2026-10-07",
+    "time": "12:00",
+    "timing": "departure",
+    "maxWalkMinutes": 10,
+    "modes": [
+      "bus",
+      "metro"
+    ]
+  },
+  "resultStatus": "ok",
+  "journeys": 6,
+  "source": "gtfs",
+  "warnings": [
+    "Horaires théoriques GTFS. Vérifie les prochains passages et les perturbations dans l’application Bus Connect.",
+    "Chemins et durées de marche calculés sur le réseau piéton IGN · BD TOPO.",
+    "Recherche dans les 4 heures suivant le départ, avec jusqu’à trois correspondances entre bus, trains et autres transports.",
+    "Horaires SNCF issus du 12/09/2026. Des adaptations peuvent avoir été publiées depuis.",
+    "La recherche porte sur une sélection des arrêts les plus proches de chaque lieu.",
+    "La recherche a été limitée sur les réseaux les plus chargés. D’autres départs peuvent exister."
+  ],
+  "legs": [
+    {
+      "networkId": "STAR",
+      "tripId": "6_MERCREDI-17818807",
+      "sourceVersion": "6db36f2cf1463554b3d8598aee2be75735e8ff52c6cb9a26b74e43281788f71c",
+      "departure": "2026-10-07T10:01:00.000Z",
+      "arrival": "2026-10-07T10:33:24.000Z",
+      "geometrySource": "stops",
+      "geometryPoints": 21
+    },
+    {
+      "networkId": "STAR",
+      "tripId": "6_MERCREDI-17818808",
+      "sourceVersion": "6db36f2cf1463554b3d8598aee2be75735e8ff52c6cb9a26b74e43281788f71c",
+      "departure": "2026-10-07T10:11:00.000Z",
+      "arrival": "2026-10-07T10:44:24.000Z",
+      "geometrySource": "stops",
+      "geometryPoints": 21
+    },
+    {
+      "networkId": "STAR",
+      "tripId": "6_MERCREDI-17818809",
+      "sourceVersion": "6db36f2cf1463554b3d8598aee2be75735e8ff52c6cb9a26b74e43281788f71c",
+      "departure": "2026-10-07T10:21:00.000Z",
+      "arrival": "2026-10-07T10:54:24.000Z",
+      "geometrySource": "stops",
+      "geometryPoints": 21
+    },
+    {
+      "networkId": "STAR",
+      "tripId": "6_MERCREDI-17818810",
+      "sourceVersion": "6db36f2cf1463554b3d8598aee2be75735e8ff52c6cb9a26b74e43281788f71c",
+      "departure": "2026-10-07T10:31:00.000Z",
+      "arrival": "2026-10-07T11:04:24.000Z",
+      "geometrySource": "stops",
+      "geometryPoints": 21
+    },
+    {
+      "networkId": "STAR",
+      "tripId": "6_MERCREDI-17818811",
+      "sourceVersion": "6db36f2cf1463554b3d8598aee2be75735e8ff52c6cb9a26b74e43281788f71c",
+      "departure": "2026-10-07T10:41:00.000Z",
+      "arrival": "2026-10-07T11:14:24.000Z",
+      "geometrySource": "stops",
+      "geometryPoints": 21
+    },
+    {
+      "networkId": "STAR",
+      "tripId": "6_MERCREDI-17818812",
+      "sourceVersion": "6db36f2cf1463554b3d8598aee2be75735e8ff52c6cb9a26b74e43281788f71c",
+      "departure": "2026-10-07T10:50:00.000Z",
+      "arrival": "2026-10-07T11:24:24.000Z",
+      "geometrySource": "stops",
+      "geometryPoints": 21
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "path": "src/components/admin/GtfsServiceAdminPanel.tsx",
+    "sha256": "e11083867f45810aa876c4d58e03975f36a4a0bbce8674946c6845f886d8e129"
+  },
+  {
+    "path": "src/lib/admin/gtfsServiceServer.ts",
+    "sha256": "466c338ec66eabf7d57bb59ff19358deb6b7baf288316058c3935d05c9cefc9a"
+  },
+  {
+    "path": "src/lib/admin/gtfsExistingNetworks.ts",
+    "sha256": "2575e6ba0046c6c07887bb3e8a7a7623696556791361753909ae9caf97460ad1"
+  },
+  {
+    "path": "src/lib/admin/gtfsExistingNetworksServer.ts",
+    "sha256": "9144025e156c7a608440561f1fe90f9fa9bfe6bd4bf204d65dcd357fc9fa389c"
+  },
+  {
+    "path": "src/app/api/admin/gtfs-service/available-networks/route.ts",
+    "sha256": "8d8a3d9520fdf4623993e875973e64cba62a5bb9f7adec0c77b0e4e9f9324b74"
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "vehicle": {
+    "id": "602",
+    "networkId": "STAR",
+    "routeId": "7-0001",
+    "displayId": "602",
+    "brand": null,
+    "model": null,
+    "line": "C1",
+    "destination": null,
+    "lat": 48.1587028503418,
+    "lon": -1.6867289543151855,
+    "bearing": 70,
+    "recordedAt": "2026-10-07T14:14:07.000Z",
+    "color": "#95C11E",
+    "source": "gtfs-rt",
+    "vehicleType": "bus",
+    "journeyId": "6_MERCREDI-17818827",
+    "directionId": 1,
+    "stopStatus": null,
+    "stopId": "7-2824",
+    "serviceDate": null,
+    "tripStartTime": null,
+    "currentStopSequence": null
+  },
+  "response": {
+    "networkId": "STAR",
+    "vehicleId": "602",
+    "journeyId": "6_MERCREDI-17818827",
+    "source": "gtfs-rt",
+    "status": "unavailable",
+    "updatedAt": "2026-10-07T14:14:19.973Z",
+    "recordedAt": null,
+    "stops": [],
+    "message": "Les prochains arrêts ne sont pas encore reliés de façon fiable à ce véhicule pour ce réseau."
+  }
+}

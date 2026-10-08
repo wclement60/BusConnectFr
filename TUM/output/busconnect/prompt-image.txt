@@ -1,0 +1,29 @@
+Use case: ads-marketing.
+Create a polished, finished French Facebook feed advertisement for Bus Connect. Portrait 4:5 composition, ideally 1536 x 1920 pixels. This is an ad image to publish, not a mockup. Use the supplied logo image as an exact supporting brand insert: reproduce its complete cyan-blue-pink gradient logo faithfully in the footer, preserve the infinity-shaped "co", the "bus" above "connect", its shape and all letters, do not crop or redesign it. The input's transparent background is not part of the artwork.
+
+Visual direction: contemporary elegant French transport app campaign, extremely clean white/off-white background, dark navy bold modern rounded sans-serif type, cyan and blue with pink accents derived from the logo. Spacious typography and crisp, professional graphic design. Flat vector-like map aesthetic with very subtle depth, no photographic objects. Prioritize legible city names, confident oversized heading and clear France map. No bus photograph, no phone, no invented screenshots, no extra symbols or arbitrary badges.
+
+Layout from top to bottom:
+1. Small navy kicker: "OÙ RETROUVER BUS CONNECT ?"
+2. Hero headline with very large gradient "42" and large heavy navy "RÉSEAUX DE BUS", followed by the smaller but bold line "UNE SEULE APPLI."
+3. A large geographically credible map silhouette of metropolitan France (including a small unmarked Corsica). Pale cyan-blue interior and crisp blue edge, north up, no region boundaries. Only the covered city locations get small cyan or pink dots; no claim of nationwide full coverage, no intercity route lines. Place the following 20 city labels prominently on and around the map, with short tidy leader lines as needed and absolutely no overlapping labels. Approximate relative locations must be correct:
+Dunkerque (far north coast), Lille (north, southeast of Dunkerque), Lens (southwest of Lille), Amiens (south of Lens);
+Brest (far west Brittany), Saint-Brieuc (east of Brest), Rennes (southeast of Saint-Brieuc);
+Le Havre (Normandy coast, northeast of Rennes), Yvetot (inland northeast of Le Havre), Lisieux (south of Le Havre);
+Angers (south of Rennes), Le Mans (northeast of Angers), Bourges (central France southeast of Le Mans);
+Montbéliard (east, near Switzerland);
+Bordeaux (southwest);
+Perpignan (southern Mediterranean coast near Spain);
+Marseille (southeast Mediterranean coast), Fréjus (east of Marseille), Cannes (east of Fréjus), Nice (east of Cannes).
+The map should occupy the center of the composition, all these labels spelled EXACTLY as above, each appearing ONCE. Arrange difficult coastal label clusters using short leaders and staggered text, enough whitespace. Put a distinct pink Oise area marker north of Paris's geographic position, but do NOT print Paris, as it is not in the coverage list. Attach an "OISE" indicator to the inset below.
+4. Under the map and above the footer, a beautifully typeset full-width very light blue rounded inset with a small title "DANS L’OISE" and these 13 cities, each exactly once, in a balanced readable three-column layout, no city omitted:
+Column 1: "Beauvais" / "Chantilly" / "Clermont" / "Compiègne" / "Creil"
+Column 2: "Crépy-en-Valois" / "Estrées-Saint-Denis" / "Liancourt" / "Méru"
+Column 3: "Neuilly-en-Thelle" / "Noyon" / "Pont-Sainte-Maxence" / "Senlis"
+Use only these city names. Clermont means Clermont in Oise, never Clermont-Ferrand. Perpignan belongs in the south by Spain, not the Côte d'Azur. Do not add Metz, Paris, Lyon, Toulouse or Nantes. Exact French accents matter.
+5. Footer on white with a generous, complete copy of the supplied Bus Connect logo at left, and clear call to action at right: "Téléchargez l’appli" and below "busconnect.fr". Small final line "Disponible sur iOS et Android".
+
+All 33 city names should be readable, main city labels in dark navy semibold generous size. Make the headline and central map instantly striking in a mobile Facebook feed. Entire composition has generous safe margins. Do not include explanation, source notes, dates, social platform icons, watermarks, fake store badges, or any text not requested. Produce a single finished image.
+
+Mode: built-in image_gen; logo-reference.png is a raster rendering of the supplied SVG.
+Sources checked: https://www.busconnect.fr/ (42 networks, 33 city names), https://www.busconnect.fr/reseaux (older listing).

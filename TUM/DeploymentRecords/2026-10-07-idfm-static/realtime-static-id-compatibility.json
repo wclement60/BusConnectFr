@@ -1,0 +1,521 @@
+{
+  "checkedAt": "2026-10-07T16:00:12.713229+00:00",
+  "zipURL": "https://eu.ftp.opendatasoft.com/stif/GTFS/IDFM-gtfs.zip",
+  "zipBytes": 149537316,
+  "etag": "\"6ac655fc-8e9c224\"",
+  "method": "HTTP Range for central directory, routes.txt and trips.txt only; exact raw trip_id and route_id join, no suffix inference",
+  "zipRangeBytes": 4963390,
+  "members": {
+    "routes.txt": {
+      "compressedBytes": 23919,
+      "uncompressedBytes": 105428,
+      "sha256": "df009bb5cc52ab7ae43ca3dec87f53362f490e7ba2aeb7a629fba98eee78e19d",
+      "crc32Verified": true
+    },
+    "trips.txt": {
+      "compressedBytes": 4873875,
+      "uncompressedBytes": 64649503,
+      "sha256": "e0c4c483ae6f8c91557c7bc16137a2483bacf93dcf5376339c2254e32aeda79a",
+      "crc32Verified": true
+    }
+  },
+  "modes": [
+    {
+      "mode": "bus",
+      "routeId": "IDFM:C01680",
+      "url": "https://bus-connect-idfm-api.vercel.app/api/idfm/gtfs?routeId=IDFM%3AC01680",
+      "staticRoute": {
+        "route_short_name": "35",
+        "route_type": "3",
+        "agency_id": "IDFM:1095"
+      },
+      "httpStatus": 200,
+      "source": "idfm-gtfs",
+      "fetchedAt": "2026-10-07T16:00:14.206Z",
+      "feedTimestamp": "2026-10-07T15:59:07.000Z",
+      "expiresAt": "2026-10-07T16:01:07.000Z",
+      "callCount": 128,
+      "sampleCalls": [
+        {
+          "journeyRef": "gtfs:IDFM:RCPLAINESAINTDENIS:50163849",
+          "serviceDay": "2026-10-07",
+          "stopRef": "STIF:StopPoint:Q:491011:",
+          "order": 11,
+          "lineRef": "STIF:Line::C01680:",
+          "directionRef": 1,
+          "expectedArrival": "2026-10-07T16:01:12.000Z",
+          "expectedDeparture": "2026-10-07T16:01:12.000Z"
+        },
+        {
+          "journeyRef": "gtfs:IDFM:RCPLAINESAINTDENIS:50163849",
+          "serviceDay": "2026-10-07",
+          "stopRef": "STIF:StopPoint:Q:491726:",
+          "order": 12,
+          "lineRef": "STIF:Line::C01680:",
+          "directionRef": 1,
+          "expectedArrival": "2026-10-07T16:05:12.000Z",
+          "expectedDeparture": "2026-10-07T16:05:12.000Z"
+        },
+        {
+          "journeyRef": "gtfs:IDFM:RCPLAINESAINTDENIS:50163849",
+          "serviceDay": "2026-10-07",
+          "stopRef": "STIF:StopPoint:Q:22841:",
+          "order": 13,
+          "lineRef": "STIF:Line::C01680:",
+          "directionRef": 1,
+          "expectedArrival": "2026-10-07T16:09:12.000Z",
+          "expectedDeparture": "2026-10-07T16:09:12.000Z"
+        },
+        {
+          "journeyRef": "gtfs:IDFM:RCPLAINESAINTDENIS:50163849",
+          "serviceDay": "2026-10-07",
+          "stopRef": "STIF:StopPoint:Q:27889:",
+          "order": 14,
+          "lineRef": "STIF:Line::C01680:",
+          "directionRef": 1,
+          "expectedArrival": "2026-10-07T16:12:12.000Z",
+          "expectedDeparture": "2026-10-07T16:12:12.000Z"
+        },
+        {
+          "journeyRef": "gtfs:IDFM:RCPLAINESAINTDENIS:50163849",
+          "serviceDay": "2026-10-07",
+          "stopRef": "STIF:StopPoint:Q:22823:",
+          "order": 15,
+          "lineRef": "STIF:Line::C01680:",
+          "directionRef": 1,
+          "expectedArrival": "2026-10-07T16:16:12.000Z",
+          "expectedDeparture": "2026-10-07T16:16:12.000Z"
+        },
+        {
+          "journeyRef": "gtfs:IDFM:RCPLAINESAINTDENIS:50163849",
+          "serviceDay": "2026-10-07",
+          "stopRef": "STIF:StopPoint:Q:490812:",
+          "order": 16,
+          "lineRef": "STIF:Line::C01680:",
+          "directionRef": 1,
+          "expectedArrival": "2026-10-07T16:19:12.000Z",
+          "expectedDeparture": "2026-10-07T16:19:12.000Z"
+        }
+      ],
+      "status": "all_exact_matches",
+      "liveUniqueTrips": 10,
+      "exactTripAndRouteMatches": 10,
+      "missingTripIds": [],
+      "routeMismatchOrDuplicateTripIds": [],
+      "staticSamples": [
+        {
+          "trip_id": "IDFM:RCPLAINESAINTDENIS:50163849",
+          "route_id": "IDFM:C01680",
+          "service_id": "IDFM:100001",
+          "direction_id": "1",
+          "shape_id": "IDFM:shp_3_116"
+        },
+        {
+          "trip_id": "IDFM:RCPLAINESAINTDENIS:50163860",
+          "route_id": "IDFM:C01680",
+          "service_id": "IDFM:100001",
+          "direction_id": "0",
+          "shape_id": "IDFM:shp_3_2710"
+        }
+      ]
+    },
+    {
+      "mode": "metro",
+      "routeId": "IDFM:C01372",
+      "url": "https://bus-connect-idfm-api.vercel.app/api/idfm/gtfs?routeId=IDFM%3AC01372",
+      "staticRoute": {
+        "route_short_name": "2",
+        "route_type": "1",
+        "agency_id": "IDFM:Operator_100"
+      },
+      "httpStatus": 200,
+      "source": "idfm-gtfs",
+      "fetchedAt": "2026-10-07T15:59:29.066Z",
+      "feedTimestamp": "2026-10-07T15:59:07.000Z",
+      "expiresAt": "2026-10-07T16:00:29.066Z",
+      "callCount": 573,
+      "sampleCalls": [
+        {
+          "journeyRef": "gtfs:IDFM:RATP:COU_RATP_02JOCAMELIA4_2026_Daup01Nat221-22",
+          "serviceDay": "2026-10-07",
+          "stopRef": "STIF:StopPoint:Q:22122:",
+          "order": 22,
+          "lineRef": "STIF:Line::C01372:",
+          "directionRef": 0,
+          "expectedArrival": "2026-10-07T15:59:03.000Z",
+          "expectedDeparture": "2026-10-07T15:59:20.000Z"
+        },
+        {
+          "journeyRef": "gtfs:IDFM:RATP:COU_RATP_02JOCAMELIA4_2026_Daup01Nat221-22",
+          "serviceDay": "2026-10-07",
+          "stopRef": "STIF:StopPoint:Q:463125:",
+          "order": 23,
+          "lineRef": "STIF:Line::C01372:",
+          "directionRef": 0,
+          "expectedArrival": "2026-10-07T16:00:21.000Z",
+          "expectedDeparture": "2026-10-07T16:00:37.000Z"
+        },
+        {
+          "journeyRef": "gtfs:IDFM:RATP:COU_RATP_02JOCAMELIA4_2026_Daup01Nat221-22",
+          "serviceDay": "2026-10-07",
+          "stopRef": "STIF:StopPoint:Q:463067:",
+          "order": 24,
+          "lineRef": "STIF:Line::C01372:",
+          "directionRef": 0,
+          "expectedArrival": "2026-10-07T16:02:27.000Z",
+          "expectedDeparture": "2026-10-07T16:02:27.000Z"
+        },
+        {
+          "journeyRef": "gtfs:IDFM:RATP:COU_RATP_02JOCAMELIA4_2026_Daup01Nat221-23",
+          "serviceDay": "2026-10-07",
+          "stopRef": "STIF:StopPoint:Q:22072:",
+          "order": 0,
+          "lineRef": "STIF:Line::C01372:",
+          "directionRef": 1,
+          "expectedArrival": "2026-10-07T16:02:48.000Z",
+          "expectedDeparture": "2026-10-07T16:02:48.000Z"
+        },
+        {
+          "journeyRef": "gtfs:IDFM:RATP:COU_RATP_02JOCAMELIA4_2026_Daup01Nat221-23",
+          "serviceDay": "2026-10-07",
+          "stopRef": "STIF:StopPoint:Q:22124:",
+          "order": 1,
+          "lineRef": "STIF:Line::C01372:",
+          "directionRef": 1,
+          "expectedArrival": "2026-10-07T16:04:19.000Z",
+          "expectedDeparture": "2026-10-07T16:04:34.000Z"
+        },
+        {
+          "journeyRef": "gtfs:IDFM:RATP:COU_RATP_02JOCAMELIA4_2026_Daup01Nat221-23",
+          "serviceDay": "2026-10-07",
+          "stopRef": "STIF:StopPoint:Q:463117:",
+          "order": 2,
+          "lineRef": "STIF:Line::C01372:",
+          "directionRef": 1,
+          "expectedArrival": "2026-10-07T16:05:31.000Z",
+          "expectedDeparture": "2026-10-07T16:05:49.000Z"
+        }
+      ],
+      "status": "all_exact_matches",
+      "liveUniqueTrips": 39,
+      "exactTripAndRouteMatches": 39,
+      "missingTripIds": [],
+      "routeMismatchOrDuplicateTripIds": [],
+      "staticSamples": [
+        {
+          "trip_id": "IDFM:RATP:COU_RATP_02JOCAMELIA4_2026_Daup01Nat221-22",
+          "route_id": "IDFM:C01372",
+          "service_id": "IDFM:100009",
+          "direction_id": "0",
+          "shape_id": "IDFM:shp_1_188"
+        },
+        {
+          "trip_id": "IDFM:RATP:COU_RATP_02JOCAMELIA4_2026_Daup01Nat221-23",
+          "route_id": "IDFM:C01372",
+          "service_id": "IDFM:73316",
+          "direction_id": "1",
+          "shape_id": "IDFM:shp_1_157"
+        }
+      ]
+    },
+    {
+      "mode": "rer",
+      "routeId": "IDFM:C01742",
+      "url": "https://bus-connect-idfm-api.vercel.app/api/idfm/gtfs?routeId=IDFM%3AC01742",
+      "staticRoute": {
+        "route_short_name": "A",
+        "route_type": "2",
+        "agency_id": "IDFM:71"
+      },
+      "httpStatus": 200,
+      "source": "idfm-gtfs",
+      "fetchedAt": "2026-10-07T16:00:14.206Z",
+      "feedTimestamp": "2026-10-07T15:59:07.000Z",
+      "expiresAt": "2026-10-07T16:01:07.000Z",
+      "callCount": 2138,
+      "sampleCalls": [
+        {
+          "journeyRef": "gtfs:IDFM:TN:SNCF:047ad734-7a37-4962-9a6c-bdf7451af422",
+          "serviceDay": "2026-10-07",
+          "stopRef": "STIF:StopArea:SP:58759:",
+          "order": 17,
+          "lineRef": "STIF:Line::C01742:",
+          "directionRef": 0,
+          "expectedArrival": "2026-10-07T16:02:10.000Z",
+          "expectedDeparture": "2026-10-07T16:02:55.000Z"
+        },
+        {
+          "journeyRef": "gtfs:IDFM:TN:SNCF:047ad734-7a37-4962-9a6c-bdf7451af422",
+          "serviceDay": "2026-10-07",
+          "stopRef": "STIF:StopArea:SP:470549:",
+          "order": 18,
+          "lineRef": "STIF:Line::C01742:",
+          "directionRef": 0,
+          "expectedArrival": "2026-10-07T16:06:32.000Z",
+          "expectedDeparture": "2026-10-07T16:07:12.000Z"
+        },
+        {
+          "journeyRef": "gtfs:IDFM:TN:SNCF:047ad734-7a37-4962-9a6c-bdf7451af422",
+          "serviceDay": "2026-10-07",
+          "stopRef": "STIF:StopArea:SP:43169:",
+          "order": 19,
+          "lineRef": "STIF:Line::C01742:",
+          "directionRef": 0,
+          "expectedArrival": "2026-10-07T16:08:47.000Z",
+          "expectedDeparture": "2026-10-07T16:09:47.000Z"
+        },
+        {
+          "journeyRef": "gtfs:IDFM:TN:SNCF:047ad734-7a37-4962-9a6c-bdf7451af422",
+          "serviceDay": "2026-10-07",
+          "stopRef": "STIF:StopArea:SP:43170:",
+          "order": 20,
+          "lineRef": "STIF:Line::C01742:",
+          "directionRef": 0,
+          "expectedArrival": "2026-10-07T16:11:24.000Z",
+          "expectedDeparture": "2026-10-07T16:12:04.000Z"
+        },
+        {
+          "journeyRef": "gtfs:IDFM:TN:SNCF:047ad734-7a37-4962-9a6c-bdf7451af422",
+          "serviceDay": "2026-10-07",
+          "stopRef": "STIF:StopArea:SP:43171:",
+          "order": 21,
+          "lineRef": "STIF:Line::C01742:",
+          "directionRef": 0,
+          "expectedArrival": "2026-10-07T16:13:51.000Z",
+          "expectedDeparture": "2026-10-07T16:14:31.000Z"
+        },
+        {
+          "journeyRef": "gtfs:IDFM:TN:SNCF:047ad734-7a37-4962-9a6c-bdf7451af422",
+          "serviceDay": "2026-10-07",
+          "stopRef": "STIF:StopArea:SP:58875:",
+          "order": 22,
+          "lineRef": "STIF:Line::C01742:",
+          "directionRef": 0,
+          "expectedArrival": "2026-10-07T16:16:23.000Z",
+          "expectedDeparture": "2026-10-07T16:17:23.000Z"
+        }
+      ],
+      "status": "all_exact_matches",
+      "liveUniqueTrips": 141,
+      "exactTripAndRouteMatches": 141,
+      "missingTripIds": [],
+      "routeMismatchOrDuplicateTripIds": [],
+      "staticSamples": [
+        {
+          "trip_id": "IDFM:TN:SNCF:0359add1-49d1-40c8-aaf5-72e2bf2660fc",
+          "route_id": "IDFM:C01742",
+          "service_id": "IDFM:TN:50450443",
+          "direction_id": "1",
+          "shape_id": "IDFM:shp_2_384"
+        },
+        {
+          "trip_id": "IDFM:TN:SNCF:047ad734-7a37-4962-9a6c-bdf7451af422",
+          "route_id": "IDFM:C01742",
+          "service_id": "IDFM:TN:50450443",
+          "direction_id": "0",
+          "shape_id": "IDFM:shp_2_472"
+        }
+      ]
+    },
+    {
+      "mode": "train",
+      "routeId": "IDFM:C01737",
+      "url": "https://bus-connect-idfm-api.vercel.app/api/idfm/gtfs?routeId=IDFM%3AC01737",
+      "staticRoute": {
+        "route_short_name": "H",
+        "route_type": "2",
+        "agency_id": "IDFM:1046"
+      },
+      "httpStatus": 200,
+      "source": "idfm-gtfs",
+      "fetchedAt": "2026-10-07T16:00:14.206Z",
+      "feedTimestamp": "2026-10-07T15:59:07.000Z",
+      "expiresAt": "2026-10-07T16:01:07.000Z",
+      "callCount": 903,
+      "sampleCalls": [
+        {
+          "journeyRef": "gtfs:IDFM:TN:SNCF:0054cf1c-36f3-4daf-8fdb-1b83547565da",
+          "serviceDay": "2026-10-07",
+          "stopRef": "STIF:StopArea:SP:44411:",
+          "order": 1,
+          "lineRef": "STIF:Line::C01737:",
+          "directionRef": 0,
+          "expectedArrival": null,
+          "expectedDeparture": "2026-10-07T16:23:30.000Z"
+        },
+        {
+          "journeyRef": "gtfs:IDFM:TN:SNCF:0054cf1c-36f3-4daf-8fdb-1b83547565da",
+          "serviceDay": "2026-10-07",
+          "stopRef": "STIF:StopArea:SP:47599:",
+          "order": 2,
+          "lineRef": "STIF:Line::C01737:",
+          "directionRef": 0,
+          "expectedArrival": "2026-10-07T16:24:50.000Z",
+          "expectedDeparture": "2026-10-07T16:25:40.000Z"
+        },
+        {
+          "journeyRef": "gtfs:IDFM:TN:SNCF:0054cf1c-36f3-4daf-8fdb-1b83547565da",
+          "serviceDay": "2026-10-07",
+          "stopRef": "STIF:StopArea:SP:43150:",
+          "order": 3,
+          "lineRef": "STIF:Line::C01737:",
+          "directionRef": 0,
+          "expectedArrival": "2026-10-07T16:28:20.000Z",
+          "expectedDeparture": "2026-10-07T16:29:10.000Z"
+        },
+        {
+          "journeyRef": "gtfs:IDFM:TN:SNCF:0054cf1c-36f3-4daf-8fdb-1b83547565da",
+          "serviceDay": "2026-10-07",
+          "stopRef": "STIF:StopArea:SP:43180:",
+          "order": 4,
+          "lineRef": "STIF:Line::C01737:",
+          "directionRef": 0,
+          "expectedArrival": "2026-10-07T16:31:40.000Z",
+          "expectedDeparture": "2026-10-07T16:32:30.000Z"
+        },
+        {
+          "journeyRef": "gtfs:IDFM:TN:SNCF:0054cf1c-36f3-4daf-8fdb-1b83547565da",
+          "serviceDay": "2026-10-07",
+          "stopRef": "STIF:StopArea:SP:43166:",
+          "order": 5,
+          "lineRef": "STIF:Line::C01737:",
+          "directionRef": 0,
+          "expectedArrival": "2026-10-07T16:35:30.000Z",
+          "expectedDeparture": "2026-10-07T16:36:20.000Z"
+        },
+        {
+          "journeyRef": "gtfs:IDFM:TN:SNCF:0054cf1c-36f3-4daf-8fdb-1b83547565da",
+          "serviceDay": "2026-10-07",
+          "stopRef": "STIF:StopArea:SP:43126:",
+          "order": 6,
+          "lineRef": "STIF:Line::C01737:",
+          "directionRef": 0,
+          "expectedArrival": "2026-10-07T16:39:10.000Z",
+          "expectedDeparture": "2026-10-07T16:40:00.000Z"
+        }
+      ],
+      "status": "all_exact_matches",
+      "liveUniqueTrips": 98,
+      "exactTripAndRouteMatches": 98,
+      "missingTripIds": [],
+      "routeMismatchOrDuplicateTripIds": [],
+      "staticSamples": [
+        {
+          "trip_id": "IDFM:TN:SNCF:0054cf1c-36f3-4daf-8fdb-1b83547565da",
+          "route_id": "IDFM:C01737",
+          "service_id": "IDFM:TN:50450443",
+          "direction_id": "0",
+          "shape_id": "IDFM:shp_2_382"
+        },
+        {
+          "trip_id": "IDFM:TN:SNCF:01d0f10e-3789-487c-98b5-8684413bcefd",
+          "route_id": "IDFM:C01737",
+          "service_id": "IDFM:TN:50450443",
+          "direction_id": "0",
+          "shape_id": "IDFM:shp_2_74"
+        }
+      ]
+    },
+    {
+      "mode": "tram",
+      "routeId": "IDFM:C01389",
+      "url": "https://bus-connect-idfm-api.vercel.app/api/idfm/gtfs?routeId=IDFM%3AC01389",
+      "staticRoute": {
+        "route_short_name": "T1",
+        "route_type": "0",
+        "agency_id": "IDFM:Operator_100"
+      },
+      "httpStatus": 200,
+      "source": "idfm-gtfs",
+      "fetchedAt": "2026-10-07T16:00:14.792Z",
+      "feedTimestamp": "2026-10-07T15:59:07.000Z",
+      "expiresAt": "2026-10-07T16:01:07.000Z",
+      "callCount": 630,
+      "sampleCalls": [
+        {
+          "journeyRef": "gtfs:IDFM:RATP:COU_RATP_011LAJ01L-Ma-Me-J14T012026_254_545818659",
+          "serviceDay": "2026-10-07",
+          "stopRef": "STIF:StopPoint:Q:23310:",
+          "order": 0,
+          "lineRef": "STIF:Line::C01389:",
+          "directionRef": 1,
+          "expectedArrival": "2026-10-07T16:09:07.000Z",
+          "expectedDeparture": "2026-10-07T16:09:07.000Z"
+        },
+        {
+          "journeyRef": "gtfs:IDFM:RATP:COU_RATP_011LAJ01L-Ma-Me-J14T012026_254_545818659",
+          "serviceDay": "2026-10-07",
+          "stopRef": "STIF:StopPoint:Q:23311:",
+          "order": 1,
+          "lineRef": "STIF:Line::C01389:",
+          "directionRef": 1,
+          "expectedArrival": "2026-10-07T16:11:50.000Z",
+          "expectedDeparture": "2026-10-07T16:11:50.000Z"
+        },
+        {
+          "journeyRef": "gtfs:IDFM:RATP:COU_RATP_011LAJ01L-Ma-Me-J14T012026_254_545818659",
+          "serviceDay": "2026-10-07",
+          "stopRef": "STIF:StopPoint:Q:22264:",
+          "order": 2,
+          "lineRef": "STIF:Line::C01389:",
+          "directionRef": 1,
+          "expectedArrival": "2026-10-07T16:14:07.000Z",
+          "expectedDeparture": "2026-10-07T16:14:07.000Z"
+        },
+        {
+          "journeyRef": "gtfs:IDFM:RATP:COU_RATP_011LAJ01L-Ma-Me-J14T012026_254_545818659",
+          "serviceDay": "2026-10-07",
+          "stopRef": "STIF:StopPoint:Q:22257:",
+          "order": 3,
+          "lineRef": "STIF:Line::C01389:",
+          "directionRef": 1,
+          "expectedArrival": "2026-10-07T16:16:33.000Z",
+          "expectedDeparture": "2026-10-07T16:16:33.000Z"
+        },
+        {
+          "journeyRef": "gtfs:IDFM:RATP:COU_RATP_011LAJ01L-Ma-Me-J14T012026_254_545818659",
+          "serviceDay": "2026-10-07",
+          "stopRef": "STIF:StopPoint:Q:22259:",
+          "order": 4,
+          "lineRef": "STIF:Line::C01389:",
+          "directionRef": 1,
+          "expectedArrival": "2026-10-07T16:18:07.000Z",
+          "expectedDeparture": "2026-10-07T16:18:07.000Z"
+        },
+        {
+          "journeyRef": "gtfs:IDFM:RATP:COU_RATP_011LAJ01L-Ma-Me-J14T012026_254_545818659",
+          "serviceDay": "2026-10-07",
+          "stopRef": "STIF:StopPoint:Q:22624:",
+          "order": 5,
+          "lineRef": "STIF:Line::C01389:",
+          "directionRef": 1,
+          "expectedArrival": "2026-10-07T16:21:58.000Z",
+          "expectedDeparture": "2026-10-07T16:21:58.000Z"
+        }
+      ],
+      "status": "all_exact_matches",
+      "liveUniqueTrips": 27,
+      "exactTripAndRouteMatches": 27,
+      "missingTripIds": [],
+      "routeMismatchOrDuplicateTripIds": [],
+      "staticSamples": [
+        {
+          "trip_id": "IDFM:RATP:COU_RATP_011LAJ01L-Ma-Me-J14T012026_254_545818641",
+          "route_id": "IDFM:C01389",
+          "service_id": "IDFM:100000",
+          "direction_id": "1",
+          "shape_id": "IDFM:shp_0_178"
+        },
+        {
+          "trip_id": "IDFM:RATP:COU_RATP_011LAJ01L-Ma-Me-J14T012026_254_545818659",
+          "route_id": "IDFM:C01389",
+          "service_id": "IDFM:100000",
+          "direction_id": "1",
+          "shape_id": "IDFM:shp_0_178"
+        }
+      ]
+    }
+  ],
+  "staticTripCount": 557462,
+  "scopeLimit": "Read-only identity validation. Does not prove active calendars, per-stop sequence, current import success, or full realtime coverage. No production network activation."
+}

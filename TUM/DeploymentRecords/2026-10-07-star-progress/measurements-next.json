@@ -1,0 +1,53 @@
+[
+  {
+    "id": "602",
+    "nextIndex": 0,
+    "stop": "Champ Daguet",
+    "passed": 0,
+    "status": "ready",
+    "metersToNext": 0,
+    "diagramPosition": 0,
+    "progress": 0
+  },
+  {
+    "id": "705",
+    "nextIndex": 9,
+    "stop": "Domaine",
+    "passed": 9,
+    "status": "ready",
+    "metersToNext": 126.88036975241948,
+    "diagramPosition": 8.690387025531074,
+    "progress": 21.103427390233918
+  },
+  {
+    "id": "733",
+    "nextIndex": 15,
+    "stop": "Laënnec",
+    "passed": 15,
+    "status": "ready",
+    "metersToNext": 406.38991396579877,
+    "diagramPosition": 14.3530344544507,
+    "progress": 33.15833030233458
+  },
+  {
+    "id": "740",
+    "nextIndex": 29,
+    "stop": "Lycée Mendès France",
+    "passed": 29,
+    "status": "ready",
+    "metersToNext": 112.92845858788678,
+    "diagramPosition": 28.535670722623138,
+    "progress": 70.06974806014327
+  },
+  {
+    "id": "903",
+    "nextIndex": 21,
+    "stop": "Brest Verdun",
+    "passed": 21,
+    "status": "unavailable",
+    "reason": "off-route",
+    "metersToNext": null,
+    "diagramPosition": null,
+    "progress": null
+  }
+]

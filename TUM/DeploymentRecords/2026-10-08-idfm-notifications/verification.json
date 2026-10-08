@@ -1,0 +1,21 @@
+{
+  "verified_at": "2026-10-08T01:15:37.039310+00:00",
+  "cause": "IDFM is hidden from clients that do not opt in with idfm_static=1; cancellation worker previously returned Route not found before inbox or push creation.",
+  "cancellation_record_id": 22227,
+  "previous_hook_http_status": 200,
+  "previous_hook_result": "Route not found",
+  "fix": "Shared GTFS registry requests idfm_static=1; default URL goes directly to https://gtfs.busconnect.fr. All five consumers redeployed.",
+  "tests_passed": 77,
+  "audience_counts_only": [
+    {
+      "eligible_subscribers": 1,
+      "line_subscribers": 1,
+      "recent_idfm_notifications": 0,
+      "registered_devices": 5
+    }
+  ],
+  "real_notification_sent_for_test": false,
+  "past_event_replayed": false,
+  "phone_push_receipt_verified": false,
+  "scope": "Server functions only; no iOS rebuild required."
+}

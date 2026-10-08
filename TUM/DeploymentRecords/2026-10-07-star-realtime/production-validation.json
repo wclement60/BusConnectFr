@@ -1,0 +1,51 @@
+{
+  "host": "https://www.busconnect.fr",
+  "status": "PASS",
+  "vehicle": {
+    "id": "602",
+    "networkId": "STAR",
+    "routeId": "7-0001",
+    "displayId": "602",
+    "brand": null,
+    "model": null,
+    "line": "C1",
+    "destination": null,
+    "lat": 48.15528106689453,
+    "lon": -1.6714719533920288,
+    "bearing": 163,
+    "recordedAt": "2026-10-07T14:21:07.000Z",
+    "color": "#95C11E",
+    "source": "gtfs-rt",
+    "vehicleType": "bus",
+    "journeyId": "6_MERCREDI-17818881",
+    "directionId": 0,
+    "stopStatus": null,
+    "stopId": "7-2844",
+    "serviceDate": null,
+    "tripStartTime": null,
+    "currentStopSequence": null
+  },
+  "recordedAt": "2026-10-07T14:21:09.000Z",
+  "sourceVersion": "6db36f2cf1463554b3d8598aee2be75735e8ff52c6cb9a26b74e43281788f71c",
+  "scheduledStops": 41,
+  "realtimeStops": 41,
+  "cancelledStops": 0,
+  "elapsedMs": 434,
+  "examples": [
+    {
+      "stop": "Champ Daguet",
+      "scheduled": "2026-10-07T14:27:00.000Z",
+      "expected": "2026-10-07T14:27:00.000Z"
+    },
+    {
+      "stop": "Nobel",
+      "scheduled": "2026-10-07T14:27:52.000Z",
+      "expected": "2026-10-07T14:27:52.000Z"
+    },
+    {
+      "stop": "Ricoquais",
+      "scheduled": "2026-10-07T14:29:09.000Z",
+      "expected": "2026-10-07T14:29:09.000Z"
+    }
+  ]
+}

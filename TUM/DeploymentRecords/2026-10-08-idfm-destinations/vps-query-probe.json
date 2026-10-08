@@ -1,0 +1,492 @@
+{
+  "checkedAt": "2026-10-07T23:46:09.720Z",
+  "baseline": "/opt/busconnect-gtfs/releases/20261008-stop-cities-v1",
+  "candidate": "/opt/busconnect-gtfs/releases/20261008-idfm-destinations-v1",
+  "version": "c0d98d36fae57165933c5fd7b82ffa9ddb76eccca5dc00d4995773f64b192dd0",
+  "cases": [
+    {
+      "name": "V2",
+      "resource": "route",
+      "params": {
+        "route_id": "IDFM:C01361"
+      },
+      "baseline": {
+        "milliseconds": 546
+      },
+      "candidate": {
+        "milliseconds": 566,
+        "warmMilliseconds": 444
+      },
+      "routeName": "Avara - Gymnase Vallée aux Renards ↔ Pasteur"
+    },
+    {
+      "name": "V2",
+      "resource": "directions",
+      "params": {
+        "route_id": "IDFM:C01361"
+      },
+      "baseline": {
+        "milliseconds": 100
+      },
+      "candidate": {
+        "milliseconds": 111,
+        "warmMilliseconds": 3
+      },
+      "destinations": [
+        {
+          "direction": 0,
+          "names": [
+            "Pasteur"
+          ]
+        },
+        {
+          "direction": 1,
+          "names": [
+            "Avara - Gymnase Vallée aux Renards"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "V2",
+      "resource": "trips",
+      "params": {
+        "route_id": "IDFM:C01361",
+        "service_date": "2026-10-08",
+        "limit": "5"
+      },
+      "baseline": {
+        "milliseconds": 96
+      },
+      "candidate": {
+        "milliseconds": 94,
+        "warmMilliseconds": 5
+      },
+      "trips": 5,
+      "examples": [
+        {
+          "trip": "IDFM:PARISSEINEMOBILITES:20709841",
+          "raw": "Aller",
+          "display": "Avara - Gymnase Vallée aux Renards"
+        },
+        {
+          "trip": "IDFM:PARISSEINEMOBILITES:20709842",
+          "raw": "Retour",
+          "display": "Pasteur"
+        },
+        {
+          "trip": "IDFM:PARISSEINEMOBILITES:20709843",
+          "raw": "Aller",
+          "display": "Avara - Gymnase Vallée aux Renards"
+        },
+        {
+          "trip": "IDFM:PARISSEINEMOBILITES:20709850",
+          "raw": "Retour",
+          "display": "Pasteur"
+        },
+        {
+          "trip": "IDFM:PARISSEINEMOBILITES:20709844",
+          "raw": "Aller",
+          "display": "Avara - Gymnase Vallée aux Renards"
+        }
+      ]
+    },
+    {
+      "name": "V2",
+      "resource": "trip",
+      "params": {
+        "trip_id": "IDFM:PARISSEINEMOBILITES:20709841"
+      },
+      "baseline": {
+        "milliseconds": 109
+      },
+      "candidate": {
+        "milliseconds": 104,
+        "warmMilliseconds": 5
+      },
+      "trips": 1,
+      "examples": [
+        {
+          "trip": "IDFM:PARISSEINEMOBILITES:20709841",
+          "raw": "Aller",
+          "display": "Avara - Gymnase Vallée aux Renards"
+        }
+      ]
+    },
+    {
+      "name": "RER B",
+      "resource": "route",
+      "params": {
+        "route_id": "IDFM:C01743"
+      },
+      "baseline": {
+        "milliseconds": 659
+      },
+      "candidate": {
+        "milliseconds": 686,
+        "warmMilliseconds": 580
+      }
+    },
+    {
+      "name": "RER B",
+      "resource": "directions",
+      "params": {
+        "route_id": "IDFM:C01743"
+      },
+      "baseline": {
+        "milliseconds": 135
+      },
+      "candidate": {
+        "milliseconds": 208,
+        "warmMilliseconds": 83
+      },
+      "destinations": [
+        {
+          "direction": 0,
+          "names": [
+            "Aulnay-sous-Bois",
+            "Aéroport CDG 1 (Terminal 3) - RER",
+            "Aéroport Charles de Gaulle 2 (Terminal 2)",
+            "Châtelet - Les Halles",
+            "La Plaine Stade de France",
+            "Mitry - Claye"
+          ]
+        },
+        {
+          "direction": 1,
+          "names": [
+            "Châtelet - Les Halles",
+            "Denfert-Rochereau",
+            "Gare du Nord",
+            "Laplace",
+            "Massy - Palaiseau",
+            "Orsay - Ville",
+            "Robinson",
+            "Saint-Rémy-lès-Chevreuse"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RER B",
+      "resource": "trips",
+      "params": {
+        "route_id": "IDFM:C01743",
+        "service_date": "2026-10-08",
+        "limit": "5"
+      },
+      "baseline": {
+        "milliseconds": 113
+      },
+      "candidate": {
+        "milliseconds": 115,
+        "warmMilliseconds": 15
+      },
+      "trips": 5,
+      "examples": [
+        {
+          "trip": "IDFM:TN:SNCF:ac7bd91b-b43b-4e9d-92c5-4634fc2c75dd",
+          "raw": "SCAL",
+          "display": "Robinson"
+        },
+        {
+          "trip": "IDFM:TN:SNCF:ea48d5f8-ecf1-47f3-84fe-3083a7ec1e59",
+          "raw": "KDIT",
+          "display": "Massy - Palaiseau"
+        },
+        {
+          "trip": "IDFM:TN:SNCF:b763e99b-497f-4c35-880e-cbf2d5d7e1ab",
+          "raw": "SCAL",
+          "display": "Robinson"
+        },
+        {
+          "trip": "IDFM:TN:SNCF:2d4617f0-a154-4428-9cf0-58ad098992af",
+          "raw": "MITA",
+          "display": "Châtelet - Les Halles"
+        },
+        {
+          "trip": "IDFM:TN:SNCF:4367c0fd-cb3f-4973-bbad-6880c9814713",
+          "raw": "PEPE",
+          "display": "Saint-Rémy-lès-Chevreuse"
+        }
+      ]
+    },
+    {
+      "name": "RER B",
+      "resource": "trip",
+      "params": {
+        "trip_id": "IDFM:TN:SNCF:ac7bd91b-b43b-4e9d-92c5-4634fc2c75dd"
+      },
+      "baseline": {
+        "milliseconds": 123
+      },
+      "candidate": {
+        "milliseconds": 104,
+        "warmMilliseconds": 3
+      },
+      "trips": 1,
+      "examples": [
+        {
+          "trip": "IDFM:TN:SNCF:ac7bd91b-b43b-4e9d-92c5-4634fc2c75dd",
+          "raw": "SCAL",
+          "display": "Robinson"
+        }
+      ]
+    },
+    {
+      "name": "catalogue1000",
+      "resource": "routes",
+      "params": {
+        "limit": 1000
+      },
+      "baseline": {
+        "milliseconds": 1754
+      },
+      "candidate": {
+        "milliseconds": 2242,
+        "warmMilliseconds": 1923
+      }
+    },
+    {
+      "name": "V2",
+      "resource": "departures",
+      "params": {
+        "stop_id": "IDFM:10449",
+        "service_date": "2026-10-08",
+        "limit": 100
+      },
+      "baseline": {
+        "milliseconds": 105
+      },
+      "candidate": {
+        "milliseconds": 106,
+        "warmMilliseconds": 11
+      },
+      "trips": 61,
+      "examples": [
+        {
+          "trip": "IDFM:ratp_cap_pompadour:local-263566-C01205-56654",
+          "raw": "Porte d'Italie",
+          "display": "Porte d'Italie"
+        },
+        {
+          "trip": "IDFM:ratp_cap_pompadour:local-263566-C01205-56629",
+          "raw": "Porte d'Italie",
+          "display": "Porte d'Italie"
+        },
+        {
+          "trip": "IDFM:PARISSEINEMOBILITES:20709841",
+          "raw": "Aller",
+          "display": "Avara - Gymnase Vallée aux Renards"
+        },
+        {
+          "trip": "IDFM:ratp_cap_pompadour:local-263566-C01205-56641",
+          "raw": "Porte d'Italie",
+          "display": "Porte d'Italie"
+        },
+        {
+          "trip": "IDFM:ratp_cap_pompadour:local-263566-C01205-56647",
+          "raw": "Porte d'Italie",
+          "display": "Porte d'Italie"
+        }
+      ]
+    },
+    {
+      "name": "V2",
+      "resource": "planner-timetable",
+      "params": {
+        "stop_id": "IDFM:10449",
+        "service_date": "2026-10-08",
+        "from": "00:00:00",
+        "until": "04:00:00",
+        "limit": 20
+      },
+      "baseline": {
+        "milliseconds": 91
+      },
+      "candidate": {
+        "milliseconds": 100,
+        "warmMilliseconds": 7
+      }
+    },
+    {
+      "name": "RER B",
+      "resource": "departures",
+      "params": {
+        "stop_id": "IDFM:monomodalStopPlace:45102",
+        "service_date": "2026-10-08",
+        "limit": 100
+      },
+      "baseline": {
+        "milliseconds": 122
+      },
+      "candidate": {
+        "milliseconds": 128,
+        "warmMilliseconds": 22
+      },
+      "trips": 100,
+      "examples": [
+        {
+          "trip": "IDFM:TN:SNCF:ac7bd91b-b43b-4e9d-92c5-4634fc2c75dd",
+          "raw": "SCAL",
+          "display": "Robinson"
+        },
+        {
+          "trip": "IDFM:TN:SNCF:ea48d5f8-ecf1-47f3-84fe-3083a7ec1e59",
+          "raw": "KDIT",
+          "display": "Massy - Palaiseau"
+        },
+        {
+          "trip": "IDFM:TN:SNCF:b763e99b-497f-4c35-880e-cbf2d5d7e1ab",
+          "raw": "SCAL",
+          "display": "Robinson"
+        },
+        {
+          "trip": "IDFM:TN:SNCF:14e718aa-d1bc-41a7-a45c-1b475eb587b8",
+          "raw": "OZRA",
+          "display": "Torcy"
+        },
+        {
+          "trip": "IDFM:TN:SNCF:4367c0fd-cb3f-4973-bbad-6880c9814713",
+          "raw": "PEPE",
+          "display": "Saint-Rémy-lès-Chevreuse"
+        }
+      ]
+    },
+    {
+      "name": "RER B",
+      "resource": "planner-timetable",
+      "params": {
+        "stop_id": "IDFM:monomodalStopPlace:45102",
+        "service_date": "2026-10-08",
+        "from": "00:00:00",
+        "until": "04:00:00",
+        "limit": 20
+      },
+      "baseline": {
+        "milliseconds": 232
+      },
+      "candidate": {
+        "milliseconds": 206,
+        "warmMilliseconds": 91
+      },
+      "trips": 16,
+      "examples": [
+        {
+          "trip": "IDFM:TN:SNCF:ac7bd91b-b43b-4e9d-92c5-4634fc2c75dd",
+          "raw": "SCAL",
+          "display": "Robinson"
+        },
+        {
+          "trip": "IDFM:TN:SNCF:ea48d5f8-ecf1-47f3-84fe-3083a7ec1e59",
+          "raw": "KDIT",
+          "display": "Massy - Palaiseau"
+        },
+        {
+          "trip": "IDFM:TN:SNCF:b763e99b-497f-4c35-880e-cbf2d5d7e1ab",
+          "raw": "SCAL",
+          "display": "Robinson"
+        },
+        {
+          "trip": "IDFM:TN:SNCF:14e718aa-d1bc-41a7-a45c-1b475eb587b8",
+          "raw": "OZRA",
+          "display": "Torcy"
+        },
+        {
+          "trip": "IDFM:TN:SNCF:4367c0fd-cb3f-4973-bbad-6880c9814713",
+          "raw": "PEPE",
+          "display": "Saint-Rémy-lès-Chevreuse"
+        }
+      ]
+    },
+    {
+      "name": "RER B",
+      "resource": "trips",
+      "params": {
+        "route_id": "IDFM:C01743",
+        "service_date": "2026-10-08",
+        "limit": 1000
+      },
+      "baseline": {
+        "milliseconds": 132
+      },
+      "candidate": {
+        "milliseconds": 151,
+        "warmMilliseconds": 52
+      },
+      "trips": 547,
+      "examples": [
+        {
+          "trip": "IDFM:TN:SNCF:ac7bd91b-b43b-4e9d-92c5-4634fc2c75dd",
+          "raw": "SCAL",
+          "display": "Robinson"
+        },
+        {
+          "trip": "IDFM:TN:SNCF:ea48d5f8-ecf1-47f3-84fe-3083a7ec1e59",
+          "raw": "KDIT",
+          "display": "Massy - Palaiseau"
+        },
+        {
+          "trip": "IDFM:TN:SNCF:b763e99b-497f-4c35-880e-cbf2d5d7e1ab",
+          "raw": "SCAL",
+          "display": "Robinson"
+        },
+        {
+          "trip": "IDFM:TN:SNCF:2d4617f0-a154-4428-9cf0-58ad098992af",
+          "raw": "MITA",
+          "display": "Châtelet - Les Halles"
+        },
+        {
+          "trip": "IDFM:TN:SNCF:4367c0fd-cb3f-4973-bbad-6880c9814713",
+          "raw": "PEPE",
+          "display": "Saint-Rémy-lès-Chevreuse"
+        }
+      ]
+    },
+    {
+      "name": "V2",
+      "resource": "trips",
+      "params": {
+        "route_id": "IDFM:C01361",
+        "service_date": "2026-10-08",
+        "limit": 1000
+      },
+      "baseline": {
+        "milliseconds": 94
+      },
+      "candidate": {
+        "milliseconds": 102,
+        "warmMilliseconds": 4
+      },
+      "trips": 20,
+      "examples": [
+        {
+          "trip": "IDFM:PARISSEINEMOBILITES:20709841",
+          "raw": "Aller",
+          "display": "Avara - Gymnase Vallée aux Renards"
+        },
+        {
+          "trip": "IDFM:PARISSEINEMOBILITES:20709842",
+          "raw": "Retour",
+          "display": "Pasteur"
+        },
+        {
+          "trip": "IDFM:PARISSEINEMOBILITES:20709843",
+          "raw": "Aller",
+          "display": "Avara - Gymnase Vallée aux Renards"
+        },
+        {
+          "trip": "IDFM:PARISSEINEMOBILITES:20709850",
+          "raw": "Retour",
+          "display": "Pasteur"
+        },
+        {
+          "trip": "IDFM:PARISSEINEMOBILITES:20709844",
+          "raw": "Aller",
+          "display": "Avara - Gymnase Vallée aux Renards"
+        }
+      ]
+    }
+  ],
+  "status": "passed"
+}

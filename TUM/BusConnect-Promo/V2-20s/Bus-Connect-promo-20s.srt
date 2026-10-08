@@ -1,0 +1,19 @@
+1
+00:00:00,420 --> 00:00:03,041
+Avec Bus Connect, vos trajets deviennent plus simples.
+
+2
+00:00:03,640 --> 00:00:05,382
+Consultez les prochains passages.
+
+3
+00:00:06,950 --> 00:00:08,896
+Repérez votre bus sur la carte.
+
+4
+00:00:10,500 --> 00:00:13,039
+Retrouvez vos arrêts favoris et les infos trafic.
+
+5
+00:00:15,600 --> 00:00:19,212
+Bus Connect. Moins chercher. Mieux bouger.

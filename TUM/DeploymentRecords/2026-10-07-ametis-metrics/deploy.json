@@ -1,0 +1,33 @@
+{
+  "status": "ok",
+  "deployment": {
+    "id": "dpl_EBH7sxnEBomByf8chBKyy3RPoQHd",
+    "url": "https://bus-connect-cpy3jx8li-busconnect.vercel.app",
+    "inspectorUrl": "https://vercel.com/busconnect/bus-connect-fr/EBH7sxnEBomByf8chBKyy3RPoQHd",
+    "readyState": "READY",
+    "target": "production",
+    "deploymentApiUrl": "https://api.vercel.com/v13/deployments/dpl_EBH7sxnEBomByf8chBKyy3RPoQHd",
+    "buildMachine": {
+      "cores": 4,
+      "memory": 8192,
+      "machine": "standard",
+      "selectionType": "elastic",
+      "selectionSource": "elastic-algorithm"
+    }
+  },
+  "message": "Deployment bus-connect-cpy3jx8li-busconnect.vercel.app ready.",
+  "next": [
+    {
+      "command": "vercel curl https://bus-connect-cpy3jx8li-busconnect.vercel.app",
+      "when": "Verify deployment, including when Deployment Protection is enabled"
+    },
+    {
+      "command": "vercel inspect bus-connect-cpy3jx8li-busconnect.vercel.app --scope busconnect",
+      "when": "Inspect deployment"
+    },
+    {
+      "command": "vercel deploy --prod --scope busconnect",
+      "when": "Promote to production"
+    }
+  ]
+}

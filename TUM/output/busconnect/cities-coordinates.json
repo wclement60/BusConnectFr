@@ -1,0 +1,266 @@
+[
+  {
+    "name": "Beauvais",
+    "code": "60057",
+    "longitude": 2.0877,
+    "latitude": 49.4425,
+    "department": "60",
+    "source": "https://geo.api.gouv.fr/communes?nom=Beauvais&boost=population&limit=1&fields=nom%2Ccentre%2CcodeDepartement&codeDepartement=60"
+  },
+  {
+    "name": "Creil",
+    "code": "60175",
+    "longitude": 2.4841,
+    "latitude": 49.2557,
+    "department": "60",
+    "source": "https://geo.api.gouv.fr/communes?nom=Creil&boost=population&limit=1&fields=nom%2Ccentre%2CcodeDepartement&codeDepartement=60"
+  },
+  {
+    "name": "Compiègne",
+    "code": "60159",
+    "longitude": 2.8547,
+    "latitude": 49.4006,
+    "department": "60",
+    "source": "https://geo.api.gouv.fr/communes?nom=Compi%C3%A8gne&boost=population&limit=1&fields=nom%2Ccentre%2CcodeDepartement&codeDepartement=60"
+  },
+  {
+    "name": "Chantilly",
+    "code": "60141",
+    "longitude": 2.4876,
+    "latitude": 49.18,
+    "department": "60",
+    "source": "https://geo.api.gouv.fr/communes?nom=Chantilly&boost=population&limit=1&fields=nom%2Ccentre%2CcodeDepartement&codeDepartement=60"
+  },
+  {
+    "name": "Senlis",
+    "code": "60612",
+    "longitude": 2.5912,
+    "latitude": 49.2156,
+    "department": "60",
+    "source": "https://geo.api.gouv.fr/communes?nom=Senlis&boost=population&limit=1&fields=nom%2Ccentre%2CcodeDepartement&codeDepartement=60"
+  },
+  {
+    "name": "Noyon",
+    "code": "60471",
+    "longitude": 3.0074,
+    "latitude": 49.578,
+    "department": "60",
+    "source": "https://geo.api.gouv.fr/communes?nom=Noyon&boost=population&limit=1&fields=nom%2Ccentre%2CcodeDepartement&codeDepartement=60"
+  },
+  {
+    "name": "Clermont",
+    "code": "60157",
+    "longitude": 2.4099,
+    "latitude": 49.3782,
+    "department": "60",
+    "source": "https://geo.api.gouv.fr/communes?nom=Clermont&boost=population&limit=1&fields=nom%2Ccentre%2CcodeDepartement&codeDepartement=60"
+  },
+  {
+    "name": "Méru",
+    "code": "60395",
+    "longitude": 2.1298,
+    "latitude": 49.2459,
+    "department": "60",
+    "source": "https://geo.api.gouv.fr/communes?nom=M%C3%A9ru&boost=population&limit=1&fields=nom%2Ccentre%2CcodeDepartement&codeDepartement=60"
+  },
+  {
+    "name": "Liancourt",
+    "code": "60360",
+    "longitude": 2.4656,
+    "latitude": 49.3296,
+    "department": "60",
+    "source": "https://geo.api.gouv.fr/communes?nom=Liancourt&boost=population&limit=1&fields=nom%2Ccentre%2CcodeDepartement&codeDepartement=60"
+  },
+  {
+    "name": "Crépy-en-Valois",
+    "code": "60176",
+    "longitude": 2.8998,
+    "latitude": 49.2366,
+    "department": "60",
+    "source": "https://geo.api.gouv.fr/communes?nom=Cr%C3%A9py-en-Valois&boost=population&limit=1&fields=nom%2Ccentre%2CcodeDepartement&codeDepartement=60"
+  },
+  {
+    "name": "Estrées-Saint-Denis",
+    "code": "60223",
+    "longitude": 2.6305,
+    "latitude": 49.426,
+    "department": "60",
+    "source": "https://geo.api.gouv.fr/communes?nom=Estr%C3%A9es-Saint-Denis&boost=population&limit=1&fields=nom%2Ccentre%2CcodeDepartement&codeDepartement=60"
+  },
+  {
+    "name": "Neuilly-en-Thelle",
+    "code": "60450",
+    "longitude": 2.2769,
+    "latitude": 49.2281,
+    "department": "60",
+    "source": "https://geo.api.gouv.fr/communes?nom=Neuilly-en-Thelle&boost=population&limit=1&fields=nom%2Ccentre%2CcodeDepartement&codeDepartement=60"
+  },
+  {
+    "name": "Pont-Sainte-Maxence",
+    "code": "60509",
+    "longitude": 2.6151,
+    "latitude": 49.308,
+    "department": "60",
+    "source": "https://geo.api.gouv.fr/communes?nom=Pont-Sainte-Maxence&boost=population&limit=1&fields=nom%2Ccentre%2CcodeDepartement&codeDepartement=60"
+  },
+  {
+    "name": "Amiens",
+    "code": "80021",
+    "longitude": 2.2847,
+    "latitude": 49.8987,
+    "department": "80",
+    "source": "https://geo.api.gouv.fr/communes?nom=Amiens&boost=population&limit=1&fields=nom%2Ccentre%2CcodeDepartement"
+  },
+  {
+    "name": "Angers",
+    "code": "49007",
+    "longitude": -0.5629,
+    "latitude": 47.4819,
+    "department": "49",
+    "source": "https://geo.api.gouv.fr/communes?nom=Angers&boost=population&limit=1&fields=nom%2Ccentre%2CcodeDepartement"
+  },
+  {
+    "name": "Bordeaux",
+    "code": "33063",
+    "longitude": -0.5848,
+    "latitude": 44.8624,
+    "department": "33",
+    "source": "https://geo.api.gouv.fr/communes?nom=Bordeaux&boost=population&limit=1&fields=nom%2Ccentre%2CcodeDepartement"
+  },
+  {
+    "name": "Bourges",
+    "code": "18033",
+    "longitude": 2.3983,
+    "latitude": 47.078,
+    "department": "18",
+    "source": "https://geo.api.gouv.fr/communes?nom=Bourges&boost=population&limit=1&fields=nom%2Ccentre%2CcodeDepartement"
+  },
+  {
+    "name": "Brest",
+    "code": "29019",
+    "longitude": -4.4996,
+    "latitude": 48.4085,
+    "department": "29",
+    "source": "https://geo.api.gouv.fr/communes?nom=Brest&boost=population&limit=1&fields=nom%2Ccentre%2CcodeDepartement"
+  },
+  {
+    "name": "Cannes",
+    "code": "06029",
+    "longitude": 7.0152,
+    "latitude": 43.5454,
+    "department": "06",
+    "source": "https://geo.api.gouv.fr/communes?nom=Cannes&boost=population&limit=1&fields=nom%2Ccentre%2CcodeDepartement"
+  },
+  {
+    "name": "Dunkerque",
+    "code": "59183",
+    "longitude": 2.3431,
+    "latitude": 51.0183,
+    "department": "59",
+    "source": "https://geo.api.gouv.fr/communes?nom=Dunkerque&boost=population&limit=1&fields=nom%2Ccentre%2CcodeDepartement"
+  },
+  {
+    "name": "Fréjus",
+    "code": "83061",
+    "longitude": 6.7848,
+    "latitude": 43.4553,
+    "department": "83",
+    "source": "https://geo.api.gouv.fr/communes?nom=Fr%C3%A9jus&boost=population&limit=1&fields=nom%2Ccentre%2CcodeDepartement"
+  },
+  {
+    "name": "Le Havre",
+    "code": "76351",
+    "longitude": 0.1312,
+    "latitude": 49.4958,
+    "department": "76",
+    "source": "https://geo.api.gouv.fr/communes?nom=Le+Havre&boost=population&limit=1&fields=nom%2Ccentre%2CcodeDepartement"
+  },
+  {
+    "name": "Le Mans",
+    "code": "72181",
+    "longitude": 0.1957,
+    "latitude": 47.9819,
+    "department": "72",
+    "source": "https://geo.api.gouv.fr/communes?nom=Le+Mans&boost=population&limit=1&fields=nom%2Ccentre%2CcodeDepartement"
+  },
+  {
+    "name": "Lens",
+    "code": "62498",
+    "longitude": 2.8191,
+    "latitude": 50.4395,
+    "department": "62",
+    "source": "https://geo.api.gouv.fr/communes?nom=Lens&boost=population&limit=1&fields=nom%2Ccentre%2CcodeDepartement"
+  },
+  {
+    "name": "Lille",
+    "code": "59350",
+    "longitude": 3.0468,
+    "latitude": 50.6311,
+    "department": "59",
+    "source": "https://geo.api.gouv.fr/communes?nom=Lille&boost=population&limit=1&fields=nom%2Ccentre%2CcodeDepartement"
+  },
+  {
+    "name": "Lisieux",
+    "code": "14366",
+    "longitude": 0.2426,
+    "latitude": 49.1478,
+    "department": "14",
+    "source": "https://geo.api.gouv.fr/communes?nom=Lisieux&boost=population&limit=1&fields=nom%2Ccentre%2CcodeDepartement"
+  },
+  {
+    "name": "Marseille",
+    "code": "13055",
+    "longitude": 5.3806,
+    "latitude": 43.2803,
+    "department": "13",
+    "source": "https://geo.api.gouv.fr/communes?nom=Marseille&boost=population&limit=1&fields=nom%2Ccentre%2CcodeDepartement"
+  },
+  {
+    "name": "Montbéliard",
+    "code": "25388",
+    "longitude": 6.7834,
+    "latitude": 47.5168,
+    "department": "25",
+    "source": "https://geo.api.gouv.fr/communes?nom=Montb%C3%A9liard&boost=population&limit=1&fields=nom%2Ccentre%2CcodeDepartement"
+  },
+  {
+    "name": "Nice",
+    "code": "06088",
+    "longitude": 7.2528,
+    "latitude": 43.7032,
+    "department": "06",
+    "source": "https://geo.api.gouv.fr/communes?nom=Nice&boost=population&limit=1&fields=nom%2Ccentre%2CcodeDepartement"
+  },
+  {
+    "name": "Perpignan",
+    "code": "66136",
+    "longitude": 2.9045,
+    "latitude": 42.699,
+    "department": "66",
+    "source": "https://geo.api.gouv.fr/communes?nom=Perpignan&boost=population&limit=1&fields=nom%2Ccentre%2CcodeDepartement"
+  },
+  {
+    "name": "Rennes",
+    "code": "35238",
+    "longitude": -1.6884,
+    "latitude": 48.1159,
+    "department": "35",
+    "source": "https://geo.api.gouv.fr/communes?nom=Rennes&boost=population&limit=1&fields=nom%2Ccentre%2CcodeDepartement"
+  },
+  {
+    "name": "Saint-Brieuc",
+    "code": "22278",
+    "longitude": -2.7657,
+    "latitude": 48.5108,
+    "department": "22",
+    "source": "https://geo.api.gouv.fr/communes?nom=Saint-Brieuc&boost=population&limit=1&fields=nom%2Ccentre%2CcodeDepartement"
+  },
+  {
+    "name": "Yvetot",
+    "code": "76758",
+    "longitude": 0.7685,
+    "latitude": 49.6183,
+    "department": "76",
+    "source": "https://geo.api.gouv.fr/communes?nom=Yvetot&boost=population&limit=1&fields=nom%2Ccentre%2CcodeDepartement"
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "scope": "IDFM lines header restored; bus directory grouped by agency_id",
+  "app_store_published": false,
+  "simulator_installed": true,
+  "build": "BUILD SUCCEEDED, signed Debug iOS Simulator",
+  "tests": {
+    "bus_agency_grouping": 163,
+    "vps_catalogue": 80,
+    "total": 243
+  },
+  "ui_verified": [
+    "Shared green default-network header with subtitle",
+    "Existing favorite routes with destinations",
+    "IDFM bus agencies displayed in alphabetical agency_id order, with per-agency route counts"
+  ],
+  "public_catalogue": {
+    "buses": 1967,
+    "agency_groups": 61,
+    "missing_agency_ids": 0
+  },
+  "notes": [
+    "Agency IDs are technical GTFS identifiers, displayed as supplied by the feed",
+    "Other modes retain the existing directory behavior",
+    "Grouping and agency search do not change favorite route identity"
+  ]
+}

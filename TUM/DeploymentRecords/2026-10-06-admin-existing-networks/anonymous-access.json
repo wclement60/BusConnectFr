@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "unauthenticatedStatus": 401,
+  "cacheControl": "private, no-store",
+  "noCatalogueExposed": true
+}

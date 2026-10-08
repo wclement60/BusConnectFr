@@ -1,0 +1,31 @@
+{
+  "schema_version": "1",
+  "source_url": "https://etalab-datasets.geo.data.gouv.fr/contours-administratifs/2026/geojson/communes-5m.geojson.gz",
+  "license": "ODbL-1.0",
+  "version": "2026",
+  "source_sha256_compressed": "0a315fa7707bd66c779e703a2de2d5ab88e53303df02e1aabde5071f7230a362",
+  "built_at": "2026-10-07T23:24:39.001370+00:00",
+  "source_bytes_compressed": "89956679",
+  "features": "35014",
+  "municipalities": "34969",
+  "polygons": "44692",
+  "rings": "44788",
+  "points": "13515497",
+  "excluded_arrondissements": "45",
+  "counts": {
+    "features": 35014,
+    "municipalities": 34969,
+    "polygons": 44692,
+    "rings": 44788,
+    "points": 13515497,
+    "excluded_arrondissements": 45
+  },
+  "database_bytes": 319152128,
+  "database_sha256": "927207e4757ed801902fcede9d2e7f1a1102029b87547bc5ad67a6bf67f037b2",
+  "download": {
+    "url": "/geography/municipalities-2026.sqlite.gz",
+    "bytes": 94182970,
+    "sha256": "af99187fa34d0361c025b18a4b7597a3e3f208257f34af49be0df7749d9fc996",
+    "compression": "gzip, level 6, mtime 0, empty filename"
+  }
+}

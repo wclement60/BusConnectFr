@@ -1,0 +1,108 @@
+{
+  "date": "2026-10-07",
+  "checks": [
+    {
+      "resource": "/v1/networks",
+      "status": 200,
+      "bytes": 1871,
+      "ms": 69
+    },
+    {
+      "resource": "/v1/networks/STAR/routes?version=6db36f2cf1463554b3d8598aee2be75735e8ff52c6cb9a26b74e43281788f71c&limit=1000",
+      "status": 200,
+      "bytes": 43561,
+      "ms": 6183
+    },
+    {
+      "resource": "/v1/networks/STAR/next-route-trips?version=6db36f2cf1463554b3d8598aee2be75735e8ff52c6cb9a26b74e43281788f71c&route_id=7-0001&service_date=2026-10-07&from=12%3A00%3A00&limit=3",
+      "status": 200,
+      "bytes": 1192,
+      "ms": 36
+    },
+    {
+      "resource": "/v1/networks/STAR/trip?version=6db36f2cf1463554b3d8598aee2be75735e8ff52c6cb9a26b74e43281788f71c&trip_id=6_MERCREDI-17818807",
+      "status": 200,
+      "bytes": 18132,
+      "ms": 13
+    },
+    {
+      "resource": "/v1/networks/STAR/route-patterns?version=6db36f2cf1463554b3d8598aee2be75735e8ff52c6cb9a26b74e43281788f71c&route_id=7-0001&limit=60",
+      "status": 200,
+      "bytes": 697,
+      "ms": 14
+    },
+    {
+      "resource": "/v1/networks/STAR/map-data?version=6db36f2cf1463554b3d8598aee2be75735e8ff52c6cb9a26b74e43281788f71c",
+      "status": 200,
+      "bytes": 1834353,
+      "ms": 2490
+    },
+    {
+      "resource": "/v1/networks/STAR/nearby-stops?version=6db36f2cf1463554b3d8598aee2be75735e8ff52c6cb9a26b74e43281788f71c&lat=48.08553&lon=-1.604044&radius=400&limit=50",
+      "status": 200,
+      "bytes": 1436,
+      "ms": 18
+    },
+    {
+      "resource": "/v1/networks/STAR/planner-timetable?version=6db36f2cf1463554b3d8598aee2be75735e8ff52c6cb9a26b74e43281788f71c&service_date=2026-10-07&from=12%3A00%3A00&until=16%3A00%3A00&stop_id=7-3028",
+      "status": 200,
+      "bytes": 1025365,
+      "ms": 107
+    },
+    {
+      "resource": "/v1/networks/STAR/planner-departures?version=6db36f2cf1463554b3d8598aee2be75735e8ff52c6cb9a26b74e43281788f71c&service_date=2026-10-07&from=12%3A00%3A00&days=1&stop_id=7-3028",
+      "status": 200,
+      "bytes": 62028,
+      "ms": 38
+    },
+    {
+      "resource": "/v1/networks/tbm/routes?version=bd1f8afdadb76774f83827ec62575455f162a4c0d7b9934feee61b4c3191a18e&limit=1000",
+      "status": 200,
+      "bytes": 43395,
+      "ms": 17
+    },
+    {
+      "resource": "/v1/networks/tbm/next-route-trips?version=bd1f8afdadb76774f83827ec62575455f162a4c0d7b9934feee61b4c3191a18e&route_id=01&service_date=2026-10-07&from=12%3A00%3A00&limit=3",
+      "status": 200,
+      "bytes": 1110,
+      "ms": 36
+    },
+    {
+      "resource": "/v1/networks/tbm/trip?version=bd1f8afdadb76774f83827ec62575455f162a4c0d7b9934feee61b4c3191a18e&trip_id=b_268435656_7",
+      "status": 200,
+      "bytes": 23669,
+      "ms": 16
+    },
+    {
+      "resource": "/v1/networks/tbm/route-patterns?version=bd1f8afdadb76774f83827ec62575455f162a4c0d7b9934feee61b4c3191a18e&route_id=01&limit=60",
+      "status": 200,
+      "bytes": 545,
+      "ms": 13
+    },
+    {
+      "resource": "/v1/networks/tbm/map-data?version=bd1f8afdadb76774f83827ec62575455f162a4c0d7b9934feee61b4c3191a18e",
+      "status": 200,
+      "bytes": 2337238,
+      "ms": 5258
+    },
+    {
+      "resource": "/v1/networks/tbm/nearby-stops?version=bd1f8afdadb76774f83827ec62575455f162a4c0d7b9934feee61b4c3191a18e&lat=44.845019&lon=-0.684248&radius=400&limit=50",
+      "status": 200,
+      "bytes": 2077,
+      "ms": 16
+    },
+    {
+      "resource": "/v1/networks/tbm/planner-timetable?version=bd1f8afdadb76774f83827ec62575455f162a4c0d7b9934feee61b4c3191a18e&service_date=2026-10-07&from=12%3A00%3A00&until=16%3A00%3A00&stop_id=2239",
+      "status": 200,
+      "bytes": 974836,
+      "ms": 137
+    },
+    {
+      "resource": "/v1/networks/tbm/planner-departures?version=bd1f8afdadb76774f83827ec62575455f162a4c0d7b9934feee61b4c3191a18e&service_date=2026-10-07&from=12%3A00%3A00&days=1&stop_id=2239",
+      "status": 200,
+      "bytes": 42779,
+      "ms": 35
+    }
+  ],
+  "status": "PASS"
+}

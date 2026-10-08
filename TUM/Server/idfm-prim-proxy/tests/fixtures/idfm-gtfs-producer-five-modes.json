@@ -1,0 +1,1117 @@
+{
+  "header": {
+    "gtfsRealtimeVersion": "2.0",
+    "incrementality": 0,
+    "timestamp": 1790594888
+  },
+  "entity": [
+    {
+      "id": "IDFM:RCPLAINESAINTDENIS:50163912",
+      "tripUpdate": {
+        "trip": {
+          "tripId": "IDFM:RCPLAINESAINTDENIS:50163912",
+          "startDate": "20260928",
+          "scheduleRelationship": 0,
+          "routeId": "IDFM:C01680",
+          "directionId": 1
+        },
+        "stopTimeUpdate": [
+          {
+            "stopSequence": 1,
+            "arrival": {
+              "time": 1790595346
+            },
+            "departure": {
+              "time": 1790595346
+            },
+            "stopId": "IDFM:36330"
+          },
+          {
+            "stopSequence": 2,
+            "arrival": {
+              "time": 1790595466
+            },
+            "departure": {
+              "time": 1790595466
+            },
+            "stopId": "IDFM:40025"
+          },
+          {
+            "stopSequence": 3,
+            "arrival": {
+              "time": 1790595586
+            },
+            "departure": {
+              "time": 1790595586
+            },
+            "stopId": "IDFM:483908"
+          },
+          {
+            "stopSequence": 4,
+            "arrival": {
+              "time": 1790595646
+            },
+            "departure": {
+              "time": 1790595646
+            },
+            "stopId": "IDFM:22843"
+          },
+          {
+            "stopSequence": 5,
+            "arrival": {
+              "time": 1790595766
+            },
+            "departure": {
+              "time": 1790595766
+            },
+            "stopId": "IDFM:8454"
+          },
+          {
+            "stopSequence": 6,
+            "arrival": {
+              "time": 1790595946
+            },
+            "departure": {
+              "time": 1790595946
+            },
+            "stopId": "IDFM:22837"
+          },
+          {
+            "stopSequence": 7,
+            "arrival": {
+              "time": 1790596006
+            },
+            "departure": {
+              "time": 1790596006
+            },
+            "stopId": "IDFM:22838"
+          },
+          {
+            "stopSequence": 8,
+            "arrival": {
+              "time": 1790596186
+            },
+            "departure": {
+              "time": 1790596186
+            },
+            "stopId": "IDFM:420551"
+          },
+          {
+            "stopSequence": 9,
+            "arrival": {
+              "time": 1790596306
+            },
+            "departure": {
+              "time": 1790596306
+            },
+            "stopId": "IDFM:491014"
+          },
+          {
+            "stopSequence": 10,
+            "arrival": {
+              "time": 1790596426
+            },
+            "departure": {
+              "time": 1790596426
+            },
+            "stopId": "IDFM:491013"
+          },
+          {
+            "stopSequence": 11,
+            "arrival": {
+              "time": 1790596546
+            },
+            "departure": {
+              "time": 1790596546
+            },
+            "stopId": "IDFM:491012"
+          },
+          {
+            "stopSequence": 12,
+            "arrival": {
+              "time": 1790596726
+            },
+            "departure": {
+              "time": 1790596726
+            },
+            "stopId": "IDFM:491011"
+          },
+          {
+            "stopSequence": 13,
+            "arrival": {
+              "time": 1790596906
+            },
+            "departure": {
+              "time": 1790596906
+            },
+            "stopId": "IDFM:491726"
+          },
+          {
+            "stopSequence": 14,
+            "arrival": {
+              "time": 1790597146
+            },
+            "departure": {
+              "time": 1790597146
+            },
+            "stopId": "IDFM:22841"
+          },
+          {
+            "stopSequence": 15,
+            "arrival": {
+              "time": 1790597326
+            },
+            "departure": {
+              "time": 1790597326
+            },
+            "stopId": "IDFM:27889"
+          },
+          {
+            "stopSequence": 16,
+            "arrival": {
+              "time": 1790597566
+            },
+            "departure": {
+              "time": 1790597566
+            },
+            "stopId": "IDFM:22823"
+          },
+          {
+            "stopSequence": 17,
+            "arrival": {
+              "time": 1790597746
+            },
+            "departure": {
+              "time": 1790597746
+            },
+            "stopId": "IDFM:490812"
+          }
+        ]
+      }
+    },
+    {
+      "id": "IDFM:RATP:COU_RATP_02JOCAMELIA4_2026_Nat214Nat226-12",
+      "tripUpdate": {
+        "trip": {
+          "tripId": "IDFM:RATP:COU_RATP_02JOCAMELIA4_2026_Nat214Nat226-12",
+          "startDate": "20260928",
+          "scheduleRelationship": 0,
+          "routeId": "IDFM:C01372",
+          "directionId": 0
+        },
+        "stopTimeUpdate": [
+          {
+            "stopSequence": 1,
+            "arrival": {
+              "time": 1790594917
+            },
+            "departure": {
+              "time": 1790594917
+            },
+            "stopId": "IDFM:22111"
+          },
+          {
+            "stopSequence": 2,
+            "arrival": {
+              "time": 1790595000
+            },
+            "departure": {
+              "time": 1790595020
+            },
+            "stopId": "IDFM:22109"
+          },
+          {
+            "stopSequence": 3,
+            "arrival": {
+              "time": 1790595107
+            },
+            "departure": {
+              "time": 1790595127
+            },
+            "stopId": "IDFM:463043"
+          },
+          {
+            "stopSequence": 4,
+            "arrival": {
+              "time": 1790595183
+            },
+            "departure": {
+              "time": 1790595199
+            },
+            "stopId": "IDFM:22108"
+          },
+          {
+            "stopSequence": 5,
+            "arrival": {
+              "time": 1790595254
+            },
+            "departure": {
+              "time": 1790595268
+            },
+            "stopId": "IDFM:22121"
+          },
+          {
+            "stopSequence": 6,
+            "arrival": {
+              "time": 1790595317
+            },
+            "departure": {
+              "time": 1790595330
+            },
+            "stopId": "IDFM:463240"
+          },
+          {
+            "stopSequence": 7,
+            "arrival": {
+              "time": 1790595392
+            },
+            "departure": {
+              "time": 1790595407
+            },
+            "stopId": "IDFM:462988"
+          },
+          {
+            "stopSequence": 8,
+            "arrival": {
+              "time": 1790595473
+            },
+            "departure": {
+              "time": 1790595486
+            },
+            "stopId": "IDFM:22110"
+          },
+          {
+            "stopSequence": 9,
+            "arrival": {
+              "time": 1790595551
+            },
+            "departure": {
+              "time": 1790595574
+            },
+            "stopId": "IDFM:22115"
+          },
+          {
+            "stopSequence": 10,
+            "arrival": {
+              "time": 1790595631
+            },
+            "departure": {
+              "time": 1790595646
+            },
+            "stopId": "IDFM:22125"
+          },
+          {
+            "stopSequence": 11,
+            "arrival": {
+              "time": 1790595701
+            },
+            "departure": {
+              "time": 1790595723
+            },
+            "stopId": "IDFM:463088"
+          },
+          {
+            "stopSequence": 12,
+            "arrival": {
+              "time": 1790595789
+            },
+            "departure": {
+              "time": 1790595809
+            },
+            "stopId": "IDFM:463120"
+          },
+          {
+            "stopSequence": 13,
+            "arrival": {
+              "time": 1790595872
+            },
+            "departure": {
+              "time": 1790595897
+            },
+            "stopId": "IDFM:22127"
+          },
+          {
+            "stopSequence": 14,
+            "arrival": {
+              "time": 1790595975
+            },
+            "departure": {
+              "time": 1790595992
+            },
+            "stopId": "IDFM:22119"
+          },
+          {
+            "stopSequence": 15,
+            "arrival": {
+              "time": 1790596047
+            },
+            "departure": {
+              "time": 1790596066
+            },
+            "stopId": "IDFM:22107"
+          },
+          {
+            "stopSequence": 16,
+            "arrival": {
+              "time": 1790596135
+            },
+            "departure": {
+              "time": 1790596150
+            },
+            "stopId": "IDFM:462981"
+          },
+          {
+            "stopSequence": 17,
+            "arrival": {
+              "time": 1790596213
+            },
+            "departure": {
+              "time": 1790596227
+            },
+            "stopId": "IDFM:462984"
+          },
+          {
+            "stopSequence": 18,
+            "arrival": {
+              "time": 1790596296
+            },
+            "departure": {
+              "time": 1790596314
+            },
+            "stopId": "IDFM:463111"
+          },
+          {
+            "stopSequence": 19,
+            "arrival": {
+              "time": 1790596373
+            },
+            "departure": {
+              "time": 1790596387
+            },
+            "stopId": "IDFM:462983"
+          },
+          {
+            "stopSequence": 20,
+            "arrival": {
+              "time": 1790596448
+            },
+            "departure": {
+              "time": 1790596464
+            },
+            "stopId": "IDFM:463243"
+          },
+          {
+            "stopSequence": 21,
+            "arrival": {
+              "time": 1790596529
+            },
+            "departure": {
+              "time": 1790596548
+            },
+            "stopId": "IDFM:463285"
+          },
+          {
+            "stopSequence": 22,
+            "arrival": {
+              "time": 1790596615
+            },
+            "departure": {
+              "time": 1790596629
+            },
+            "stopId": "IDFM:463230"
+          },
+          {
+            "stopSequence": 23,
+            "arrival": {
+              "time": 1790596682
+            },
+            "departure": {
+              "time": 1790596697
+            },
+            "stopId": "IDFM:22122"
+          },
+          {
+            "stopSequence": 24,
+            "arrival": {
+              "time": 1790596758
+            },
+            "departure": {
+              "time": 1790596772
+            },
+            "stopId": "IDFM:463125"
+          },
+          {
+            "stopSequence": 25,
+            "arrival": {
+              "time": 1790596882
+            },
+            "departure": {
+              "time": 1790596882
+            },
+            "stopId": "IDFM:463067"
+          }
+        ]
+      }
+    },
+    {
+      "id": "IDFM:TN:SNCF:ffa9f65e-b51b-45fa-8753-5280de0d0b50",
+      "tripUpdate": {
+        "trip": {
+          "tripId": "IDFM:TN:SNCF:ffa9f65e-b51b-45fa-8753-5280de0d0b50",
+          "startDate": "20260928",
+          "routeId": "IDFM:C01729",
+          "directionId": 0
+        },
+        "stopTimeUpdate": [
+          {
+            "stopSequence": 10,
+            "arrival": {
+              "time": 1790594921
+            },
+            "departure": {
+              "time": 1790594981
+            },
+            "stopId": "IDFM:monomodalStopPlace:47900",
+            "stopTimeProperties": {
+              "assignedStopId": "IDFM:471194"
+            }
+          },
+          {
+            "stopSequence": 11,
+            "arrival": {
+              "time": 1790595101
+            },
+            "departure": {
+              "time": 1790595161
+            },
+            "stopId": "IDFM:monomodalStopPlace:47877",
+            "stopTimeProperties": {
+              "assignedStopId": "IDFM:472202"
+            }
+          },
+          {
+            "stopSequence": 12,
+            "arrival": {
+              "time": 1790595291
+            },
+            "departure": {
+              "time": 1790595331
+            },
+            "stopId": "IDFM:monomodalStopPlace:42356",
+            "stopTimeProperties": {
+              "assignedStopId": "IDFM:470763"
+            }
+          },
+          {
+            "stopSequence": 13,
+            "arrival": {
+              "time": 1790595471
+            },
+            "departure": {
+              "time": 1790595531
+            },
+            "stopId": "IDFM:monomodalStopPlace:44201",
+            "stopTimeProperties": {
+              "assignedStopId": "IDFM:471015"
+            }
+          },
+          {
+            "stopSequence": 14,
+            "arrival": {
+              "time": 1790595821
+            },
+            "departure": {
+              "time": 1790595881
+            },
+            "stopId": "IDFM:monomodalStopPlace:43176",
+            "stopTimeProperties": {
+              "assignedStopId": "IDFM:472972"
+            }
+          },
+          {
+            "stopSequence": 15,
+            "arrival": {
+              "time": 1790596061
+            },
+            "departure": {
+              "time": 1790596121
+            },
+            "stopId": "IDFM:monomodalStopPlace:58498",
+            "stopTimeProperties": {
+              "assignedStopId": "IDFM:471119"
+            }
+          },
+          {
+            "stopSequence": 16,
+            "arrival": {
+              "time": 1790596291
+            },
+            "departure": {
+              "time": 1790596371
+            },
+            "stopId": "IDFM:monomodalStopPlace:58572",
+            "stopTimeProperties": {
+              "assignedStopId": "IDFM:471917"
+            }
+          },
+          {
+            "stopSequence": 17,
+            "arrival": {
+              "time": 1790596531
+            },
+            "departure": {
+              "time": 1790596581
+            },
+            "stopId": "IDFM:monomodalStopPlace:58718",
+            "stopTimeProperties": {
+              "assignedStopId": "IDFM:471498"
+            }
+          },
+          {
+            "stopSequence": 18,
+            "arrival": {
+              "time": 1790596761
+            },
+            "departure": {
+              "time": 1790596801
+            },
+            "stopId": "IDFM:monomodalStopPlace:415093",
+            "stopTimeProperties": {
+              "assignedStopId": "IDFM:484167"
+            }
+          },
+          {
+            "stopSequence": 19,
+            "arrival": {
+              "time": 1790597001
+            },
+            "departure": {
+              "time": 1790597041
+            },
+            "stopId": "IDFM:monomodalStopPlace:470549",
+            "stopTimeProperties": {
+              "assignedStopId": "IDFM:484165"
+            }
+          },
+          {
+            "stopSequence": 20,
+            "arrival": {
+              "time": 1790597181
+            },
+            "departure": {
+              "time": 1790597331
+            },
+            "stopId": "IDFM:monomodalStopPlace:487011",
+            "stopTimeProperties": {
+              "assignedStopId": "IDFM:487012"
+            }
+          }
+        ],
+        "vehicle": {
+          "id": "SNCF_MAGENTA_PRD:VehicleJourney::ffa9f65e-b51b-45fa-8753-5280de0d0b50:LOC"
+        }
+      }
+    },
+    {
+      "id": "IDFM:TN:SNCF:d576afe4-72be-4480-883f-1e6a115c5611",
+      "tripUpdate": {
+        "trip": {
+          "tripId": "IDFM:TN:SNCF:d576afe4-72be-4480-883f-1e6a115c5611",
+          "startDate": "20260928",
+          "routeId": "IDFM:C01737",
+          "directionId": 1
+        },
+        "stopTimeUpdate": [
+          {
+            "stopSequence": 8,
+            "arrival": {
+              "time": 1790594936
+            },
+            "departure": {
+              "time": 1790594976
+            },
+            "stopId": "IDFM:monomodalStopPlace:43120",
+            "stopTimeProperties": {
+              "assignedStopId": "IDFM:471486"
+            }
+          },
+          {
+            "stopSequence": 9,
+            "arrival": {
+              "time": 1790595116
+            },
+            "departure": {
+              "time": 1790595156
+            },
+            "stopId": "IDFM:monomodalStopPlace:47517",
+            "stopTimeProperties": {
+              "assignedStopId": "IDFM:472842"
+            }
+          },
+          {
+            "stopSequence": 10,
+            "arrival": {
+              "time": 1790595316
+            },
+            "departure": {
+              "time": 1790595376
+            },
+            "stopId": "IDFM:monomodalStopPlace:43168",
+            "stopTimeProperties": {
+              "assignedStopId": "IDFM:471877"
+            }
+          },
+          {
+            "stopSequence": 11,
+            "arrival": {
+              "time": 1790595526
+            },
+            "departure": {
+              "time": 1790595566
+            },
+            "stopId": "IDFM:monomodalStopPlace:47522",
+            "stopTimeProperties": {
+              "assignedStopId": "IDFM:470710"
+            }
+          },
+          {
+            "stopSequence": 12,
+            "arrival": {
+              "time": 1790595726
+            },
+            "departure": {
+              "time": 1790595766
+            },
+            "stopId": "IDFM:monomodalStopPlace:47524",
+            "stopTimeProperties": {
+              "assignedStopId": "IDFM:472664"
+            }
+          },
+          {
+            "stopSequence": 13,
+            "arrival": {
+              "time": 1790595936
+            },
+            "departure": {
+              "time": 1790595976
+            },
+            "stopId": "IDFM:monomodalStopPlace:47525",
+            "stopTimeProperties": {
+              "assignedStopId": "IDFM:471497"
+            }
+          },
+          {
+            "stopSequence": 14,
+            "arrival": {
+              "time": 1790596126
+            },
+            "departure": {
+              "time": 1790596166
+            },
+            "stopId": "IDFM:monomodalStopPlace:47951",
+            "stopTimeProperties": {
+              "assignedStopId": "IDFM:470786"
+            }
+          },
+          {
+            "stopSequence": 15,
+            "arrival": {
+              "time": 1790596336
+            },
+            "stopId": "IDFM:monomodalStopPlace:47528",
+            "stopTimeProperties": {
+              "assignedStopId": "IDFM:471314"
+            }
+          }
+        ],
+        "vehicle": {
+          "id": "SNCF_MAGENTA_PRD:VehicleJourney::d576afe4-72be-4480-883f-1e6a115c5611:LOC"
+        }
+      }
+    },
+    {
+      "id": "IDFM:RATP:COU_RATP_011LAJ01L-Ma-Me-J14T012026_254_545818811",
+      "tripUpdate": {
+        "trip": {
+          "tripId": "IDFM:RATP:COU_RATP_011LAJ01L-Ma-Me-J14T012026_254_545818811",
+          "startDate": "20260928",
+          "scheduleRelationship": 0,
+          "routeId": "IDFM:C01389",
+          "directionId": 1
+        },
+        "stopTimeUpdate": [
+          {
+            "stopSequence": 1,
+            "arrival": {
+              "time": 1790594760
+            },
+            "departure": {
+              "time": 1790594760
+            },
+            "stopId": "IDFM:23310"
+          },
+          {
+            "stopSequence": 2,
+            "arrival": {
+              "time": 1790594890
+            },
+            "departure": {
+              "time": 1790594890
+            },
+            "stopId": "IDFM:23311"
+          },
+          {
+            "stopSequence": 3,
+            "arrival": {
+              "time": 1790595000
+            },
+            "departure": {
+              "time": 1790595000
+            },
+            "stopId": "IDFM:22264"
+          },
+          {
+            "stopSequence": 4,
+            "arrival": {
+              "time": 1790595146
+            },
+            "departure": {
+              "time": 1790595146
+            },
+            "stopId": "IDFM:22257"
+          },
+          {
+            "stopSequence": 5,
+            "arrival": {
+              "time": 1790595240
+            },
+            "departure": {
+              "time": 1790595240
+            },
+            "stopId": "IDFM:22259"
+          },
+          {
+            "stopSequence": 6,
+            "arrival": {
+              "time": 1790595420
+            },
+            "departure": {
+              "time": 1790595420
+            },
+            "stopId": "IDFM:22624"
+          },
+          {
+            "stopSequence": 7,
+            "arrival": {
+              "time": 1790595525
+            },
+            "departure": {
+              "time": 1790595525
+            },
+            "stopId": "IDFM:24425"
+          },
+          {
+            "stopSequence": 8,
+            "arrival": {
+              "time": 1790595617
+            },
+            "departure": {
+              "time": 1790595617
+            },
+            "stopId": "IDFM:23296"
+          },
+          {
+            "stopSequence": 9,
+            "arrival": {
+              "time": 1790595692
+            },
+            "departure": {
+              "time": 1790595692
+            },
+            "stopId": "IDFM:23299"
+          },
+          {
+            "stopSequence": 10,
+            "arrival": {
+              "time": 1790595780
+            },
+            "departure": {
+              "time": 1790595780
+            },
+            "stopId": "IDFM:22626"
+          },
+          {
+            "stopSequence": 11,
+            "arrival": {
+              "time": 1790595860
+            },
+            "departure": {
+              "time": 1790595860
+            },
+            "stopId": "IDFM:23307"
+          },
+          {
+            "stopSequence": 12,
+            "arrival": {
+              "time": 1790595978
+            },
+            "departure": {
+              "time": 1790595978
+            },
+            "stopId": "IDFM:23304"
+          },
+          {
+            "stopSequence": 13,
+            "arrival": {
+              "time": 1790596114
+            },
+            "departure": {
+              "time": 1790596114
+            },
+            "stopId": "IDFM:23306"
+          },
+          {
+            "stopSequence": 14,
+            "arrival": {
+              "time": 1790596190
+            },
+            "departure": {
+              "time": 1790596190
+            },
+            "stopId": "IDFM:23305"
+          },
+          {
+            "stopSequence": 15,
+            "arrival": {
+              "time": 1790596260
+            },
+            "departure": {
+              "time": 1790596260
+            },
+            "stopId": "IDFM:22629"
+          },
+          {
+            "stopSequence": 16,
+            "arrival": {
+              "time": 1790596331
+            },
+            "departure": {
+              "time": 1790596331
+            },
+            "stopId": "IDFM:23302"
+          },
+          {
+            "stopSequence": 17,
+            "arrival": {
+              "time": 1790596405
+            },
+            "departure": {
+              "time": 1790596405
+            },
+            "stopId": "IDFM:23303"
+          },
+          {
+            "stopSequence": 18,
+            "arrival": {
+              "time": 1790596555
+            },
+            "departure": {
+              "time": 1790596555
+            },
+            "stopId": "IDFM:23301"
+          },
+          {
+            "stopSequence": 19,
+            "arrival": {
+              "time": 1790596680
+            },
+            "departure": {
+              "time": 1790596680
+            },
+            "stopId": "IDFM:22630"
+          },
+          {
+            "stopSequence": 20,
+            "arrival": {
+              "time": 1790596796
+            },
+            "departure": {
+              "time": 1790596796
+            },
+            "stopId": "IDFM:22632"
+          },
+          {
+            "stopSequence": 21,
+            "arrival": {
+              "time": 1790596920
+            },
+            "departure": {
+              "time": 1790596920
+            },
+            "stopId": "IDFM:460550"
+          },
+          {
+            "stopSequence": 22,
+            "arrival": {
+              "time": 1790597117
+            },
+            "departure": {
+              "time": 1790597117
+            },
+            "stopId": "IDFM:23312"
+          },
+          {
+            "stopSequence": 23,
+            "arrival": {
+              "time": 1790597220
+            },
+            "departure": {
+              "time": 1790597220
+            },
+            "stopId": "IDFM:22633"
+          },
+          {
+            "stopSequence": 24,
+            "arrival": {
+              "time": 1790597340
+            },
+            "departure": {
+              "time": 1790597340
+            },
+            "stopId": "IDFM:22267"
+          },
+          {
+            "stopSequence": 25,
+            "arrival": {
+              "time": 1790597510
+            },
+            "departure": {
+              "time": 1790597510
+            },
+            "stopId": "IDFM:22269"
+          },
+          {
+            "stopSequence": 26,
+            "arrival": {
+              "time": 1790597640
+            },
+            "departure": {
+              "time": 1790597640
+            },
+            "stopId": "IDFM:22635"
+          },
+          {
+            "stopSequence": 27,
+            "arrival": {
+              "time": 1790597774
+            },
+            "departure": {
+              "time": 1790597774
+            },
+            "stopId": "IDFM:23308"
+          },
+          {
+            "stopSequence": 28,
+            "arrival": {
+              "time": 1790597880
+            },
+            "departure": {
+              "time": 1790597880
+            },
+            "stopId": "IDFM:23290"
+          },
+          {
+            "stopSequence": 29,
+            "arrival": {
+              "time": 1790597995
+            },
+            "departure": {
+              "time": 1790597995
+            },
+            "stopId": "IDFM:23294"
+          },
+          {
+            "stopSequence": 30,
+            "arrival": {
+              "time": 1790598082
+            },
+            "departure": {
+              "time": 1790598082
+            },
+            "stopId": "IDFM:23289"
+          },
+          {
+            "stopSequence": 31,
+            "arrival": {
+              "time": 1790598203
+            },
+            "departure": {
+              "time": 1790598203
+            },
+            "stopId": "IDFM:23286"
+          },
+          {
+            "stopSequence": 32,
+            "arrival": {
+              "time": 1790598300
+            },
+            "departure": {
+              "time": 1790598300
+            },
+            "stopId": "IDFM:23287"
+          },
+          {
+            "stopSequence": 33,
+            "arrival": {
+              "time": 1790598410
+            },
+            "departure": {
+              "time": 1790598410
+            },
+            "stopId": "IDFM:23284"
+          },
+          {
+            "stopSequence": 34,
+            "arrival": {
+              "time": 1790598520
+            },
+            "departure": {
+              "time": 1790598520
+            },
+            "stopId": "IDFM:23288"
+          },
+          {
+            "stopSequence": 35,
+            "arrival": {
+              "time": 1790598627
+            },
+            "departure": {
+              "time": 1790598627
+            },
+            "stopId": "IDFM:23279"
+          },
+          {
+            "stopSequence": 36,
+            "arrival": {
+              "time": 1790598720
+            },
+            "departure": {
+              "time": 1790598720
+            },
+            "stopId": "IDFM:23278"
+          },
+          {
+            "stopSequence": 37,
+            "arrival": {
+              "time": 1790598840
+            },
+            "departure": {
+              "time": 1790598840
+            },
+            "stopId": "IDFM:477913"
+          }
+        ]
+      }
+    }
+  ]
+}

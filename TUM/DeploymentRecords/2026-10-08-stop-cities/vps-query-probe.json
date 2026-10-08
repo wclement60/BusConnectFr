@@ -1,0 +1,2717 @@
+{
+  "checkedAt": "2026-10-07T23:34:19.386Z",
+  "candidate": "/opt/busconnect-gtfs/releases/20261008-stop-cities-v1",
+  "baseline": "/opt/busconnect-gtfs/releases/20261008-idfm-line-labels-v1",
+  "snapshots": {
+    "IDFM": "c0d98d36fae57165933c5fd7b82ffa9ddb76eccca5dc00d4995773f64b192dd0",
+    "tbm": "49d9e162bc3087bcc93630b095fce9daa5425c7d329fb34ff85d6266fff8908a",
+    "STAR": "6db36f2cf1463554b3d8598aee2be75735e8ff52c6cb9a26b74e43281788f71c"
+  },
+  "limits": {
+    "heapMiB": 256,
+    "queryMilliseconds": 5000
+  },
+  "method": "Fresh isolated production executor per case; one cold query then identical warm query. OS cache not flushed. Existing production cache files only read, not linked/copied/modified. HWM is cumulative per worker PID.",
+  "cases": [
+    {
+      "networkId": "IDFM",
+      "label": "catalogue1000",
+      "resource": "stops",
+      "params": {
+        "limit": "1000"
+      },
+      "baseline": {
+        "ok": true,
+        "milliseconds": 158,
+        "memory": {
+          "pid": 32833,
+          "rssKiB": 66988,
+          "hwmKiB": 68608
+        },
+        "summary": {
+          "count": 1000,
+          "named": 0,
+          "hasMore": true,
+          "limited": null,
+          "bodyBytes": 312220,
+          "rawDigest": "ffd7ed60efdd1cda076c4f068c9879550961b79d155e9092f6ec95f24c8ea6b3",
+          "examples": [
+            {
+              "id": "IDFM:31481",
+              "name": "1 Route Nationale",
+              "city": null
+            },
+            {
+              "id": "IDFM:31482",
+              "name": "1 Route Nationale",
+              "city": null
+            },
+            {
+              "id": "IDFM:63978",
+              "name": "1 Route Nationale",
+              "city": null
+            },
+            {
+              "id": "IDFM:StopPlaceEntrance:50170033",
+              "name": "1 av. du Chateau du Loir",
+              "city": null
+            }
+          ],
+          "missing": [
+            {
+              "id": "IDFM:31481",
+              "name": "1 Route Nationale",
+              "lat": 48.80500003767665,
+              "lon": 1.7746900224891897
+            },
+            {
+              "id": "IDFM:31482",
+              "name": "1 Route Nationale",
+              "lat": 48.80490969360101,
+              "lon": 1.774651294059971
+            },
+            {
+              "id": "IDFM:63978",
+              "name": "1 Route Nationale",
+              "lat": 48.80495486564131,
+              "lon": 1.77467065825781
+            },
+            {
+              "id": "IDFM:StopPlaceEntrance:50170033",
+              "name": "1 av. du Chateau du Loir",
+              "lat": 48.89788812953213,
+              "lon": 2.24791130349227
+            },
+            {
+              "id": "IDFM:11254",
+              "name": "10 Arpents",
+              "lat": 49.04053097667071,
+              "lon": 2.3094461523105796
+            },
+            {
+              "id": "IDFM:491906",
+              "name": "10 Arpents",
+              "lat": 49.040594230484615,
+              "lon": 2.309500021569937
+            },
+            {
+              "id": "IDFM:66724",
+              "name": "10 Arpents",
+              "lat": 49.040562603581165,
+              "lon": 2.3094730869238482
+            },
+            {
+              "id": "IDFM:21166",
+              "name": "11 Novembre",
+              "lat": 48.88067271263663,
+              "lon": 2.4939687284249223
+            },
+            {
+              "id": "IDFM:27433",
+              "name": "11 Novembre",
+              "lat": 48.86622138044405,
+              "lon": 2.5248893365892964
+            },
+            {
+              "id": "IDFM:37150",
+              "name": "11 Novembre",
+              "lat": 48.86626151423306,
+              "lon": 2.52593860587354
+            }
+          ],
+          "cities": []
+        }
+      },
+      "cold": {
+        "ok": true,
+        "milliseconds": 305,
+        "memory": {
+          "pid": 32841,
+          "rssKiB": 97920,
+          "hwmKiB": 98176
+        },
+        "summary": {
+          "count": 1000,
+          "named": 1000,
+          "hasMore": true,
+          "limited": null,
+          "bodyBytes": 339669,
+          "rawDigest": "ffd7ed60efdd1cda076c4f068c9879550961b79d155e9092f6ec95f24c8ea6b3",
+          "examples": [
+            {
+              "id": "IDFM:31481",
+              "name": "1 Route Nationale",
+              "city": "La Queue-les-Yvelines"
+            },
+            {
+              "id": "IDFM:31482",
+              "name": "1 Route Nationale",
+              "city": "La Queue-les-Yvelines"
+            },
+            {
+              "id": "IDFM:63978",
+              "name": "1 Route Nationale",
+              "city": "La Queue-les-Yvelines"
+            },
+            {
+              "id": "IDFM:StopPlaceEntrance:50170033",
+              "name": "1 av. du Chateau du Loir",
+              "city": "Courbevoie"
+            }
+          ],
+          "missing": [],
+          "cities": [
+            "La Queue-les-Yvelines",
+            "Courbevoie",
+            "Bouffémont",
+            "Rosny-sous-Bois",
+            "Neuilly-sur-Marne",
+            "Brétigny-sur-Orge",
+            "Villemomble",
+            "Sevran",
+            "Meudon",
+            "Gif-sur-Yvette",
+            "Meaux",
+            "Noisy-le-Sec",
+            "Champigny-sur-Marne",
+            "Maisons-Alfort",
+            "Le Blanc-Mesnil",
+            "Gazeran",
+            "Montrouge",
+            "Malakoff",
+            "Roissy-en-France",
+            "Vaux-le-Pénil",
+            "Mitry-Mory",
+            "Marly-la-Ville",
+            "Ermont",
+            "Méry-sur-Marne",
+            "Tremblay-en-France",
+            "Nanterre",
+            "Le Mée-sur-Seine",
+            "Aubervilliers",
+            "Rueil-Malmaison",
+            "Paris",
+            "Gambais",
+            "Bry-sur-Marne",
+            "Deuil-la-Barre",
+            "Lardy",
+            "Gonesse",
+            "Moussy-le-Neuf",
+            "Villepinte",
+            "Enghien-les-Bains",
+            "Roissy-en-Brie",
+            "Carrières-sur-Seine",
+            "Yerres",
+            "Brunoy",
+            "Carrières-sous-Poissy",
+            "Bougival",
+            "Barbizon",
+            "Rambouillet",
+            "Triel-sur-Seine",
+            "Saint-Germain-en-Laye",
+            "Noyen-sur-Seine",
+            "Corbreuse",
+            "Asnières-sur-Seine",
+            "Houilles",
+            "Igny",
+            "Orgeval",
+            "Joinville-le-Pont",
+            "Coulommes",
+            "Guyancourt",
+            "Épinay-sur-Seine",
+            "Gastins",
+            "Moret-Loing-et-Orvanne",
+            "La Ferté-sous-Jouarre",
+            "Bures-sur-Yvette",
+            "Montmagny",
+            "Chennevières-sur-Marne",
+            "Pantin",
+            "Gennevilliers",
+            "Fresnes",
+            "Ormesson-sur-Marne",
+            "Massy",
+            "Choisy-le-Roi",
+            "Garges-lès-Gonesse",
+            "Corbeil-Essonnes",
+            "Savigny-le-Temple",
+            "Bezons",
+            "Bessancourt",
+            "Le Thillay",
+            "Moissy-Cramayel",
+            "Réau",
+            "Le Tremblay-sur-Mauldre",
+            "Le Perray-en-Yvelines",
+            "Bièvres",
+            "Vauhallan",
+            "Asnières-sur-Oise",
+            "Chelles",
+            "Saint-Michel-sur-Orge",
+            "Sainte-Geneviève-des-Bois",
+            "Issy-les-Moulineaux",
+            "Bois-Colombes",
+            "Fontenay-aux-Roses",
+            "Villeneuve-le-Roi",
+            "Verneuil-sur-Seine",
+            "Boulogne-Billancourt",
+            "Plaisir",
+            "Jouy-en-Josas",
+            "Ablon-sur-Seine",
+            "Sartrouville",
+            "Verrières-le-Buisson",
+            "Aigremont",
+            "Combs-la-Ville",
+            "Marly-le-Roi",
+            "Samoreau",
+            "Fouju",
+            "Maffliers",
+            "Berville",
+            "Guiry-en-Vexin",
+            "Puiselet-le-Marais",
+            "Montreuil",
+            "Orsay",
+            "Vulaines-sur-Seine",
+            "Le Vésinet",
+            "Étréchy",
+            "Le Chesnay-Rocquencourt",
+            "Villeneuve-la-Garenne",
+            "Aubergenville",
+            "Goussainville",
+            "Beynes",
+            "Mennecy",
+            "Ballancourt-sur-Essonne",
+            "Auvers-sur-Oise",
+            "Angerville",
+            "Bagneaux-sur-Loing",
+            "Bonneuil-sur-Marne",
+            "Alfortville",
+            "Achères",
+            "Valenton",
+            "Le Bourget",
+            "Saint-Maur-des-Fossés",
+            "Forges-les-Bains",
+            "Dugny",
+            "Antony",
+            "Vanves",
+            "Aulnay-sous-Bois",
+            "Buchelay",
+            "Montereau-sur-le-Jard",
+            "Chevilly-Larue",
+            "Évry-Courcouronnes",
+            "Vernouillet",
+            "Courtry",
+            "Montigny-sur-Loing",
+            "Saint-Rémy-lès-Chevreuse",
+            "Le Pecq",
+            "Chamigny",
+            "Le Plessis-Bouchard",
+            "Champs-sur-Marne",
+            "Trappes",
+            "Sarcelles",
+            "Sèvres",
+            "Vaujours",
+            "Drancy",
+            "Sucy-en-Brie",
+            "Saint-Fargeau-Ponthierry",
+            "Fontenay-en-Parisis",
+            "Limeil-Brévannes",
+            "Versailles",
+            "Melun",
+            "Viroflay",
+            "Vélizy-Villacoublay",
+            "Bagneux",
+            "Athis-Mons",
+            "Les Pavillons-sous-Bois",
+            "Les Mureaux",
+            "Saint-Denis",
+            "Montévrain",
+            "Neuilly-Plaisance",
+            "Villeneuve-Saint-Georges",
+            "Herblay-sur-Seine",
+            "Romainville",
+            "Noiseau",
+            "Sannois",
+            "Fontainebleau",
+            "Chaville",
+            "Saint-Cyr-l'École",
+            "Vigneux-sur-Seine",
+            "Mézy-sur-Seine",
+            "Gretz-Armainvilliers",
+            "Cesson",
+            "Allainville",
+            "Montereau-Fault-Yonne",
+            "Savigny-sur-Orge",
+            "Conflans-Sainte-Honorine",
+            "Gentilly",
+            "Soisy-sous-Montmorency",
+            "Eaubonne",
+            "Saint-Gratien",
+            "Mousseaux-sur-Seine",
+            "Palaiseau",
+            "Coulommiers",
+            "Puiseux-en-France",
+            "Villecresnes",
+            "Limetz-Villez",
+            "Épône",
+            "Émerainville",
+            "Élancourt",
+            "Fosses",
+            "Le Raincy",
+            "Orgerus",
+            "Croissy-sur-Seine",
+            "Cormeilles-en-Parisis",
+            "Thorigny-sur-Marne",
+            "Villennes-sur-Seine",
+            "Éragny-sur-Oise",
+            "Bailly",
+            "Le Perreux-sur-Marne",
+            "Bondy",
+            "Thiais",
+            "Argenteuil",
+            "Limay",
+            "Porcheville",
+            "Les Clayes-sous-Bois",
+            "Saint-Mandé",
+            "Levallois-Perret",
+            "Pontoise",
+            "Lagny-sur-Marne",
+            "Hermeray",
+            "Croissy-Beaubourg",
+            "Villejuif",
+            "Brie-Comte-Robert",
+            "Montgeron",
+            "Amponville"
+          ]
+        },
+        "validation": {
+          "rawUnchanged": true
+        }
+      },
+      "warm": {
+        "ok": true,
+        "milliseconds": 45,
+        "memory": {
+          "pid": 32841,
+          "rssKiB": 98176,
+          "hwmKiB": 98176
+        },
+        "summary": {
+          "count": 1000,
+          "named": 1000,
+          "hasMore": true,
+          "limited": null,
+          "bodyBytes": 339669,
+          "rawDigest": "ffd7ed60efdd1cda076c4f068c9879550961b79d155e9092f6ec95f24c8ea6b3",
+          "examples": [
+            {
+              "id": "IDFM:31481",
+              "name": "1 Route Nationale",
+              "city": "La Queue-les-Yvelines"
+            },
+            {
+              "id": "IDFM:31482",
+              "name": "1 Route Nationale",
+              "city": "La Queue-les-Yvelines"
+            },
+            {
+              "id": "IDFM:63978",
+              "name": "1 Route Nationale",
+              "city": "La Queue-les-Yvelines"
+            },
+            {
+              "id": "IDFM:StopPlaceEntrance:50170033",
+              "name": "1 av. du Chateau du Loir",
+              "city": "Courbevoie"
+            }
+          ],
+          "missing": [],
+          "cities": [
+            "La Queue-les-Yvelines",
+            "Courbevoie",
+            "Bouffémont",
+            "Rosny-sous-Bois",
+            "Neuilly-sur-Marne",
+            "Brétigny-sur-Orge",
+            "Villemomble",
+            "Sevran",
+            "Meudon",
+            "Gif-sur-Yvette",
+            "Meaux",
+            "Noisy-le-Sec",
+            "Champigny-sur-Marne",
+            "Maisons-Alfort",
+            "Le Blanc-Mesnil",
+            "Gazeran",
+            "Montrouge",
+            "Malakoff",
+            "Roissy-en-France",
+            "Vaux-le-Pénil",
+            "Mitry-Mory",
+            "Marly-la-Ville",
+            "Ermont",
+            "Méry-sur-Marne",
+            "Tremblay-en-France",
+            "Nanterre",
+            "Le Mée-sur-Seine",
+            "Aubervilliers",
+            "Rueil-Malmaison",
+            "Paris",
+            "Gambais",
+            "Bry-sur-Marne",
+            "Deuil-la-Barre",
+            "Lardy",
+            "Gonesse",
+            "Moussy-le-Neuf",
+            "Villepinte",
+            "Enghien-les-Bains",
+            "Roissy-en-Brie",
+            "Carrières-sur-Seine",
+            "Yerres",
+            "Brunoy",
+            "Carrières-sous-Poissy",
+            "Bougival",
+            "Barbizon",
+            "Rambouillet",
+            "Triel-sur-Seine",
+            "Saint-Germain-en-Laye",
+            "Noyen-sur-Seine",
+            "Corbreuse",
+            "Asnières-sur-Seine",
+            "Houilles",
+            "Igny",
+            "Orgeval",
+            "Joinville-le-Pont",
+            "Coulommes",
+            "Guyancourt",
+            "Épinay-sur-Seine",
+            "Gastins",
+            "Moret-Loing-et-Orvanne",
+            "La Ferté-sous-Jouarre",
+            "Bures-sur-Yvette",
+            "Montmagny",
+            "Chennevières-sur-Marne",
+            "Pantin",
+            "Gennevilliers",
+            "Fresnes",
+            "Ormesson-sur-Marne",
+            "Massy",
+            "Choisy-le-Roi",
+            "Garges-lès-Gonesse",
+            "Corbeil-Essonnes",
+            "Savigny-le-Temple",
+            "Bezons",
+            "Bessancourt",
+            "Le Thillay",
+            "Moissy-Cramayel",
+            "Réau",
+            "Le Tremblay-sur-Mauldre",
+            "Le Perray-en-Yvelines",
+            "Bièvres",
+            "Vauhallan",
+            "Asnières-sur-Oise",
+            "Chelles",
+            "Saint-Michel-sur-Orge",
+            "Sainte-Geneviève-des-Bois",
+            "Issy-les-Moulineaux",
+            "Bois-Colombes",
+            "Fontenay-aux-Roses",
+            "Villeneuve-le-Roi",
+            "Verneuil-sur-Seine",
+            "Boulogne-Billancourt",
+            "Plaisir",
+            "Jouy-en-Josas",
+            "Ablon-sur-Seine",
+            "Sartrouville",
+            "Verrières-le-Buisson",
+            "Aigremont",
+            "Combs-la-Ville",
+            "Marly-le-Roi",
+            "Samoreau",
+            "Fouju",
+            "Maffliers",
+            "Berville",
+            "Guiry-en-Vexin",
+            "Puiselet-le-Marais",
+            "Montreuil",
+            "Orsay",
+            "Vulaines-sur-Seine",
+            "Le Vésinet",
+            "Étréchy",
+            "Le Chesnay-Rocquencourt",
+            "Villeneuve-la-Garenne",
+            "Aubergenville",
+            "Goussainville",
+            "Beynes",
+            "Mennecy",
+            "Ballancourt-sur-Essonne",
+            "Auvers-sur-Oise",
+            "Angerville",
+            "Bagneaux-sur-Loing",
+            "Bonneuil-sur-Marne",
+            "Alfortville",
+            "Achères",
+            "Valenton",
+            "Le Bourget",
+            "Saint-Maur-des-Fossés",
+            "Forges-les-Bains",
+            "Dugny",
+            "Antony",
+            "Vanves",
+            "Aulnay-sous-Bois",
+            "Buchelay",
+            "Montereau-sur-le-Jard",
+            "Chevilly-Larue",
+            "Évry-Courcouronnes",
+            "Vernouillet",
+            "Courtry",
+            "Montigny-sur-Loing",
+            "Saint-Rémy-lès-Chevreuse",
+            "Le Pecq",
+            "Chamigny",
+            "Le Plessis-Bouchard",
+            "Champs-sur-Marne",
+            "Trappes",
+            "Sarcelles",
+            "Sèvres",
+            "Vaujours",
+            "Drancy",
+            "Sucy-en-Brie",
+            "Saint-Fargeau-Ponthierry",
+            "Fontenay-en-Parisis",
+            "Limeil-Brévannes",
+            "Versailles",
+            "Melun",
+            "Viroflay",
+            "Vélizy-Villacoublay",
+            "Bagneux",
+            "Athis-Mons",
+            "Les Pavillons-sous-Bois",
+            "Les Mureaux",
+            "Saint-Denis",
+            "Montévrain",
+            "Neuilly-Plaisance",
+            "Villeneuve-Saint-Georges",
+            "Herblay-sur-Seine",
+            "Romainville",
+            "Noiseau",
+            "Sannois",
+            "Fontainebleau",
+            "Chaville",
+            "Saint-Cyr-l'École",
+            "Vigneux-sur-Seine",
+            "Mézy-sur-Seine",
+            "Gretz-Armainvilliers",
+            "Cesson",
+            "Allainville",
+            "Montereau-Fault-Yonne",
+            "Savigny-sur-Orge",
+            "Conflans-Sainte-Honorine",
+            "Gentilly",
+            "Soisy-sous-Montmorency",
+            "Eaubonne",
+            "Saint-Gratien",
+            "Mousseaux-sur-Seine",
+            "Palaiseau",
+            "Coulommiers",
+            "Puiseux-en-France",
+            "Villecresnes",
+            "Limetz-Villez",
+            "Épône",
+            "Émerainville",
+            "Élancourt",
+            "Fosses",
+            "Le Raincy",
+            "Orgerus",
+            "Croissy-sur-Seine",
+            "Cormeilles-en-Parisis",
+            "Thorigny-sur-Marne",
+            "Villennes-sur-Seine",
+            "Éragny-sur-Oise",
+            "Bailly",
+            "Le Perreux-sur-Marne",
+            "Bondy",
+            "Thiais",
+            "Argenteuil",
+            "Limay",
+            "Porcheville",
+            "Les Clayes-sous-Bois",
+            "Saint-Mandé",
+            "Levallois-Perret",
+            "Pontoise",
+            "Lagny-sur-Marne",
+            "Hermeray",
+            "Croissy-Beaubourg",
+            "Villejuif",
+            "Brie-Comte-Robert",
+            "Montgeron",
+            "Amponville"
+          ]
+        },
+        "validation": {
+          "rawUnchanged": true
+        }
+      },
+      "regression": false,
+      "preexistingFailure": false
+    },
+    {
+      "networkId": "tbm",
+      "label": "catalogue1000",
+      "resource": "stops",
+      "params": {
+        "limit": "1000"
+      },
+      "baseline": {
+        "ok": true,
+        "milliseconds": 148,
+        "memory": {
+          "pid": 32849,
+          "rssKiB": 66884,
+          "hwmKiB": 66884
+        },
+        "summary": {
+          "count": 1000,
+          "named": 0,
+          "hasMore": true,
+          "limited": null,
+          "bodyBytes": 285239,
+          "rawDigest": "660b6625f7e6efa701253e3f297b4c7bf34a098d73e6c81e3fd52dbb19919d1e",
+          "examples": [
+            {
+              "id": "7593",
+              "name": "10 Mai 1981",
+              "city": null
+            },
+            {
+              "id": "BMAI81",
+              "name": "10 Mai 1981",
+              "city": null
+            },
+            {
+              "id": "5513",
+              "name": "11 Novembre",
+              "city": null
+            },
+            {
+              "id": "5514",
+              "name": "11 Novembre",
+              "city": null
+            }
+          ],
+          "missing": [
+            {
+              "id": "7593",
+              "name": "10 Mai 1981",
+              "lat": 45.007744,
+              "lon": -0.52496
+            },
+            {
+              "id": "BMAI81",
+              "name": "10 Mai 1981",
+              "lat": 45.007744,
+              "lon": -0.52496
+            },
+            {
+              "id": "5513",
+              "name": "11 Novembre",
+              "lat": 44.894849,
+              "lon": -0.501128
+            },
+            {
+              "id": "5514",
+              "name": "11 Novembre",
+              "lat": 44.89491,
+              "lon": -0.501196
+            },
+            {
+              "id": "B11N95",
+              "name": "11 Novembre",
+              "lat": 44.89488,
+              "lon": -0.501162
+            },
+            {
+              "id": "1077",
+              "name": "14 Juillet",
+              "lat": 44.82263,
+              "lon": -0.593373
+            },
+            {
+              "id": "1291",
+              "name": "14 Juillet",
+              "lat": 44.807653,
+              "lon": -0.547712
+            },
+            {
+              "id": "2549",
+              "name": "14 Juillet",
+              "lat": 44.807744,
+              "lon": -0.547389
+            },
+            {
+              "id": "775",
+              "name": "14 Juillet",
+              "lat": 44.822572,
+              "lon": -0.593508
+            },
+            {
+              "id": "B14JU45",
+              "name": "14 Juillet",
+              "lat": 44.822601,
+              "lon": -0.593441
+            }
+          ],
+          "cities": []
+        }
+      },
+      "cold": {
+        "ok": true,
+        "milliseconds": 223,
+        "memory": {
+          "pid": 32857,
+          "rssKiB": 81096,
+          "hwmKiB": 81324
+        },
+        "summary": {
+          "count": 1000,
+          "named": 1000,
+          "hasMore": true,
+          "limited": null,
+          "bodyBytes": 310301,
+          "rawDigest": "660b6625f7e6efa701253e3f297b4c7bf34a098d73e6c81e3fd52dbb19919d1e",
+          "examples": [
+            {
+              "id": "7593",
+              "name": "10 Mai 1981",
+              "city": "Ambès"
+            },
+            {
+              "id": "BMAI81",
+              "name": "10 Mai 1981",
+              "city": "Ambès"
+            },
+            {
+              "id": "5513",
+              "name": "11 Novembre",
+              "city": "Carbon-Blanc"
+            },
+            {
+              "id": "5514",
+              "name": "11 Novembre",
+              "city": "Carbon-Blanc"
+            }
+          ],
+          "missing": [],
+          "cities": [
+            "Ambès",
+            "Carbon-Blanc",
+            "Talence",
+            "Bègles",
+            "Bordeaux",
+            "Eysines",
+            "Lormont",
+            "Cenon",
+            "Mérignac",
+            "Le Haillan",
+            "Blanquefort",
+            "Le Bouscat",
+            "Pessac",
+            "Le Taillan-Médoc",
+            "Saint-Médard-en-Jalles",
+            "Bruges",
+            "Villenave-d'Ornon",
+            "Saint-Aubin-de-Médoc",
+            "Ambarès-et-Lagrave",
+            "Floirac",
+            "Parempuyre",
+            "Cadaujac",
+            "Bouliac",
+            "Saint-Louis-de-Montferrand",
+            "Gradignan",
+            "Bassens",
+            "Artigues-près-Bordeaux",
+            "Saint-Vincent-de-Paul",
+            "Cestas"
+          ]
+        },
+        "validation": {
+          "rawUnchanged": true
+        }
+      },
+      "warm": {
+        "ok": true,
+        "milliseconds": 27,
+        "memory": {
+          "pid": 32857,
+          "rssKiB": 82120,
+          "hwmKiB": 82120
+        },
+        "summary": {
+          "count": 1000,
+          "named": 1000,
+          "hasMore": true,
+          "limited": null,
+          "bodyBytes": 310301,
+          "rawDigest": "660b6625f7e6efa701253e3f297b4c7bf34a098d73e6c81e3fd52dbb19919d1e",
+          "examples": [
+            {
+              "id": "7593",
+              "name": "10 Mai 1981",
+              "city": "Ambès"
+            },
+            {
+              "id": "BMAI81",
+              "name": "10 Mai 1981",
+              "city": "Ambès"
+            },
+            {
+              "id": "5513",
+              "name": "11 Novembre",
+              "city": "Carbon-Blanc"
+            },
+            {
+              "id": "5514",
+              "name": "11 Novembre",
+              "city": "Carbon-Blanc"
+            }
+          ],
+          "missing": [],
+          "cities": [
+            "Ambès",
+            "Carbon-Blanc",
+            "Talence",
+            "Bègles",
+            "Bordeaux",
+            "Eysines",
+            "Lormont",
+            "Cenon",
+            "Mérignac",
+            "Le Haillan",
+            "Blanquefort",
+            "Le Bouscat",
+            "Pessac",
+            "Le Taillan-Médoc",
+            "Saint-Médard-en-Jalles",
+            "Bruges",
+            "Villenave-d'Ornon",
+            "Saint-Aubin-de-Médoc",
+            "Ambarès-et-Lagrave",
+            "Floirac",
+            "Parempuyre",
+            "Cadaujac",
+            "Bouliac",
+            "Saint-Louis-de-Montferrand",
+            "Gradignan",
+            "Bassens",
+            "Artigues-près-Bordeaux",
+            "Saint-Vincent-de-Paul",
+            "Cestas"
+          ]
+        },
+        "validation": {
+          "rawUnchanged": true
+        }
+      },
+      "regression": false,
+      "preexistingFailure": false
+    },
+    {
+      "networkId": "IDFM",
+      "label": "trip-bus",
+      "resource": "trip",
+      "params": {
+        "trip_id": "IDFM:RCPLAINESAINTDENIS:50163849"
+      },
+      "baseline": {
+        "ok": true,
+        "milliseconds": 103,
+        "memory": {
+          "pid": 32865,
+          "rssKiB": 62848,
+          "hwmKiB": 62848
+        },
+        "summary": {
+          "count": 17,
+          "named": 0,
+          "hasMore": null,
+          "limited": null,
+          "bodyBytes": 8556,
+          "rawDigest": "5f3183cbeeaaf447a8b86b7148cfb7de329c387d39acfac49aaac17cd2ea8b83",
+          "examples": [
+            {
+              "id": "IDFM:36330",
+              "name": "André Karman",
+              "city": null
+            },
+            {
+              "id": "IDFM:40025",
+              "name": "Villebois - Mareuil",
+              "city": null
+            },
+            {
+              "id": "IDFM:483908",
+              "name": "Aimé Césaire",
+              "city": null
+            },
+            {
+              "id": "IDFM:22843",
+              "name": "Gardinoux",
+              "city": null
+            }
+          ],
+          "missing": [
+            {
+              "id": "IDFM:36330",
+              "name": "André Karman",
+              "lat": 48.91107057950099,
+              "lon": 2.3847164998490142
+            },
+            {
+              "id": "IDFM:40025",
+              "name": "Villebois - Mareuil",
+              "lat": 48.91101474201394,
+              "lon": 2.3791233167628154
+            },
+            {
+              "id": "IDFM:483908",
+              "name": "Aimé Césaire",
+              "lat": 48.908181822010505,
+              "lon": 2.3773699050311827
+            },
+            {
+              "id": "IDFM:22843",
+              "name": "Gardinoux",
+              "lat": 48.90673435760579,
+              "lon": 2.3757228460494875
+            },
+            {
+              "id": "IDFM:8454",
+              "name": "La Haie Coq",
+              "lat": 48.90402898450458,
+              "lon": 2.3725767753948843
+            },
+            {
+              "id": "IDFM:22837",
+              "name": "Parc du Millénaire",
+              "lat": 48.901201071504545,
+              "lon": 2.370087281295254
+            },
+            {
+              "id": "IDFM:22838",
+              "name": "Skanderbeg",
+              "lat": 48.90006786502801,
+              "lon": 2.3700737120109365
+            },
+            {
+              "id": "IDFM:420551",
+              "name": "Porte d'Aubervilliers - Macdonald",
+              "lat": 48.89831589069099,
+              "lon": 2.3703949955788057
+            },
+            {
+              "id": "IDFM:491014",
+              "name": "Évangile - Aubervilliers",
+              "lat": 48.895619402865265,
+              "lon": 2.3706731158635463
+            },
+            {
+              "id": "IDFM:491013",
+              "name": "Tristan Tzara",
+              "lat": 48.894253096241094,
+              "lon": 2.3656840644536383
+            }
+          ],
+          "cities": []
+        }
+      },
+      "cold": {
+        "ok": true,
+        "milliseconds": 107,
+        "memory": {
+          "pid": 32873,
+          "rssKiB": 66224,
+          "hwmKiB": 66224
+        },
+        "summary": {
+          "count": 17,
+          "named": 17,
+          "hasMore": null,
+          "limited": null,
+          "bodyBytes": 8936,
+          "rawDigest": "5f3183cbeeaaf447a8b86b7148cfb7de329c387d39acfac49aaac17cd2ea8b83",
+          "examples": [
+            {
+              "id": "IDFM:36330",
+              "name": "André Karman",
+              "city": "Aubervilliers"
+            },
+            {
+              "id": "IDFM:40025",
+              "name": "Villebois - Mareuil",
+              "city": "Aubervilliers"
+            },
+            {
+              "id": "IDFM:483908",
+              "name": "Aimé Césaire",
+              "city": "Aubervilliers"
+            },
+            {
+              "id": "IDFM:22843",
+              "name": "Gardinoux",
+              "city": "Aubervilliers"
+            }
+          ],
+          "missing": [],
+          "cities": [
+            "Aubervilliers",
+            "Paris"
+          ]
+        },
+        "validation": {
+          "rawUnchanged": true
+        }
+      },
+      "warm": {
+        "ok": true,
+        "milliseconds": 3,
+        "memory": {
+          "pid": 32873,
+          "rssKiB": 66224,
+          "hwmKiB": 66224
+        },
+        "summary": {
+          "count": 17,
+          "named": 17,
+          "hasMore": null,
+          "limited": null,
+          "bodyBytes": 8936,
+          "rawDigest": "5f3183cbeeaaf447a8b86b7148cfb7de329c387d39acfac49aaac17cd2ea8b83",
+          "examples": [
+            {
+              "id": "IDFM:36330",
+              "name": "André Karman",
+              "city": "Aubervilliers"
+            },
+            {
+              "id": "IDFM:40025",
+              "name": "Villebois - Mareuil",
+              "city": "Aubervilliers"
+            },
+            {
+              "id": "IDFM:483908",
+              "name": "Aimé Césaire",
+              "city": "Aubervilliers"
+            },
+            {
+              "id": "IDFM:22843",
+              "name": "Gardinoux",
+              "city": "Aubervilliers"
+            }
+          ],
+          "missing": [],
+          "cities": [
+            "Aubervilliers",
+            "Paris"
+          ]
+        },
+        "validation": {
+          "rawUnchanged": true
+        }
+      },
+      "regression": false,
+      "preexistingFailure": false
+    },
+    {
+      "networkId": "IDFM",
+      "label": "trip-metro",
+      "resource": "trip",
+      "params": {
+        "trip_id": "IDFM:RATP:COU_RATP_02JOCAMELIA4_2026_Daup01Nat221-22"
+      },
+      "baseline": {
+        "ok": true,
+        "milliseconds": 104,
+        "memory": {
+          "pid": 32881,
+          "rssKiB": 63280,
+          "hwmKiB": 63280
+        },
+        "summary": {
+          "count": 25,
+          "named": 0,
+          "hasMore": null,
+          "limited": null,
+          "bodyBytes": 12732,
+          "rawDigest": "4913a4f6e5bab43d015e5e4ba96f569f9199a72da28a588c348d48a626098aa1",
+          "examples": [
+            {
+              "id": "IDFM:22111",
+              "name": "Porte Dauphine",
+              "city": null
+            },
+            {
+              "id": "IDFM:22109",
+              "name": "Victor Hugo",
+              "city": null
+            },
+            {
+              "id": "IDFM:463043",
+              "name": "Charles de Gaulle - Étoile",
+              "city": null
+            },
+            {
+              "id": "IDFM:22108",
+              "name": "Ternes",
+              "city": null
+            }
+          ],
+          "missing": [
+            {
+              "id": "IDFM:22111",
+              "name": "Porte Dauphine",
+              "lat": 48.871396795248316,
+              "lon": 2.2776327175452717
+            },
+            {
+              "id": "IDFM:22109",
+              "name": "Victor Hugo",
+              "lat": 48.869936238096244,
+              "lon": 2.2860235771477933
+            },
+            {
+              "id": "IDFM:463043",
+              "name": "Charles de Gaulle - Étoile",
+              "lat": 48.874824035603844,
+              "lon": 2.295868617636535
+            },
+            {
+              "id": "IDFM:22108",
+              "name": "Ternes",
+              "lat": 48.8782007528283,
+              "lon": 2.2981136521983068
+            },
+            {
+              "id": "IDFM:22121",
+              "name": "Courcelles",
+              "lat": 48.87926525411311,
+              "lon": 2.3032943624252122
+            },
+            {
+              "id": "IDFM:463240",
+              "name": "Monceau",
+              "lat": 48.880568770126835,
+              "lon": 2.309412967374703
+            },
+            {
+              "id": "IDFM:462988",
+              "name": "Villiers",
+              "lat": 48.88121227337839,
+              "lon": 2.3157614492393397
+            },
+            {
+              "id": "IDFM:22110",
+              "name": "Rome",
+              "lat": 48.882256139435015,
+              "lon": 2.3214039779193896
+            },
+            {
+              "id": "IDFM:22115",
+              "name": "Place de Clichy",
+              "lat": 48.88366908827266,
+              "lon": 2.3279583280102196
+            },
+            {
+              "id": "IDFM:22125",
+              "name": "Blanche",
+              "lat": 48.88376635447715,
+              "lon": 2.3324843754343627
+            }
+          ],
+          "cities": []
+        }
+      },
+      "cold": {
+        "ok": true,
+        "milliseconds": 118,
+        "memory": {
+          "pid": 32889,
+          "rssKiB": 66688,
+          "hwmKiB": 66688
+        },
+        "summary": {
+          "count": 25,
+          "named": 25,
+          "hasMore": null,
+          "limited": null,
+          "bodyBytes": 13232,
+          "rawDigest": "4913a4f6e5bab43d015e5e4ba96f569f9199a72da28a588c348d48a626098aa1",
+          "examples": [
+            {
+              "id": "IDFM:22111",
+              "name": "Porte Dauphine",
+              "city": "Paris"
+            },
+            {
+              "id": "IDFM:22109",
+              "name": "Victor Hugo",
+              "city": "Paris"
+            },
+            {
+              "id": "IDFM:463043",
+              "name": "Charles de Gaulle - Étoile",
+              "city": "Paris"
+            },
+            {
+              "id": "IDFM:22108",
+              "name": "Ternes",
+              "city": "Paris"
+            }
+          ],
+          "missing": [],
+          "cities": [
+            "Paris"
+          ]
+        },
+        "validation": {
+          "rawUnchanged": true
+        }
+      },
+      "warm": {
+        "ok": true,
+        "milliseconds": 5,
+        "memory": {
+          "pid": 32889,
+          "rssKiB": 66688,
+          "hwmKiB": 66688
+        },
+        "summary": {
+          "count": 25,
+          "named": 25,
+          "hasMore": null,
+          "limited": null,
+          "bodyBytes": 13232,
+          "rawDigest": "4913a4f6e5bab43d015e5e4ba96f569f9199a72da28a588c348d48a626098aa1",
+          "examples": [
+            {
+              "id": "IDFM:22111",
+              "name": "Porte Dauphine",
+              "city": "Paris"
+            },
+            {
+              "id": "IDFM:22109",
+              "name": "Victor Hugo",
+              "city": "Paris"
+            },
+            {
+              "id": "IDFM:463043",
+              "name": "Charles de Gaulle - Étoile",
+              "city": "Paris"
+            },
+            {
+              "id": "IDFM:22108",
+              "name": "Ternes",
+              "city": "Paris"
+            }
+          ],
+          "missing": [],
+          "cities": [
+            "Paris"
+          ]
+        },
+        "validation": {
+          "rawUnchanged": true
+        }
+      },
+      "regression": false,
+      "preexistingFailure": false
+    },
+    {
+      "networkId": "IDFM",
+      "label": "trip-rer",
+      "resource": "trip",
+      "params": {
+        "trip_id": "IDFM:TN:SNCF:0359add1-49d1-40c8-aaf5-72e2bf2660fc"
+      },
+      "baseline": {
+        "ok": true,
+        "milliseconds": 92,
+        "memory": {
+          "pid": 32897,
+          "rssKiB": 62896,
+          "hwmKiB": 62896
+        },
+        "summary": {
+          "count": 22,
+          "named": 0,
+          "hasMore": null,
+          "limited": null,
+          "bodyBytes": 11499,
+          "rawDigest": "298129681688daa00aae902e84b5431f9ac1bde5e5732d6350f2b2055191c50e",
+          "examples": [
+            {
+              "id": "IDFM:monomodalStopPlace:47874",
+              "name": "Poissy",
+              "city": null
+            },
+            {
+              "id": "IDFM:monomodalStopPlace:47915",
+              "name": "Achères Grand Cormier",
+              "city": null
+            },
+            {
+              "id": "IDFM:monomodalStopPlace:473109",
+              "name": "Maisons-Laffitte",
+              "city": null
+            },
+            {
+              "id": "IDFM:monomodalStopPlace:43191",
+              "name": "Sartrouville",
+              "city": null
+            }
+          ],
+          "missing": [
+            {
+              "id": "IDFM:monomodalStopPlace:47874",
+              "name": "Poissy",
+              "lat": 48.93324983956547,
+              "lon": 2.040804469960689
+            },
+            {
+              "id": "IDFM:monomodalStopPlace:47915",
+              "name": "Achères Grand Cormier",
+              "lat": 48.95541092942684,
+              "lon": 2.0936529195192275
+            },
+            {
+              "id": "IDFM:monomodalStopPlace:473109",
+              "name": "Maisons-Laffitte",
+              "lat": 48.94574060746957,
+              "lon": 2.1446722659338855
+            },
+            {
+              "id": "IDFM:monomodalStopPlace:43191",
+              "name": "Sartrouville",
+              "lat": 48.93769529363442,
+              "lon": 2.1572200388507317
+            },
+            {
+              "id": "IDFM:monomodalStopPlace:43082",
+              "name": "Houilles - Carrières-sur-Seine",
+              "lat": 48.92034757911033,
+              "lon": 2.1851757042018707
+            },
+            {
+              "id": "IDFM:monomodalStopPlace:43169",
+              "name": "Nanterre - Préfecture",
+              "lat": 48.895886773064674,
+              "lon": 2.2229862429913676
+            },
+            {
+              "id": "IDFM:monomodalStopPlace:470549",
+              "name": "La Défense",
+              "lat": 48.892229801568206,
+              "lon": 2.238418596250407
+            },
+            {
+              "id": "IDFM:monomodalStopPlace:58759",
+              "name": "Charles de Gaulle - Étoile",
+              "lat": 48.874172759565376,
+              "lon": 2.295231447641207
+            },
+            {
+              "id": "IDFM:monomodalStopPlace:45873",
+              "name": "Auber",
+              "lat": 48.872348840718196,
+              "lon": 2.3296591495793595
+            },
+            {
+              "id": "IDFM:monomodalStopPlace:45102",
+              "name": "Châtelet - Les Halles",
+              "lat": 48.86174503191322,
+              "lon": 2.34697651043533
+            }
+          ],
+          "cities": []
+        }
+      },
+      "cold": {
+        "ok": true,
+        "milliseconds": 116,
+        "memory": {
+          "pid": 32905,
+          "rssKiB": 72252,
+          "hwmKiB": 72704
+        },
+        "summary": {
+          "count": 22,
+          "named": 22,
+          "hasMore": null,
+          "limited": null,
+          "bodyBytes": 12111,
+          "rawDigest": "298129681688daa00aae902e84b5431f9ac1bde5e5732d6350f2b2055191c50e",
+          "examples": [
+            {
+              "id": "IDFM:monomodalStopPlace:47874",
+              "name": "Poissy",
+              "city": "Poissy"
+            },
+            {
+              "id": "IDFM:monomodalStopPlace:47915",
+              "name": "Achères Grand Cormier",
+              "city": "Saint-Germain-en-Laye"
+            },
+            {
+              "id": "IDFM:monomodalStopPlace:473109",
+              "name": "Maisons-Laffitte",
+              "city": "Maisons-Laffitte"
+            },
+            {
+              "id": "IDFM:monomodalStopPlace:43191",
+              "name": "Sartrouville",
+              "city": "Sartrouville"
+            }
+          ],
+          "missing": [],
+          "cities": [
+            "Poissy",
+            "Saint-Germain-en-Laye",
+            "Maisons-Laffitte",
+            "Sartrouville",
+            "Houilles",
+            "Nanterre",
+            "Puteaux",
+            "Paris",
+            "Vincennes",
+            "Fontenay-sous-Bois",
+            "Nogent-sur-Marne",
+            "Joinville-le-Pont",
+            "Saint-Maur-des-Fossés",
+            "Sucy-en-Brie",
+            "Boissy-Saint-Léger"
+          ]
+        },
+        "validation": {
+          "rawUnchanged": true
+        }
+      },
+      "warm": {
+        "ok": true,
+        "milliseconds": 3,
+        "memory": {
+          "pid": 32905,
+          "rssKiB": 72252,
+          "hwmKiB": 72704
+        },
+        "summary": {
+          "count": 22,
+          "named": 22,
+          "hasMore": null,
+          "limited": null,
+          "bodyBytes": 12111,
+          "rawDigest": "298129681688daa00aae902e84b5431f9ac1bde5e5732d6350f2b2055191c50e",
+          "examples": [
+            {
+              "id": "IDFM:monomodalStopPlace:47874",
+              "name": "Poissy",
+              "city": "Poissy"
+            },
+            {
+              "id": "IDFM:monomodalStopPlace:47915",
+              "name": "Achères Grand Cormier",
+              "city": "Saint-Germain-en-Laye"
+            },
+            {
+              "id": "IDFM:monomodalStopPlace:473109",
+              "name": "Maisons-Laffitte",
+              "city": "Maisons-Laffitte"
+            },
+            {
+              "id": "IDFM:monomodalStopPlace:43191",
+              "name": "Sartrouville",
+              "city": "Sartrouville"
+            }
+          ],
+          "missing": [],
+          "cities": [
+            "Poissy",
+            "Saint-Germain-en-Laye",
+            "Maisons-Laffitte",
+            "Sartrouville",
+            "Houilles",
+            "Nanterre",
+            "Puteaux",
+            "Paris",
+            "Vincennes",
+            "Fontenay-sous-Bois",
+            "Nogent-sur-Marne",
+            "Joinville-le-Pont",
+            "Saint-Maur-des-Fossés",
+            "Sucy-en-Brie",
+            "Boissy-Saint-Léger"
+          ]
+        },
+        "validation": {
+          "rawUnchanged": true
+        }
+      },
+      "regression": false,
+      "preexistingFailure": false
+    },
+    {
+      "networkId": "IDFM",
+      "label": "trip-train",
+      "resource": "trip",
+      "params": {
+        "trip_id": "IDFM:TN:SNCF:0054cf1c-36f3-4daf-8fdb-1b83547565da"
+      },
+      "baseline": {
+        "ok": true,
+        "milliseconds": 86,
+        "memory": {
+          "pid": 32913,
+          "rssKiB": 62848,
+          "hwmKiB": 62848
+        },
+        "summary": {
+          "count": 11,
+          "named": 0,
+          "hasMore": null,
+          "limited": null,
+          "bodyBytes": 5994,
+          "rawDigest": "f2cfc247afe874ce3f3c9964b3013ee52405e38fddc064196215412e44e23636",
+          "examples": [
+            {
+              "id": "IDFM:monomodalStopPlace:44411",
+              "name": "Pontoise",
+              "city": null
+            },
+            {
+              "id": "IDFM:monomodalStopPlace:47599",
+              "name": "Saint-Ouen-l'Aumône",
+              "city": null
+            },
+            {
+              "id": "IDFM:monomodalStopPlace:43150",
+              "name": "Saint-Ouen-l'Aumône Liesse",
+              "city": null
+            },
+            {
+              "id": "IDFM:monomodalStopPlace:43180",
+              "name": "Pierrelaye",
+              "city": null
+            }
+          ],
+          "missing": [
+            {
+              "id": "IDFM:monomodalStopPlace:44411",
+              "name": "Pontoise",
+              "lat": 49.04673337596684,
+              "lon": 2.0957859968423524
+            },
+            {
+              "id": "IDFM:monomodalStopPlace:47599",
+              "name": "Saint-Ouen-l'Aumône",
+              "lat": 49.04530690087292,
+              "lon": 2.105230857870794
+            },
+            {
+              "id": "IDFM:monomodalStopPlace:43150",
+              "name": "Saint-Ouen-l'Aumône Liesse",
+              "lat": 49.0341234164973,
+              "lon": 2.128124092657316
+            },
+            {
+              "id": "IDFM:monomodalStopPlace:43180",
+              "name": "Pierrelaye",
+              "lat": 49.01917957374756,
+              "lon": 2.1545313948758564
+            },
+            {
+              "id": "IDFM:monomodalStopPlace:43166",
+              "name": "Montigny - Beauchamp",
+              "lat": 49.007744118117,
+              "lon": 2.1965151756043033
+            },
+            {
+              "id": "IDFM:monomodalStopPlace:43126",
+              "name": "Franconville - Le Plessis-Bouchard",
+              "lat": 48.99374640051787,
+              "lon": 2.2341907839306554
+            },
+            {
+              "id": "IDFM:monomodalStopPlace:43105",
+              "name": "Cernay",
+              "lat": 48.985149200200375,
+              "lon": 2.257017857907824
+            },
+            {
+              "id": "IDFM:monomodalStopPlace:47898",
+              "name": "Ermont - Eaubonne",
+              "lat": 48.98049890628609,
+              "lon": 2.2707541014797794
+            },
+            {
+              "id": "IDFM:monomodalStopPlace:43075",
+              "name": "Enghien-les-Bains",
+              "lat": 48.97288052394267,
+              "lon": 2.3067933741682713
+            },
+            {
+              "id": "IDFM:monomodalStopPlace:43078",
+              "name": "Épinay - Villetaneuse",
+              "lat": 48.95792884911306,
+              "lon": 2.3287601965958715
+            }
+          ],
+          "cities": []
+        }
+      },
+      "cold": {
+        "ok": true,
+        "milliseconds": 100,
+        "memory": {
+          "pid": 32922,
+          "rssKiB": 65840,
+          "hwmKiB": 65840
+        },
+        "summary": {
+          "count": 11,
+          "named": 11,
+          "hasMore": null,
+          "limited": null,
+          "bodyBytes": 6290,
+          "rawDigest": "f2cfc247afe874ce3f3c9964b3013ee52405e38fddc064196215412e44e23636",
+          "examples": [
+            {
+              "id": "IDFM:monomodalStopPlace:44411",
+              "name": "Pontoise",
+              "city": "Pontoise"
+            },
+            {
+              "id": "IDFM:monomodalStopPlace:47599",
+              "name": "Saint-Ouen-l'Aumône",
+              "city": "Saint-Ouen-l'Aumône"
+            },
+            {
+              "id": "IDFM:monomodalStopPlace:43150",
+              "name": "Saint-Ouen-l'Aumône Liesse",
+              "city": "Saint-Ouen-l'Aumône"
+            },
+            {
+              "id": "IDFM:monomodalStopPlace:43180",
+              "name": "Pierrelaye",
+              "city": "Pierrelaye"
+            }
+          ],
+          "missing": [],
+          "cities": [
+            "Pontoise",
+            "Saint-Ouen-l'Aumône",
+            "Pierrelaye",
+            "Franconville",
+            "Ermont",
+            "Enghien-les-Bains",
+            "Épinay-sur-Seine",
+            "Paris"
+          ]
+        },
+        "validation": {
+          "rawUnchanged": true
+        }
+      },
+      "warm": {
+        "ok": true,
+        "milliseconds": 3,
+        "memory": {
+          "pid": 32922,
+          "rssKiB": 65840,
+          "hwmKiB": 65840
+        },
+        "summary": {
+          "count": 11,
+          "named": 11,
+          "hasMore": null,
+          "limited": null,
+          "bodyBytes": 6290,
+          "rawDigest": "f2cfc247afe874ce3f3c9964b3013ee52405e38fddc064196215412e44e23636",
+          "examples": [
+            {
+              "id": "IDFM:monomodalStopPlace:44411",
+              "name": "Pontoise",
+              "city": "Pontoise"
+            },
+            {
+              "id": "IDFM:monomodalStopPlace:47599",
+              "name": "Saint-Ouen-l'Aumône",
+              "city": "Saint-Ouen-l'Aumône"
+            },
+            {
+              "id": "IDFM:monomodalStopPlace:43150",
+              "name": "Saint-Ouen-l'Aumône Liesse",
+              "city": "Saint-Ouen-l'Aumône"
+            },
+            {
+              "id": "IDFM:monomodalStopPlace:43180",
+              "name": "Pierrelaye",
+              "city": "Pierrelaye"
+            }
+          ],
+          "missing": [],
+          "cities": [
+            "Pontoise",
+            "Saint-Ouen-l'Aumône",
+            "Pierrelaye",
+            "Franconville",
+            "Ermont",
+            "Enghien-les-Bains",
+            "Épinay-sur-Seine",
+            "Paris"
+          ]
+        },
+        "validation": {
+          "rawUnchanged": true
+        }
+      },
+      "regression": false,
+      "preexistingFailure": false
+    },
+    {
+      "networkId": "IDFM",
+      "label": "trip-tram",
+      "resource": "trip",
+      "params": {
+        "trip_id": "IDFM:RATP:COU_RATP_011LAJ01L-Ma-Me-J14T012026_254_545818641"
+      },
+      "baseline": {
+        "ok": true,
+        "milliseconds": 99,
+        "memory": {
+          "pid": 32930,
+          "rssKiB": 63104,
+          "hwmKiB": 63104
+        },
+        "summary": {
+          "count": 37,
+          "named": 0,
+          "hasMore": null,
+          "limited": null,
+          "bodyBytes": 19134,
+          "rawDigest": "81109019a8ea1dfab4cadddac1bb45492bcc7b3476d8b7f542658f9b3721d548",
+          "examples": [
+            {
+              "id": "IDFM:23310",
+              "name": "Gare de Noisy-le-Sec",
+              "city": null
+            },
+            {
+              "id": "IDFM:23311",
+              "name": "Petit Noisy",
+              "city": null
+            },
+            {
+              "id": "IDFM:22264",
+              "name": "Pont de Bondy",
+              "city": null
+            },
+            {
+              "id": "IDFM:22257",
+              "name": "Auguste Delaune",
+              "city": null
+            }
+          ],
+          "missing": [
+            {
+              "id": "IDFM:23310",
+              "name": "Gare de Noisy-le-Sec",
+              "lat": 48.895904382025236,
+              "lon": 2.4603904119265176
+            },
+            {
+              "id": "IDFM:23311",
+              "name": "Petit Noisy",
+              "lat": 48.90060472033437,
+              "lon": 2.4657297624164425
+            },
+            {
+              "id": "IDFM:22264",
+              "name": "Pont de Bondy",
+              "lat": 48.90471551700984,
+              "lon": 2.4699983661657465
+            },
+            {
+              "id": "IDFM:22257",
+              "name": "Auguste Delaune",
+              "lat": 48.90673268090695,
+              "lon": 2.4605373604396763
+            },
+            {
+              "id": "IDFM:22259",
+              "name": "Jean Rostand",
+              "lat": 48.90784693451178,
+              "lon": 2.454386644826771
+            },
+            {
+              "id": "IDFM:22624",
+              "name": "Bobigny - Pablo Picasso",
+              "lat": 48.906555011649345,
+              "lon": 2.4472107143927406
+            },
+            {
+              "id": "IDFM:24425",
+              "name": "Hôtel de Ville de Bobigny",
+              "lat": 48.906566265422576,
+              "lon": 2.4438136690531236
+            },
+            {
+              "id": "IDFM:23296",
+              "name": "Libération",
+              "lat": 48.90694700480007,
+              "lon": 2.438680066806232
+            },
+            {
+              "id": "IDFM:23299",
+              "name": "La Ferme",
+              "lat": 48.90968455192708,
+              "lon": 2.437545452403373
+            },
+            {
+              "id": "IDFM:22626",
+              "name": "Escadrille Normandie-Niémen",
+              "lat": 48.91273238724237,
+              "lon": 2.4354659292480028
+            }
+          ],
+          "cities": []
+        }
+      },
+      "cold": {
+        "ok": true,
+        "milliseconds": 111,
+        "memory": {
+          "pid": 32938,
+          "rssKiB": 72168,
+          "hwmKiB": 72704
+        },
+        "summary": {
+          "count": 37,
+          "named": 37,
+          "hasMore": null,
+          "limited": null,
+          "bodyBytes": 20121,
+          "rawDigest": "81109019a8ea1dfab4cadddac1bb45492bcc7b3476d8b7f542658f9b3721d548",
+          "examples": [
+            {
+              "id": "IDFM:23310",
+              "name": "Gare de Noisy-le-Sec",
+              "city": "Noisy-le-Sec"
+            },
+            {
+              "id": "IDFM:23311",
+              "name": "Petit Noisy",
+              "city": "Noisy-le-Sec"
+            },
+            {
+              "id": "IDFM:22264",
+              "name": "Pont de Bondy",
+              "city": "Noisy-le-Sec"
+            },
+            {
+              "id": "IDFM:22257",
+              "name": "Auguste Delaune",
+              "city": "Bobigny"
+            }
+          ],
+          "missing": [],
+          "cities": [
+            "Noisy-le-Sec",
+            "Bobigny",
+            "Drancy",
+            "La Courneuve",
+            "Saint-Denis",
+            "L'Île-Saint-Denis",
+            "Villeneuve-la-Garenne",
+            "Gennevilliers",
+            "Asnières-sur-Seine"
+          ]
+        },
+        "validation": {
+          "rawUnchanged": true
+        }
+      },
+      "warm": {
+        "ok": true,
+        "milliseconds": 4,
+        "memory": {
+          "pid": 32938,
+          "rssKiB": 72168,
+          "hwmKiB": 72704
+        },
+        "summary": {
+          "count": 37,
+          "named": 37,
+          "hasMore": null,
+          "limited": null,
+          "bodyBytes": 20121,
+          "rawDigest": "81109019a8ea1dfab4cadddac1bb45492bcc7b3476d8b7f542658f9b3721d548",
+          "examples": [
+            {
+              "id": "IDFM:23310",
+              "name": "Gare de Noisy-le-Sec",
+              "city": "Noisy-le-Sec"
+            },
+            {
+              "id": "IDFM:23311",
+              "name": "Petit Noisy",
+              "city": "Noisy-le-Sec"
+            },
+            {
+              "id": "IDFM:22264",
+              "name": "Pont de Bondy",
+              "city": "Noisy-le-Sec"
+            },
+            {
+              "id": "IDFM:22257",
+              "name": "Auguste Delaune",
+              "city": "Bobigny"
+            }
+          ],
+          "missing": [],
+          "cities": [
+            "Noisy-le-Sec",
+            "Bobigny",
+            "Drancy",
+            "La Courneuve",
+            "Saint-Denis",
+            "L'Île-Saint-Denis",
+            "Villeneuve-la-Garenne",
+            "Gennevilliers",
+            "Asnières-sur-Seine"
+          ]
+        },
+        "validation": {
+          "rawUnchanged": true
+        }
+      },
+      "regression": false,
+      "preexistingFailure": false
+    },
+    {
+      "networkId": "IDFM",
+      "label": "route-metro1",
+      "resource": "route-stops",
+      "params": {
+        "route_id": "IDFM:C01371",
+        "limit": "1000"
+      },
+      "baseline": {
+        "ok": true,
+        "milliseconds": 486,
+        "memory": {
+          "pid": 32946,
+          "rssKiB": 76032,
+          "hwmKiB": 76032
+        },
+        "summary": {
+          "count": 50,
+          "named": 0,
+          "hasMore": false,
+          "limited": null,
+          "bodyBytes": 17006,
+          "rawDigest": "873277e7cb3c059c45c5fc6c54cccc85ac6def84cc12bc255e7b4a7b1a172ad1",
+          "examples": [
+            {
+              "id": "IDFM:22078",
+              "name": "Porte Maillot",
+              "city": null
+            },
+            {
+              "id": "IDFM:22086",
+              "name": "Charles de Gaulle - Étoile",
+              "city": null
+            },
+            {
+              "id": "IDFM:22091",
+              "name": "Hôtel de Ville",
+              "city": null
+            },
+            {
+              "id": "IDFM:22100",
+              "name": "Les Sablons",
+              "city": null
+            }
+          ],
+          "missing": [
+            {
+              "id": "IDFM:22078",
+              "name": "Porte Maillot",
+              "lat": 48.877802129957345,
+              "lon": 2.2824524639359045
+            },
+            {
+              "id": "IDFM:22086",
+              "name": "Charles de Gaulle - Étoile",
+              "lat": 48.87511188226749,
+              "lon": 2.2958783604223547
+            },
+            {
+              "id": "IDFM:22091",
+              "name": "Hôtel de Ville",
+              "lat": 48.857204466543294,
+              "lon": 2.3529826843399975
+            },
+            {
+              "id": "IDFM:22100",
+              "name": "Les Sablons",
+              "lat": 48.88095135639308,
+              "lon": 2.272277675288795
+            },
+            {
+              "id": "IDFM:22101",
+              "name": "La Défense",
+              "lat": 48.89213543098125,
+              "lon": 2.2370151812077856
+            },
+            {
+              "id": "IDFM:463012",
+              "name": "Porte de Vincennes",
+              "lat": 48.84738050756597,
+              "lon": 2.4079800295601697
+            },
+            {
+              "id": "IDFM:463149",
+              "name": "Château de Vincennes",
+              "lat": 48.84466007577258,
+              "lon": 2.438792280541146
+            },
+            {
+              "id": "IDFM:463197",
+              "name": "Gare de Lyon",
+              "lat": 48.845892686507405,
+              "lon": 2.373658253991729
+            },
+            {
+              "id": "IDFM:463217",
+              "name": "Les Sablons",
+              "lat": 48.881050441063145,
+              "lon": 2.2723035623592205
+            },
+            {
+              "id": "IDFM:22084",
+              "name": "George V",
+              "lat": 48.872062034264175,
+              "lon": 2.300295922410982
+            }
+          ],
+          "cities": []
+        }
+      },
+      "cold": {
+        "ok": true,
+        "milliseconds": 281,
+        "memory": {
+          "pid": 32954,
+          "rssKiB": 80112,
+          "hwmKiB": 80112
+        },
+        "summary": {
+          "count": 50,
+          "named": 50,
+          "hasMore": false,
+          "limited": null,
+          "bodyBytes": 18085,
+          "rawDigest": "873277e7cb3c059c45c5fc6c54cccc85ac6def84cc12bc255e7b4a7b1a172ad1",
+          "examples": [
+            {
+              "id": "IDFM:22078",
+              "name": "Porte Maillot",
+              "city": "Paris"
+            },
+            {
+              "id": "IDFM:22086",
+              "name": "Charles de Gaulle - Étoile",
+              "city": "Paris"
+            },
+            {
+              "id": "IDFM:22091",
+              "name": "Hôtel de Ville",
+              "city": "Paris"
+            },
+            {
+              "id": "IDFM:22100",
+              "name": "Les Sablons",
+              "city": "Neuilly-sur-Seine"
+            }
+          ],
+          "missing": [],
+          "cities": [
+            "Paris",
+            "Neuilly-sur-Seine",
+            "Puteaux",
+            "Vincennes",
+            "Courbevoie"
+          ]
+        },
+        "validation": {
+          "rawUnchanged": true
+        }
+      },
+      "warm": {
+        "ok": true,
+        "milliseconds": 140,
+        "memory": {
+          "pid": 32954,
+          "rssKiB": 86000,
+          "hwmKiB": 86000
+        },
+        "summary": {
+          "count": 50,
+          "named": 50,
+          "hasMore": false,
+          "limited": null,
+          "bodyBytes": 18085,
+          "rawDigest": "873277e7cb3c059c45c5fc6c54cccc85ac6def84cc12bc255e7b4a7b1a172ad1",
+          "examples": [
+            {
+              "id": "IDFM:22078",
+              "name": "Porte Maillot",
+              "city": "Paris"
+            },
+            {
+              "id": "IDFM:22086",
+              "name": "Charles de Gaulle - Étoile",
+              "city": "Paris"
+            },
+            {
+              "id": "IDFM:22091",
+              "name": "Hôtel de Ville",
+              "city": "Paris"
+            },
+            {
+              "id": "IDFM:22100",
+              "name": "Les Sablons",
+              "city": "Neuilly-sur-Seine"
+            }
+          ],
+          "missing": [],
+          "cities": [
+            "Paris",
+            "Neuilly-sur-Seine",
+            "Puteaux",
+            "Vincennes",
+            "Courbevoie"
+          ]
+        },
+        "validation": {
+          "rawUnchanged": true
+        }
+      },
+      "regression": false,
+      "preexistingFailure": false
+    },
+    {
+      "networkId": "STAR",
+      "label": "route-C1",
+      "resource": "route-stops",
+      "params": {
+        "route_id": "7-0001",
+        "limit": "1000"
+      },
+      "baseline": {
+        "ok": true,
+        "milliseconds": 261,
+        "memory": {
+          "pid": 32962,
+          "rssKiB": 73984,
+          "hwmKiB": 73984
+        },
+        "summary": {
+          "count": 80,
+          "named": 0,
+          "hasMore": false,
+          "limited": null,
+          "bodyBytes": 24396,
+          "rawDigest": "68f991bbb3f6d55f9f566b6111263afa48b5589df3227f23cf06668d38c539de",
+          "examples": [
+            {
+              "id": "7-1242",
+              "name": "République",
+              "city": null
+            },
+            {
+              "id": "7-1243",
+              "name": "Croix Saint-Hélier",
+              "city": null
+            },
+            {
+              "id": "7-1323",
+              "name": "CARSAT",
+              "city": null
+            },
+            {
+              "id": "7-1328",
+              "name": "Lycée Mendès France",
+              "city": null
+            }
+          ],
+          "missing": [
+            {
+              "id": "7-1242",
+              "name": "République",
+              "lat": 48.109765,
+              "lon": -1.679475
+            },
+            {
+              "id": "7-1243",
+              "name": "Croix Saint-Hélier",
+              "lat": 48.10247,
+              "lon": -1.661
+            },
+            {
+              "id": "7-1323",
+              "name": "CARSAT",
+              "lat": 48.095478,
+              "lon": -1.6381
+            },
+            {
+              "id": "7-1328",
+              "name": "Lycée Mendès France",
+              "lat": 48.132964,
+              "lon": -1.685248
+            },
+            {
+              "id": "7-1477",
+              "name": "Gares",
+              "lat": 48.104056,
+              "lon": -1.671736
+            },
+            {
+              "id": "7-2844",
+              "name": "Champ Daguet",
+              "lat": 48.155334,
+              "lon": -1.67138
+            },
+            {
+              "id": "7-3028",
+              "name": "Rosa Parks",
+              "lat": 48.08553,
+              "lon": -1.604044
+            },
+            {
+              "id": "7-1040",
+              "name": "Donelière",
+              "lat": 48.129874,
+              "lon": -1.684309
+            },
+            {
+              "id": "7-1085",
+              "name": "Laënnec",
+              "lat": 48.104704,
+              "lon": -1.666749
+            },
+            {
+              "id": "7-1121",
+              "name": "Charles de Gaulle",
+              "lat": 48.106049,
+              "lon": -1.677802
+            }
+          ],
+          "cities": []
+        }
+      },
+      "cold": {
+        "ok": true,
+        "milliseconds": 183,
+        "memory": {
+          "pid": 32970,
+          "rssKiB": 74160,
+          "hwmKiB": 74288
+        },
+        "summary": {
+          "count": 80,
+          "named": 80,
+          "hasMore": false,
+          "limited": null,
+          "bodyBytes": 26304,
+          "rawDigest": "68f991bbb3f6d55f9f566b6111263afa48b5589df3227f23cf06668d38c539de",
+          "examples": [
+            {
+              "id": "7-1242",
+              "name": "République",
+              "city": "Rennes"
+            },
+            {
+              "id": "7-1243",
+              "name": "Croix Saint-Hélier",
+              "city": "Rennes"
+            },
+            {
+              "id": "7-1323",
+              "name": "CARSAT",
+              "city": "Rennes"
+            },
+            {
+              "id": "7-1328",
+              "name": "Lycée Mendès France",
+              "city": "Rennes"
+            }
+          ],
+          "missing": [],
+          "cities": [
+            "Rennes",
+            "Saint-Grégoire",
+            "Chantepie"
+          ]
+        },
+        "validation": {
+          "rawUnchanged": true
+        }
+      },
+      "warm": {
+        "ok": true,
+        "milliseconds": 75,
+        "memory": {
+          "pid": 32970,
+          "rssKiB": 76800,
+          "hwmKiB": 76800
+        },
+        "summary": {
+          "count": 80,
+          "named": 80,
+          "hasMore": false,
+          "limited": null,
+          "bodyBytes": 26304,
+          "rawDigest": "68f991bbb3f6d55f9f566b6111263afa48b5589df3227f23cf06668d38c539de",
+          "examples": [
+            {
+              "id": "7-1242",
+              "name": "République",
+              "city": "Rennes"
+            },
+            {
+              "id": "7-1243",
+              "name": "Croix Saint-Hélier",
+              "city": "Rennes"
+            },
+            {
+              "id": "7-1323",
+              "name": "CARSAT",
+              "city": "Rennes"
+            },
+            {
+              "id": "7-1328",
+              "name": "Lycée Mendès France",
+              "city": "Rennes"
+            }
+          ],
+          "missing": [],
+          "cities": [
+            "Rennes",
+            "Saint-Grégoire",
+            "Chantepie"
+          ]
+        },
+        "validation": {
+          "rawUnchanged": true
+        }
+      },
+      "regression": false,
+      "preexistingFailure": false
+    },
+    {
+      "networkId": "tbm",
+      "label": "route-tramA",
+      "resource": "route-stops",
+      "params": {
+        "route_id": "59",
+        "limit": "1000"
+      },
+      "baseline": {
+        "ok": true,
+        "milliseconds": 469,
+        "memory": {
+          "pid": 32978,
+          "rssKiB": 74944,
+          "hwmKiB": 75072
+        },
+        "summary": {
+          "count": 89,
+          "named": 0,
+          "hasMore": false,
+          "limited": null,
+          "bodyBytes": 27345,
+          "rawDigest": "6082461537afecf48fd388c10917f14417ffc68a35304a9b3684ac0035eadfaf",
+          "examples": [
+            {
+              "id": "3705",
+              "name": "Galin",
+              "city": null
+            },
+            {
+              "id": "3706",
+              "name": "Thiers-Benauge",
+              "city": null
+            },
+            {
+              "id": "3713",
+              "name": "Porte de Bourgogne",
+              "city": null
+            },
+            {
+              "id": "4588",
+              "name": "Hôpital Pellegrin",
+              "city": null
+            }
+          ],
+          "missing": [
+            {
+              "id": "3705",
+              "name": "Galin",
+              "lat": 44.849777,
+              "lon": -0.544306
+            },
+            {
+              "id": "3706",
+              "name": "Thiers-Benauge",
+              "lat": 44.845782,
+              "lon": -0.55087
+            },
+            {
+              "id": "3713",
+              "name": "Porte de Bourgogne",
+              "lat": 44.837186,
+              "lon": -0.566273
+            },
+            {
+              "id": "4588",
+              "name": "Hôpital Pellegrin",
+              "lat": 44.830161,
+              "lon": -0.604595
+            },
+            {
+              "id": "5130",
+              "name": "Cenon Gare",
+              "lat": 44.855858,
+              "lon": -0.534516
+            },
+            {
+              "id": "5217",
+              "name": "Floirac Dravemont",
+              "lat": 44.845898,
+              "lon": -0.510414
+            },
+            {
+              "id": "5233",
+              "name": "Fontaine d'Arlac",
+              "lat": 44.82662,
+              "lon": -0.625581
+            },
+            {
+              "id": "7091",
+              "name": "La Gardette - Bassens - Carbon-Blanc",
+              "lat": 44.887668,
+              "lon": -0.517313
+            },
+            {
+              "id": "7337",
+              "name": "Le Haillan Rostand",
+              "lat": 44.858517,
+              "lon": -0.668319
+            },
+            {
+              "id": "3702",
+              "name": "Jean Jaurès",
+              "lat": 44.853787,
+              "lon": -0.537857
+            }
+          ],
+          "cities": []
+        }
+      },
+      "cold": {
+        "ok": true,
+        "milliseconds": 248,
+        "memory": {
+          "pid": 32986,
+          "rssKiB": 74928,
+          "hwmKiB": 75056
+        },
+        "summary": {
+          "count": 89,
+          "named": 89,
+          "hasMore": false,
+          "limited": null,
+          "bodyBytes": 29354,
+          "rawDigest": "6082461537afecf48fd388c10917f14417ffc68a35304a9b3684ac0035eadfaf",
+          "examples": [
+            {
+              "id": "3705",
+              "name": "Galin",
+              "city": "Bordeaux"
+            },
+            {
+              "id": "3706",
+              "name": "Thiers-Benauge",
+              "city": "Bordeaux"
+            },
+            {
+              "id": "3713",
+              "name": "Porte de Bourgogne",
+              "city": "Bordeaux"
+            },
+            {
+              "id": "4588",
+              "name": "Hôpital Pellegrin",
+              "city": "Bordeaux"
+            }
+          ],
+          "missing": [],
+          "cities": [
+            "Bordeaux",
+            "Cenon",
+            "Floirac",
+            "Mérignac",
+            "Lormont",
+            "Le Haillan"
+          ]
+        },
+        "validation": {
+          "rawUnchanged": true
+        }
+      },
+      "warm": {
+        "ok": true,
+        "milliseconds": 125,
+        "memory": {
+          "pid": 32986,
+          "rssKiB": 86508,
+          "hwmKiB": 86508
+        },
+        "summary": {
+          "count": 89,
+          "named": 89,
+          "hasMore": false,
+          "limited": null,
+          "bodyBytes": 29354,
+          "rawDigest": "6082461537afecf48fd388c10917f14417ffc68a35304a9b3684ac0035eadfaf",
+          "examples": [
+            {
+              "id": "3705",
+              "name": "Galin",
+              "city": "Bordeaux"
+            },
+            {
+              "id": "3706",
+              "name": "Thiers-Benauge",
+              "city": "Bordeaux"
+            },
+            {
+              "id": "3713",
+              "name": "Porte de Bourgogne",
+              "city": "Bordeaux"
+            },
+            {
+              "id": "4588",
+              "name": "Hôpital Pellegrin",
+              "city": "Bordeaux"
+            }
+          ],
+          "missing": [],
+          "cities": [
+            "Bordeaux",
+            "Cenon",
+            "Floirac",
+            "Mérignac",
+            "Lormont",
+            "Le Haillan"
+          ]
+        },
+        "validation": {
+          "rawUnchanged": true
+        }
+      },
+      "regression": false,
+      "preexistingFailure": false
+    },
+    {
+      "networkId": "tbm",
+      "label": "map-data",
+      "resource": "map-data",
+      "params": {},
+      "baseline": {
+        "ok": false,
+        "milliseconds": 5016,
+        "memory": {
+          "pid": 32994,
+          "rssKiB": 158084,
+          "hwmKiB": 162692
+        },
+        "httpStatus": 503,
+        "code": "query_timeout"
+      },
+      "cold": {
+        "ok": false,
+        "milliseconds": 5019,
+        "memory": {
+          "pid": 33002,
+          "rssKiB": 151584,
+          "hwmKiB": 151584
+        },
+        "httpStatus": 503,
+        "code": "query_timeout"
+      },
+      "warm": {
+        "ok": false,
+        "milliseconds": 5025,
+        "memory": {
+          "pid": 33010,
+          "rssKiB": 151144,
+          "hwmKiB": 151144
+        },
+        "httpStatus": 503,
+        "code": "query_timeout"
+      },
+      "regression": false,
+      "preexistingFailure": true
+    },
+    {
+      "networkId": "IDFM",
+      "label": "map-data",
+      "resource": "map-data",
+      "params": {},
+      "baseline": {
+        "ok": false,
+        "milliseconds": 5031,
+        "memory": {
+          "pid": 33018,
+          "rssKiB": 213768,
+          "hwmKiB": 213768
+        },
+        "httpStatus": 503,
+        "code": "query_timeout"
+      },
+      "cold": {
+        "ok": false,
+        "milliseconds": 5031,
+        "memory": {
+          "pid": 33026,
+          "rssKiB": 237996,
+          "hwmKiB": 238124
+        },
+        "httpStatus": 503,
+        "code": "query_timeout"
+      },
+      "warm": {
+        "ok": false,
+        "milliseconds": 5033,
+        "memory": {
+          "pid": 33034,
+          "rssKiB": 239224,
+          "hwmKiB": 239224
+        },
+        "httpStatus": 503,
+        "code": "query_timeout"
+      },
+      "regression": false,
+      "preexistingFailure": true
+    }
+  ],
+  "allNonregressing": true
+}

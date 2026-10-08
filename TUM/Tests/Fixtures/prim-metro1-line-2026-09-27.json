@@ -1,0 +1,19 @@
+{
+  "Siri": {
+    "ServiceDelivery": {
+      "ResponseTimestamp": "2026-09-27T02:48:04.827Z",
+      "ProducerRef": "IVTR_HET",
+      "ResponseMessageIdentifier": "IVTR_HET:ResponseMessage:11a3be58-cfa1-4a50-9290-9cd701208a27:LOC:",
+      "EstimatedTimetableDelivery": [
+        {
+          "ResponseTimestamp": "2026-09-27T02:48:04.831Z",
+          "Version": "2.0",
+          "Status": "true",
+          "EstimatedJourneyVersionFrame": [
+            {}
+          ]
+        }
+      ]
+    }
+  }
+}

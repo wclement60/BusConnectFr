@@ -1,0 +1,24 @@
+{
+  "Data": [
+    {
+      "Id": 32121,
+      "Locality": {
+        "Name": "Vincennes"
+      },
+      "Name": "Bérault",
+      "Code": "IDFM:22105",
+      "OperatorId": 47
+    },
+    {
+      "Id": 32149,
+      "Locality": {
+        "Name": "Paris 18e Arrondissement"
+      },
+      "Name": "Simplon",
+      "Code": "IDFM:22133",
+      "OperatorId": 47
+    }
+  ],
+  "Message": null,
+  "StatusCode": 200
+}

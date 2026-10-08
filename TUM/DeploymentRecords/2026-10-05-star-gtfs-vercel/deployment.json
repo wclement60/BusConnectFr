@@ -1,0 +1,122 @@
+{
+  "recordedAt": "2026-10-05T13:07:27.073409+00:00",
+  "scope": "STAR GTFS service and website admin; iOS Debug only",
+  "service": {
+    "url": "https://busconnect-gtfs.vercel.app",
+    "project": "busconnect-gtfs",
+    "deploymentId": "dpl_HNZS5qAUVrCrKECQJJHCPuLmZgMJ",
+    "storage": "Vercel Blob private cdg1",
+    "cron": "17 * * * *",
+    "adminSchedule": {
+      "enabled": true,
+      "intervalMinutes": 360,
+      "nextRunAt": "2026-10-05T19:05:51.650Z"
+    },
+    "publicDemo": false
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "version": "97fe4326f14f9a3b2a25bf228763461eaacdfc79b5edbc01a8e95f5839f8f43f",
+    "networkId": "STAR",
+    "generatedAt": "2026-10-05T12:53:43.361Z",
+    "sourceSha256": "4825f833592373f482a298a271f82e7fe2fe7cf43f326ec282a713a0af47aea5",
+    "sourceUrl": "https://eu.ftp.opendatasoft.com/star/gtfs/GTFS_STAR_BUS_METRO_EN_COURS.zip",
+    "timezone": "Europe/Paris",
+    "counts": {
+      "agency": 1,
+      "routes": 151,
+      "stops": 1802,
+      "trips": 70136,
+      "stop_times": 1556368,
+      "calendar": 54,
+      "calendar_dates": 8,
+      "shapes": 239400
+    },
+    "serviceStart": "20260930",
+    "serviceEnd": "20261018",
+    "snapshot": {
+      "bytes": 231022592,
+      "sha256": "2a315f0970412065d352bb6de55d01d461fcb4aebe3a09f36d36bbc23d697dd9"
+    }
+  },
+  "imports": [
+    {
+      "id": "1a2a8f41-75d9-4594-b366-74b360ad4bd2",
+      "status": "succeeded",
+      "trigger": "manual",
+      "createdAt": "2026-10-05T13:05:51.650Z",
+      "startedAt": "2026-10-05T13:05:52.276Z",
+      "completedAt": "2026-10-05T13:05:53.180Z",
+      "previousVersion": "97fe4326f14f9a3b2a25bf228763461eaacdfc79b5edbc01a8e95f5839f8f43f",
+      "version": "97fe4326f14f9a3b2a25bf228763461eaacdfc79b5edbc01a8e95f5839f8f43f",
+      "unchanged": true,
+      "error": null
+    },
+    {
+      "id": "9cfc48fc-69c4-4bd2-a62d-68c580346a11",
+      "status": "succeeded",
+      "trigger": "manual",
+      "createdAt": "2026-10-05T13:03:05.587Z",
+      "startedAt": "2026-10-05T13:03:06.083Z",
+      "completedAt": "2026-10-05T13:03:06.893Z",
+      "previousVersion": "97fe4326f14f9a3b2a25bf228763461eaacdfc79b5edbc01a8e95f5839f8f43f",
+      "version": "97fe4326f14f9a3b2a25bf228763461eaacdfc79b5edbc01a8e95f5839f8f43f",
+      "unchanged": true,
+      "error": null
+    },
+    {
+      "id": "7428b981-8eff-454a-bf4a-363b6ad07066",
+      "status": "succeeded",
+      "trigger": "manual",
+      "createdAt": "2026-10-05T12:53:01.829Z",
+      "startedAt": "2026-10-05T12:53:02.372Z",
+      "completedAt": "2026-10-05T12:53:54.630Z",
+      "previousVersion": null,
+      "version": "97fe4326f14f9a3b2a25bf228763461eaacdfc79b5edbc01a8e95f5839f8f43f",
+      "unchanged": false,
+      "error": null
+    }
+  ],
+  "validation": {
+    "backendTestsPassed": 47,
+    "adminTestsPassed": 11,
+    "iosDebugBuild": "passed",
+    "iosConfigChecksPassed": 12,
+    "publicReadEndpoints": [
+      "routes",
+      "directions",
+      "trips",
+      "trip",
+      "departures",
+      "route-stops",
+      "shape"
+    ],
+    "unauthenticatedAdminRejected": true,
+    "unchangedSecondImportSeconds": 0.81,
+    "firstImportSeconds": 52.258,
+    "websiteAdminAuthenticatedStatus": "passed in Chrome",
+    "websiteAdminScheduleSave": "passed in Chrome; six-hour setting preserved",
+    "websiteAdminImport": "passed in Chrome; accepted then Source inchangée; same published version",
+    "screenshot": "admin-published.png"
+  },
+  "limitations": [
+    "Only STAR uses this service.",
+    "iOS Release and Android still use their existing data sources.",
+    "Other consumers and notification functions still depend on SQL GTFS.",
+    "No automatic cleanup of immutable Blob snapshots yet."
+  ],
+  "files": {
+    "Core/Config.swift": "0cbb588dcc8b2fc5a198fd7c795e38835cce6a3cb7a17ba79ee8de4934faaf68",
+    "Server/gtfs-data-service/vercel.json": "5def33e062f2b045250f68d065a48e58da0eff01d8ecdfe9dc29f3493caba762",
+    "Server/gtfs-data-service/src/cloud-store.mjs": "c06c72ef5f96ecfc8ac5953191f9206aab5a7cb026d43172594c476f5e733df7",
+    "Server/gtfs-data-service/src/cloud-admin.mjs": "53103ccf80b7dc0790b6b40ddb32945ca85be32bfe95c24d8450ecf4c828988c",
+    "Server/gtfs-data-service/src/cloud-read.mjs": "2a2eecd7434ebb163cb13bc65a6ed8afef1f0a9aa61451add4fdb8cf889de86b"
+  },
+  "website": {
+    "url": "https://www.busconnect.fr/admin/gtfs-auto-update",
+    "deploymentId": "dpl_6R1fjhTfsvrtYXhXF7G7g7LpJUXL",
+    "deploymentUrl": "https://bus-connect-4sv39bjcj-busconnect.vercel.app",
+    "readyState": "READY",
+    "productionSourceComparison": "1167 unchanged source files; only GTFS admin changes and generated next-env.d.ts before final panel refinement"
+  }
+}

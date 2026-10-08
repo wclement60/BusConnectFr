@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "networkId": "TBM",
+  "version": "87740a6c3794739c891658dfb512d831dba1be1f8ea2e1aa5079354e6b2f18c4",
+  "routeId": "59",
+  "route": "A",
+  "tripId": "t_268437339_6",
+  "stops": 4,
+  "itineraries": 2,
+  "times": [
+    {
+      "endpoint": "/v1/networks",
+      "ms": 50
+    },
+    {
+      "endpoint": "/v1/networks/TBM/manifest",
+      "ms": 11
+    },
+    {
+      "endpoint": "/v1/networks/TBM/routes",
+      "ms": 3965
+    },
+    {
+      "endpoint": "/v1/networks/TBM/trips",
+      "ms": 37
+    },
+    {
+      "endpoint": "/v1/networks/TBM/trip",
+      "ms": 11
+    },
+    {
+      "endpoint": "/v1/networks/TBM/departures",
+      "ms": 53
+    },
+    {
+      "endpoint": "/v1/networks/TBM/stop-routes",
+      "ms": 17
+    },
+    {
+      "endpoint": "/v1/networks/TBM/itineraries",
+      "ms": 767
+    }
+  ]
+}

@@ -1,0 +1,920 @@
+{
+  "checkedAt": "2026-10-07T16:11:45.232283+00:00",
+  "zipURL": "https://eu.ftp.opendatasoft.com/stif/GTFS/IDFM-gtfs.zip",
+  "etag": "\"6ac655fc-8e9c224\"",
+  "member": "stop_times.txt",
+  "method": "Streaming HTTP Range + DEFLATE + CSV; minimum/maximum stop_sequence per trip; original event strings preserved",
+  "counts": {
+    "first": {
+      "both": 557454,
+      "neither": 8
+    },
+    "last": {
+      "both": 557448,
+      "neither": 14
+    },
+    "pairs": {
+      "both -> both": 557448,
+      "neither -> neither": 8,
+      "both -> neither": 6
+    }
+  },
+  "examples": {
+    "first": {
+      "both": [
+        {
+          "trip_id": "IDFM:RATP:COU_RATP_388795_313949_37",
+          "stop_id": "IDFM:463175",
+          "stop_sequence": "0",
+          "arrival_time": "22:14:00",
+          "departure_time": "22:14:00",
+          "pickup_type": "0",
+          "drop_off_type": "1",
+          "timepoint": "1",
+          "start_pickup_drop_off_window": "",
+          "end_pickup_drop_off_window": "",
+          "pickup_booking_rule_id": "",
+          "drop_off_booking_rule_id": ""
+        },
+        {
+          "trip_id": "IDFM:stif:local-175995-C00563-6402",
+          "stop_id": "IDFM:10220",
+          "stop_sequence": "0",
+          "arrival_time": "21:50:00",
+          "departure_time": "21:50:00",
+          "pickup_type": "0",
+          "drop_off_type": "1",
+          "timepoint": "1",
+          "start_pickup_drop_off_window": "",
+          "end_pickup_drop_off_window": "",
+          "pickup_booking_rule_id": "",
+          "drop_off_booking_rule_id": ""
+        }
+      ],
+      "neither": [
+        {
+          "trip_id": "IDFM:stif:local-258842-C02749-1",
+          "stop_id": "IDFM:29755",
+          "stop_sequence": "0",
+          "arrival_time": "",
+          "departure_time": "",
+          "pickup_type": "2",
+          "drop_off_type": "1",
+          "timepoint": "0",
+          "start_pickup_drop_off_window": "07:00:00",
+          "end_pickup_drop_off_window": "19:00:00",
+          "pickup_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC",
+          "drop_off_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC"
+        },
+        {
+          "trip_id": "IDFM:stif:local-258842-C02749-2",
+          "stop_id": "IDFM:422954",
+          "stop_sequence": "0",
+          "arrival_time": "",
+          "departure_time": "",
+          "pickup_type": "2",
+          "drop_off_type": "1",
+          "timepoint": "0",
+          "start_pickup_drop_off_window": "07:00:00",
+          "end_pickup_drop_off_window": "19:00:00",
+          "pickup_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC",
+          "drop_off_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC"
+        },
+        {
+          "trip_id": "IDFM:stif:local-258842-C02749-5",
+          "stop_id": "IDFM:422954",
+          "stop_sequence": "0",
+          "arrival_time": "",
+          "departure_time": "",
+          "pickup_type": "2",
+          "drop_off_type": "1",
+          "timepoint": "0",
+          "start_pickup_drop_off_window": "09:00:00",
+          "end_pickup_drop_off_window": "17:00:00",
+          "pickup_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC",
+          "drop_off_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC"
+        },
+        {
+          "trip_id": "IDFM:stif:local-258842-C02749-4",
+          "stop_id": "IDFM:29755",
+          "stop_sequence": "0",
+          "arrival_time": "",
+          "departure_time": "",
+          "pickup_type": "2",
+          "drop_off_type": "1",
+          "timepoint": "0",
+          "start_pickup_drop_off_window": "09:00:00",
+          "end_pickup_drop_off_window": "17:00:00",
+          "pickup_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC",
+          "drop_off_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC"
+        },
+        {
+          "trip_id": "IDFM:stif:local-258842-C02749-6-2026-10-25",
+          "stop_id": "IDFM:29755",
+          "stop_sequence": "0",
+          "arrival_time": "",
+          "departure_time": "",
+          "pickup_type": "2",
+          "drop_off_type": "1",
+          "timepoint": "0",
+          "start_pickup_drop_off_window": "10:00:00",
+          "end_pickup_drop_off_window": "17:00:00",
+          "pickup_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC",
+          "drop_off_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC"
+        },
+        {
+          "trip_id": "IDFM:stif:local-258842-C02749-7-2026-10-25",
+          "stop_id": "IDFM:422954",
+          "stop_sequence": "0",
+          "arrival_time": "",
+          "departure_time": "",
+          "pickup_type": "2",
+          "drop_off_type": "1",
+          "timepoint": "0",
+          "start_pickup_drop_off_window": "10:00:00",
+          "end_pickup_drop_off_window": "17:00:00",
+          "pickup_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC",
+          "drop_off_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC"
+        },
+        {
+          "trip_id": "IDFM:stif:local-258842-C02749-6",
+          "stop_id": "IDFM:29755",
+          "stop_sequence": "0",
+          "arrival_time": "",
+          "departure_time": "",
+          "pickup_type": "2",
+          "drop_off_type": "1",
+          "timepoint": "0",
+          "start_pickup_drop_off_window": "10:00:00",
+          "end_pickup_drop_off_window": "17:00:00",
+          "pickup_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC",
+          "drop_off_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC"
+        },
+        {
+          "trip_id": "IDFM:stif:local-258842-C02749-7",
+          "stop_id": "IDFM:422954",
+          "stop_sequence": "0",
+          "arrival_time": "",
+          "departure_time": "",
+          "pickup_type": "2",
+          "drop_off_type": "1",
+          "timepoint": "0",
+          "start_pickup_drop_off_window": "10:00:00",
+          "end_pickup_drop_off_window": "17:00:00",
+          "pickup_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC",
+          "drop_off_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC"
+        }
+      ]
+    },
+    "last": {
+      "both": [
+        {
+          "trip_id": "IDFM:RATP:COU_RATP_388795_313949_37",
+          "stop_id": "IDFM:412355",
+          "stop_sequence": "1",
+          "arrival_time": "22:19:00",
+          "departure_time": "22:19:00",
+          "pickup_type": "1",
+          "drop_off_type": "0",
+          "timepoint": "1",
+          "start_pickup_drop_off_window": "",
+          "end_pickup_drop_off_window": "",
+          "pickup_booking_rule_id": "",
+          "drop_off_booking_rule_id": ""
+        },
+        {
+          "trip_id": "IDFM:stif:local-175995-C00563-6402",
+          "stop_id": "IDFM:10218",
+          "stop_sequence": "4",
+          "arrival_time": "21:59:00",
+          "departure_time": "21:59:00",
+          "pickup_type": "1",
+          "drop_off_type": "0",
+          "timepoint": "1",
+          "start_pickup_drop_off_window": "",
+          "end_pickup_drop_off_window": "",
+          "pickup_booking_rule_id": "",
+          "drop_off_booking_rule_id": ""
+        }
+      ],
+      "neither": [
+        {
+          "trip_id": "IDFM:stif:local-258842-C02749-1",
+          "stop_id": "IDFM:8685",
+          "stop_sequence": "118",
+          "arrival_time": "",
+          "departure_time": "",
+          "pickup_type": "1",
+          "drop_off_type": "2",
+          "timepoint": "0",
+          "start_pickup_drop_off_window": "07:00:00",
+          "end_pickup_drop_off_window": "19:00:00",
+          "pickup_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC",
+          "drop_off_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC"
+        },
+        {
+          "trip_id": "IDFM:stif:local-258842-C02749-2",
+          "stop_id": "IDFM:494450",
+          "stop_sequence": "118",
+          "arrival_time": "",
+          "departure_time": "",
+          "pickup_type": "1",
+          "drop_off_type": "2",
+          "timepoint": "0",
+          "start_pickup_drop_off_window": "07:00:00",
+          "end_pickup_drop_off_window": "19:00:00",
+          "pickup_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC",
+          "drop_off_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC"
+        },
+        {
+          "trip_id": "IDFM:stif:local-263296-C02641-45374",
+          "stop_id": "IDFM:31229",
+          "stop_sequence": "81",
+          "arrival_time": "",
+          "departure_time": "",
+          "pickup_type": "1",
+          "drop_off_type": "2",
+          "timepoint": "0",
+          "start_pickup_drop_off_window": "21:25:00",
+          "end_pickup_drop_off_window": "23:20:00",
+          "pickup_booking_rule_id": "IDFM:SUD_YVELINES:BookingArrangement:daee163f-ca10-4bb2-acf0-f5857dc18c3e:LOC",
+          "drop_off_booking_rule_id": "IDFM:SUD_YVELINES:BookingArrangement:daee163f-ca10-4bb2-acf0-f5857dc18c3e:LOC"
+        },
+        {
+          "trip_id": "IDFM:stif:local-263296-C02641-45373",
+          "stop_id": "IDFM:31229",
+          "stop_sequence": "81",
+          "arrival_time": "",
+          "departure_time": "",
+          "pickup_type": "1",
+          "drop_off_type": "2",
+          "timepoint": "0",
+          "start_pickup_drop_off_window": "20:55:00",
+          "end_pickup_drop_off_window": "22:50:00",
+          "pickup_booking_rule_id": "IDFM:SUD_YVELINES:BookingArrangement:daee163f-ca10-4bb2-acf0-f5857dc18c3e:LOC",
+          "drop_off_booking_rule_id": "IDFM:SUD_YVELINES:BookingArrangement:daee163f-ca10-4bb2-acf0-f5857dc18c3e:LOC"
+        },
+        {
+          "trip_id": "IDFM:stif:local-258842-C02749-5",
+          "stop_id": "IDFM:494450",
+          "stop_sequence": "118",
+          "arrival_time": "",
+          "departure_time": "",
+          "pickup_type": "1",
+          "drop_off_type": "2",
+          "timepoint": "0",
+          "start_pickup_drop_off_window": "09:00:00",
+          "end_pickup_drop_off_window": "17:00:00",
+          "pickup_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC",
+          "drop_off_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC"
+        },
+        {
+          "trip_id": "IDFM:stif:local-258842-C02749-4",
+          "stop_id": "IDFM:8685",
+          "stop_sequence": "118",
+          "arrival_time": "",
+          "departure_time": "",
+          "pickup_type": "1",
+          "drop_off_type": "2",
+          "timepoint": "0",
+          "start_pickup_drop_off_window": "09:00:00",
+          "end_pickup_drop_off_window": "17:00:00",
+          "pickup_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC",
+          "drop_off_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC"
+        },
+        {
+          "trip_id": "IDFM:stif:local-258842-C02749-6-2026-10-25",
+          "stop_id": "IDFM:8685",
+          "stop_sequence": "118",
+          "arrival_time": "",
+          "departure_time": "",
+          "pickup_type": "1",
+          "drop_off_type": "2",
+          "timepoint": "0",
+          "start_pickup_drop_off_window": "10:00:00",
+          "end_pickup_drop_off_window": "17:00:00",
+          "pickup_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC",
+          "drop_off_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC"
+        },
+        {
+          "trip_id": "IDFM:stif:local-258842-C02749-7-2026-10-25",
+          "stop_id": "IDFM:494450",
+          "stop_sequence": "118",
+          "arrival_time": "",
+          "departure_time": "",
+          "pickup_type": "1",
+          "drop_off_type": "2",
+          "timepoint": "0",
+          "start_pickup_drop_off_window": "10:00:00",
+          "end_pickup_drop_off_window": "17:00:00",
+          "pickup_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC",
+          "drop_off_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC"
+        },
+        {
+          "trip_id": "IDFM:stif:local-258842-C02749-6",
+          "stop_id": "IDFM:8685",
+          "stop_sequence": "118",
+          "arrival_time": "",
+          "departure_time": "",
+          "pickup_type": "1",
+          "drop_off_type": "2",
+          "timepoint": "0",
+          "start_pickup_drop_off_window": "10:00:00",
+          "end_pickup_drop_off_window": "17:00:00",
+          "pickup_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC",
+          "drop_off_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC"
+        },
+        {
+          "trip_id": "IDFM:stif:local-258842-C02749-7",
+          "stop_id": "IDFM:494450",
+          "stop_sequence": "118",
+          "arrival_time": "",
+          "departure_time": "",
+          "pickup_type": "1",
+          "drop_off_type": "2",
+          "timepoint": "0",
+          "start_pickup_drop_off_window": "10:00:00",
+          "end_pickup_drop_off_window": "17:00:00",
+          "pickup_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC",
+          "drop_off_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC"
+        },
+        {
+          "trip_id": "IDFM:stif:local-263296-C02641-45378",
+          "stop_id": "IDFM:31229",
+          "stop_sequence": "81",
+          "arrival_time": "",
+          "departure_time": "",
+          "pickup_type": "1",
+          "drop_off_type": "2",
+          "timepoint": "0",
+          "start_pickup_drop_off_window": "23:25:00",
+          "end_pickup_drop_off_window": "23:50:00",
+          "pickup_booking_rule_id": "IDFM:SUD_YVELINES:BookingArrangement:daee163f-ca10-4bb2-acf0-f5857dc18c3e:LOC",
+          "drop_off_booking_rule_id": "IDFM:SUD_YVELINES:BookingArrangement:daee163f-ca10-4bb2-acf0-f5857dc18c3e:LOC"
+        },
+        {
+          "trip_id": "IDFM:stif:local-263296-C02641-45377",
+          "stop_id": "IDFM:31229",
+          "stop_sequence": "81",
+          "arrival_time": "",
+          "departure_time": "",
+          "pickup_type": "1",
+          "drop_off_type": "2",
+          "timepoint": "0",
+          "start_pickup_drop_off_window": "22:55:00",
+          "end_pickup_drop_off_window": "23:55:00",
+          "pickup_booking_rule_id": "IDFM:SUD_YVELINES:BookingArrangement:daee163f-ca10-4bb2-acf0-f5857dc18c3e:LOC",
+          "drop_off_booking_rule_id": "IDFM:SUD_YVELINES:BookingArrangement:daee163f-ca10-4bb2-acf0-f5857dc18c3e:LOC"
+        },
+        {
+          "trip_id": "IDFM:stif:local-263296-C02641-45375",
+          "stop_id": "IDFM:31229",
+          "stop_sequence": "81",
+          "arrival_time": "",
+          "departure_time": "",
+          "pickup_type": "1",
+          "drop_off_type": "2",
+          "timepoint": "0",
+          "start_pickup_drop_off_window": "21:55:00",
+          "end_pickup_drop_off_window": "23:50:00",
+          "pickup_booking_rule_id": "IDFM:SUD_YVELINES:BookingArrangement:daee163f-ca10-4bb2-acf0-f5857dc18c3e:LOC",
+          "drop_off_booking_rule_id": "IDFM:SUD_YVELINES:BookingArrangement:daee163f-ca10-4bb2-acf0-f5857dc18c3e:LOC"
+        },
+        {
+          "trip_id": "IDFM:stif:local-263296-C02641-45376",
+          "stop_id": "IDFM:31229",
+          "stop_sequence": "81",
+          "arrival_time": "",
+          "departure_time": "",
+          "pickup_type": "1",
+          "drop_off_type": "2",
+          "timepoint": "0",
+          "start_pickup_drop_off_window": "22:25:00",
+          "end_pickup_drop_off_window": "23:25:00",
+          "pickup_booking_rule_id": "IDFM:SUD_YVELINES:BookingArrangement:daee163f-ca10-4bb2-acf0-f5857dc18c3e:LOC",
+          "drop_off_booking_rule_id": "IDFM:SUD_YVELINES:BookingArrangement:daee163f-ca10-4bb2-acf0-f5857dc18c3e:LOC"
+        }
+      ]
+    }
+  },
+  "problemTrips": [
+    {
+      "tripId": "IDFM:stif:local-258842-C02749-1",
+      "first": {
+        "trip_id": "IDFM:stif:local-258842-C02749-1",
+        "stop_id": "IDFM:29755",
+        "stop_sequence": "0",
+        "arrival_time": "",
+        "departure_time": "",
+        "pickup_type": "2",
+        "drop_off_type": "1",
+        "timepoint": "0",
+        "start_pickup_drop_off_window": "07:00:00",
+        "end_pickup_drop_off_window": "19:00:00",
+        "pickup_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC",
+        "drop_off_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC"
+      },
+      "last": {
+        "trip_id": "IDFM:stif:local-258842-C02749-1",
+        "stop_id": "IDFM:8685",
+        "stop_sequence": "118",
+        "arrival_time": "",
+        "departure_time": "",
+        "pickup_type": "1",
+        "drop_off_type": "2",
+        "timepoint": "0",
+        "start_pickup_drop_off_window": "07:00:00",
+        "end_pickup_drop_off_window": "19:00:00",
+        "pickup_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC",
+        "drop_off_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC"
+      },
+      "rowCounts": {
+        "total": 119,
+        "neither": 119,
+        "with_window": 119
+      }
+    },
+    {
+      "tripId": "IDFM:stif:local-258842-C02749-2",
+      "first": {
+        "trip_id": "IDFM:stif:local-258842-C02749-2",
+        "stop_id": "IDFM:422954",
+        "stop_sequence": "0",
+        "arrival_time": "",
+        "departure_time": "",
+        "pickup_type": "2",
+        "drop_off_type": "1",
+        "timepoint": "0",
+        "start_pickup_drop_off_window": "07:00:00",
+        "end_pickup_drop_off_window": "19:00:00",
+        "pickup_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC",
+        "drop_off_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC"
+      },
+      "last": {
+        "trip_id": "IDFM:stif:local-258842-C02749-2",
+        "stop_id": "IDFM:494450",
+        "stop_sequence": "118",
+        "arrival_time": "",
+        "departure_time": "",
+        "pickup_type": "1",
+        "drop_off_type": "2",
+        "timepoint": "0",
+        "start_pickup_drop_off_window": "07:00:00",
+        "end_pickup_drop_off_window": "19:00:00",
+        "pickup_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC",
+        "drop_off_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC"
+      },
+      "rowCounts": {
+        "total": 119,
+        "neither": 119,
+        "with_window": 119
+      }
+    },
+    {
+      "tripId": "IDFM:stif:local-263296-C02641-45374",
+      "first": {
+        "trip_id": "IDFM:stif:local-263296-C02641-45374",
+        "stop_id": "IDFM:31265",
+        "stop_sequence": "0",
+        "arrival_time": "21:20:00",
+        "departure_time": "21:20:00",
+        "pickup_type": "2",
+        "drop_off_type": "1",
+        "timepoint": "1",
+        "start_pickup_drop_off_window": "",
+        "end_pickup_drop_off_window": "",
+        "pickup_booking_rule_id": "IDFM:SUD_YVELINES:BookingArrangement:daee163f-ca10-4bb2-acf0-f5857dc18c3e:LOC",
+        "drop_off_booking_rule_id": "IDFM:SUD_YVELINES:BookingArrangement:daee163f-ca10-4bb2-acf0-f5857dc18c3e:LOC"
+      },
+      "last": {
+        "trip_id": "IDFM:stif:local-263296-C02641-45374",
+        "stop_id": "IDFM:31229",
+        "stop_sequence": "81",
+        "arrival_time": "",
+        "departure_time": "",
+        "pickup_type": "1",
+        "drop_off_type": "2",
+        "timepoint": "0",
+        "start_pickup_drop_off_window": "21:25:00",
+        "end_pickup_drop_off_window": "23:20:00",
+        "pickup_booking_rule_id": "IDFM:SUD_YVELINES:BookingArrangement:daee163f-ca10-4bb2-acf0-f5857dc18c3e:LOC",
+        "drop_off_booking_rule_id": "IDFM:SUD_YVELINES:BookingArrangement:daee163f-ca10-4bb2-acf0-f5857dc18c3e:LOC"
+      },
+      "rowCounts": {
+        "total": 82,
+        "both": 1,
+        "neither": 81,
+        "with_window": 81
+      }
+    },
+    {
+      "tripId": "IDFM:stif:local-263296-C02641-45373",
+      "first": {
+        "trip_id": "IDFM:stif:local-263296-C02641-45373",
+        "stop_id": "IDFM:31265",
+        "stop_sequence": "0",
+        "arrival_time": "20:50:00",
+        "departure_time": "20:50:00",
+        "pickup_type": "2",
+        "drop_off_type": "1",
+        "timepoint": "1",
+        "start_pickup_drop_off_window": "",
+        "end_pickup_drop_off_window": "",
+        "pickup_booking_rule_id": "IDFM:SUD_YVELINES:BookingArrangement:daee163f-ca10-4bb2-acf0-f5857dc18c3e:LOC",
+        "drop_off_booking_rule_id": "IDFM:SUD_YVELINES:BookingArrangement:daee163f-ca10-4bb2-acf0-f5857dc18c3e:LOC"
+      },
+      "last": {
+        "trip_id": "IDFM:stif:local-263296-C02641-45373",
+        "stop_id": "IDFM:31229",
+        "stop_sequence": "81",
+        "arrival_time": "",
+        "departure_time": "",
+        "pickup_type": "1",
+        "drop_off_type": "2",
+        "timepoint": "0",
+        "start_pickup_drop_off_window": "20:55:00",
+        "end_pickup_drop_off_window": "22:50:00",
+        "pickup_booking_rule_id": "IDFM:SUD_YVELINES:BookingArrangement:daee163f-ca10-4bb2-acf0-f5857dc18c3e:LOC",
+        "drop_off_booking_rule_id": "IDFM:SUD_YVELINES:BookingArrangement:daee163f-ca10-4bb2-acf0-f5857dc18c3e:LOC"
+      },
+      "rowCounts": {
+        "total": 82,
+        "both": 1,
+        "neither": 81,
+        "with_window": 81
+      }
+    },
+    {
+      "tripId": "IDFM:stif:local-258842-C02749-5",
+      "first": {
+        "trip_id": "IDFM:stif:local-258842-C02749-5",
+        "stop_id": "IDFM:422954",
+        "stop_sequence": "0",
+        "arrival_time": "",
+        "departure_time": "",
+        "pickup_type": "2",
+        "drop_off_type": "1",
+        "timepoint": "0",
+        "start_pickup_drop_off_window": "09:00:00",
+        "end_pickup_drop_off_window": "17:00:00",
+        "pickup_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC",
+        "drop_off_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC"
+      },
+      "last": {
+        "trip_id": "IDFM:stif:local-258842-C02749-5",
+        "stop_id": "IDFM:494450",
+        "stop_sequence": "118",
+        "arrival_time": "",
+        "departure_time": "",
+        "pickup_type": "1",
+        "drop_off_type": "2",
+        "timepoint": "0",
+        "start_pickup_drop_off_window": "09:00:00",
+        "end_pickup_drop_off_window": "17:00:00",
+        "pickup_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC",
+        "drop_off_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC"
+      },
+      "rowCounts": {
+        "total": 119,
+        "neither": 119,
+        "with_window": 119
+      }
+    },
+    {
+      "tripId": "IDFM:stif:local-258842-C02749-4",
+      "first": {
+        "trip_id": "IDFM:stif:local-258842-C02749-4",
+        "stop_id": "IDFM:29755",
+        "stop_sequence": "0",
+        "arrival_time": "",
+        "departure_time": "",
+        "pickup_type": "2",
+        "drop_off_type": "1",
+        "timepoint": "0",
+        "start_pickup_drop_off_window": "09:00:00",
+        "end_pickup_drop_off_window": "17:00:00",
+        "pickup_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC",
+        "drop_off_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC"
+      },
+      "last": {
+        "trip_id": "IDFM:stif:local-258842-C02749-4",
+        "stop_id": "IDFM:8685",
+        "stop_sequence": "118",
+        "arrival_time": "",
+        "departure_time": "",
+        "pickup_type": "1",
+        "drop_off_type": "2",
+        "timepoint": "0",
+        "start_pickup_drop_off_window": "09:00:00",
+        "end_pickup_drop_off_window": "17:00:00",
+        "pickup_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC",
+        "drop_off_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC"
+      },
+      "rowCounts": {
+        "total": 119,
+        "neither": 119,
+        "with_window": 119
+      }
+    },
+    {
+      "tripId": "IDFM:stif:local-258842-C02749-6-2026-10-25",
+      "first": {
+        "trip_id": "IDFM:stif:local-258842-C02749-6-2026-10-25",
+        "stop_id": "IDFM:29755",
+        "stop_sequence": "0",
+        "arrival_time": "",
+        "departure_time": "",
+        "pickup_type": "2",
+        "drop_off_type": "1",
+        "timepoint": "0",
+        "start_pickup_drop_off_window": "10:00:00",
+        "end_pickup_drop_off_window": "17:00:00",
+        "pickup_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC",
+        "drop_off_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC"
+      },
+      "last": {
+        "trip_id": "IDFM:stif:local-258842-C02749-6-2026-10-25",
+        "stop_id": "IDFM:8685",
+        "stop_sequence": "118",
+        "arrival_time": "",
+        "departure_time": "",
+        "pickup_type": "1",
+        "drop_off_type": "2",
+        "timepoint": "0",
+        "start_pickup_drop_off_window": "10:00:00",
+        "end_pickup_drop_off_window": "17:00:00",
+        "pickup_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC",
+        "drop_off_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC"
+      },
+      "rowCounts": {
+        "total": 119,
+        "neither": 119,
+        "with_window": 119
+      }
+    },
+    {
+      "tripId": "IDFM:stif:local-258842-C02749-7-2026-10-25",
+      "first": {
+        "trip_id": "IDFM:stif:local-258842-C02749-7-2026-10-25",
+        "stop_id": "IDFM:422954",
+        "stop_sequence": "0",
+        "arrival_time": "",
+        "departure_time": "",
+        "pickup_type": "2",
+        "drop_off_type": "1",
+        "timepoint": "0",
+        "start_pickup_drop_off_window": "10:00:00",
+        "end_pickup_drop_off_window": "17:00:00",
+        "pickup_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC",
+        "drop_off_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC"
+      },
+      "last": {
+        "trip_id": "IDFM:stif:local-258842-C02749-7-2026-10-25",
+        "stop_id": "IDFM:494450",
+        "stop_sequence": "118",
+        "arrival_time": "",
+        "departure_time": "",
+        "pickup_type": "1",
+        "drop_off_type": "2",
+        "timepoint": "0",
+        "start_pickup_drop_off_window": "10:00:00",
+        "end_pickup_drop_off_window": "17:00:00",
+        "pickup_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC",
+        "drop_off_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC"
+      },
+      "rowCounts": {
+        "total": 119,
+        "neither": 119,
+        "with_window": 119
+      }
+    },
+    {
+      "tripId": "IDFM:stif:local-258842-C02749-6",
+      "first": {
+        "trip_id": "IDFM:stif:local-258842-C02749-6",
+        "stop_id": "IDFM:29755",
+        "stop_sequence": "0",
+        "arrival_time": "",
+        "departure_time": "",
+        "pickup_type": "2",
+        "drop_off_type": "1",
+        "timepoint": "0",
+        "start_pickup_drop_off_window": "10:00:00",
+        "end_pickup_drop_off_window": "17:00:00",
+        "pickup_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC",
+        "drop_off_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC"
+      },
+      "last": {
+        "trip_id": "IDFM:stif:local-258842-C02749-6",
+        "stop_id": "IDFM:8685",
+        "stop_sequence": "118",
+        "arrival_time": "",
+        "departure_time": "",
+        "pickup_type": "1",
+        "drop_off_type": "2",
+        "timepoint": "0",
+        "start_pickup_drop_off_window": "10:00:00",
+        "end_pickup_drop_off_window": "17:00:00",
+        "pickup_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC",
+        "drop_off_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC"
+      },
+      "rowCounts": {
+        "total": 119,
+        "neither": 119,
+        "with_window": 119
+      }
+    },
+    {
+      "tripId": "IDFM:stif:local-258842-C02749-7",
+      "first": {
+        "trip_id": "IDFM:stif:local-258842-C02749-7",
+        "stop_id": "IDFM:422954",
+        "stop_sequence": "0",
+        "arrival_time": "",
+        "departure_time": "",
+        "pickup_type": "2",
+        "drop_off_type": "1",
+        "timepoint": "0",
+        "start_pickup_drop_off_window": "10:00:00",
+        "end_pickup_drop_off_window": "17:00:00",
+        "pickup_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC",
+        "drop_off_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC"
+      },
+      "last": {
+        "trip_id": "IDFM:stif:local-258842-C02749-7",
+        "stop_id": "IDFM:494450",
+        "stop_sequence": "118",
+        "arrival_time": "",
+        "departure_time": "",
+        "pickup_type": "1",
+        "drop_off_type": "2",
+        "timepoint": "0",
+        "start_pickup_drop_off_window": "10:00:00",
+        "end_pickup_drop_off_window": "17:00:00",
+        "pickup_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC",
+        "drop_off_booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC"
+      },
+      "rowCounts": {
+        "total": 119,
+        "neither": 119,
+        "with_window": 119
+      }
+    },
+    {
+      "tripId": "IDFM:stif:local-263296-C02641-45378",
+      "first": {
+        "trip_id": "IDFM:stif:local-263296-C02641-45378",
+        "stop_id": "IDFM:31265",
+        "stop_sequence": "0",
+        "arrival_time": "23:20:00",
+        "departure_time": "23:20:00",
+        "pickup_type": "2",
+        "drop_off_type": "1",
+        "timepoint": "1",
+        "start_pickup_drop_off_window": "",
+        "end_pickup_drop_off_window": "",
+        "pickup_booking_rule_id": "IDFM:SUD_YVELINES:BookingArrangement:daee163f-ca10-4bb2-acf0-f5857dc18c3e:LOC",
+        "drop_off_booking_rule_id": "IDFM:SUD_YVELINES:BookingArrangement:daee163f-ca10-4bb2-acf0-f5857dc18c3e:LOC"
+      },
+      "last": {
+        "trip_id": "IDFM:stif:local-263296-C02641-45378",
+        "stop_id": "IDFM:31229",
+        "stop_sequence": "81",
+        "arrival_time": "",
+        "departure_time": "",
+        "pickup_type": "1",
+        "drop_off_type": "2",
+        "timepoint": "0",
+        "start_pickup_drop_off_window": "23:25:00",
+        "end_pickup_drop_off_window": "23:50:00",
+        "pickup_booking_rule_id": "IDFM:SUD_YVELINES:BookingArrangement:daee163f-ca10-4bb2-acf0-f5857dc18c3e:LOC",
+        "drop_off_booking_rule_id": "IDFM:SUD_YVELINES:BookingArrangement:daee163f-ca10-4bb2-acf0-f5857dc18c3e:LOC"
+      },
+      "rowCounts": {
+        "total": 82,
+        "both": 1,
+        "neither": 81,
+        "with_window": 81
+      }
+    },
+    {
+      "tripId": "IDFM:stif:local-263296-C02641-45377",
+      "first": {
+        "trip_id": "IDFM:stif:local-263296-C02641-45377",
+        "stop_id": "IDFM:31265",
+        "stop_sequence": "0",
+        "arrival_time": "22:50:00",
+        "departure_time": "22:50:00",
+        "pickup_type": "2",
+        "drop_off_type": "1",
+        "timepoint": "1",
+        "start_pickup_drop_off_window": "",
+        "end_pickup_drop_off_window": "",
+        "pickup_booking_rule_id": "IDFM:SUD_YVELINES:BookingArrangement:daee163f-ca10-4bb2-acf0-f5857dc18c3e:LOC",
+        "drop_off_booking_rule_id": "IDFM:SUD_YVELINES:BookingArrangement:daee163f-ca10-4bb2-acf0-f5857dc18c3e:LOC"
+      },
+      "last": {
+        "trip_id": "IDFM:stif:local-263296-C02641-45377",
+        "stop_id": "IDFM:31229",
+        "stop_sequence": "81",
+        "arrival_time": "",
+        "departure_time": "",
+        "pickup_type": "1",
+        "drop_off_type": "2",
+        "timepoint": "0",
+        "start_pickup_drop_off_window": "22:55:00",
+        "end_pickup_drop_off_window": "23:55:00",
+        "pickup_booking_rule_id": "IDFM:SUD_YVELINES:BookingArrangement:daee163f-ca10-4bb2-acf0-f5857dc18c3e:LOC",
+        "drop_off_booking_rule_id": "IDFM:SUD_YVELINES:BookingArrangement:daee163f-ca10-4bb2-acf0-f5857dc18c3e:LOC"
+      },
+      "rowCounts": {
+        "total": 82,
+        "both": 1,
+        "neither": 81,
+        "with_window": 81
+      }
+    },
+    {
+      "tripId": "IDFM:stif:local-263296-C02641-45375",
+      "first": {
+        "trip_id": "IDFM:stif:local-263296-C02641-45375",
+        "stop_id": "IDFM:31265",
+        "stop_sequence": "0",
+        "arrival_time": "21:50:00",
+        "departure_time": "21:50:00",
+        "pickup_type": "2",
+        "drop_off_type": "1",
+        "timepoint": "1",
+        "start_pickup_drop_off_window": "",
+        "end_pickup_drop_off_window": "",
+        "pickup_booking_rule_id": "IDFM:SUD_YVELINES:BookingArrangement:daee163f-ca10-4bb2-acf0-f5857dc18c3e:LOC",
+        "drop_off_booking_rule_id": "IDFM:SUD_YVELINES:BookingArrangement:daee163f-ca10-4bb2-acf0-f5857dc18c3e:LOC"
+      },
+      "last": {
+        "trip_id": "IDFM:stif:local-263296-C02641-45375",
+        "stop_id": "IDFM:31229",
+        "stop_sequence": "81",
+        "arrival_time": "",
+        "departure_time": "",
+        "pickup_type": "1",
+        "drop_off_type": "2",
+        "timepoint": "0",
+        "start_pickup_drop_off_window": "21:55:00",
+        "end_pickup_drop_off_window": "23:50:00",
+        "pickup_booking_rule_id": "IDFM:SUD_YVELINES:BookingArrangement:daee163f-ca10-4bb2-acf0-f5857dc18c3e:LOC",
+        "drop_off_booking_rule_id": "IDFM:SUD_YVELINES:BookingArrangement:daee163f-ca10-4bb2-acf0-f5857dc18c3e:LOC"
+      },
+      "rowCounts": {
+        "total": 82,
+        "both": 1,
+        "neither": 81,
+        "with_window": 81
+      }
+    },
+    {
+      "tripId": "IDFM:stif:local-263296-C02641-45376",
+      "first": {
+        "trip_id": "IDFM:stif:local-263296-C02641-45376",
+        "stop_id": "IDFM:31265",
+        "stop_sequence": "0",
+        "arrival_time": "22:20:00",
+        "departure_time": "22:20:00",
+        "pickup_type": "2",
+        "drop_off_type": "1",
+        "timepoint": "1",
+        "start_pickup_drop_off_window": "",
+        "end_pickup_drop_off_window": "",
+        "pickup_booking_rule_id": "IDFM:SUD_YVELINES:BookingArrangement:daee163f-ca10-4bb2-acf0-f5857dc18c3e:LOC",
+        "drop_off_booking_rule_id": "IDFM:SUD_YVELINES:BookingArrangement:daee163f-ca10-4bb2-acf0-f5857dc18c3e:LOC"
+      },
+      "last": {
+        "trip_id": "IDFM:stif:local-263296-C02641-45376",
+        "stop_id": "IDFM:31229",
+        "stop_sequence": "81",
+        "arrival_time": "",
+        "departure_time": "",
+        "pickup_type": "1",
+        "drop_off_type": "2",
+        "timepoint": "0",
+        "start_pickup_drop_off_window": "22:25:00",
+        "end_pickup_drop_off_window": "23:25:00",
+        "pickup_booking_rule_id": "IDFM:SUD_YVELINES:BookingArrangement:daee163f-ca10-4bb2-acf0-f5857dc18c3e:LOC",
+        "drop_off_booking_rule_id": "IDFM:SUD_YVELINES:BookingArrangement:daee163f-ca10-4bb2-acf0-f5857dc18c3e:LOC"
+      },
+      "rowCounts": {
+        "total": 82,
+        "both": 1,
+        "neither": 81,
+        "with_window": 81
+      }
+    }
+  ],
+  "rows": 12383953,
+  "trips": 557462,
+  "compressedBytes": 103193444,
+  "expandedBytes": 1039901909,
+  "crc32Verified": true,
+  "sha256": "e949502dc663d7d6495680329383454511f4fc65430a28ce96cbde16faeeb92f",
+  "tripRowsContiguous": true,
+  "elapsedSeconds": 21.25
+}

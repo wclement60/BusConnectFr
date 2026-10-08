@@ -1,0 +1,90 @@
+{
+  "base": "/Users/weibel/Downloads/TUM/supabase",
+  "files": [
+    {
+      "path": "TRIP_TRACKING_ROLLOUT.md",
+      "baseline_sha256": null,
+      "staged_sha256": "a75ed2dfe6f070fe69d313be0511791fb56a622080350366aa1ab01ff25c5c34"
+    },
+    {
+      "path": "functions/_shared/favoriteTripAlerts.ts",
+      "baseline_sha256": null,
+      "staged_sha256": "ac1d10a997c348e6c2a5133cccce730ef9bec38526aaafb34a12837bf736ef69"
+    },
+    {
+      "path": "functions/_shared/favoriteTripAuthorization.ts",
+      "baseline_sha256": null,
+      "staged_sha256": "40b7188b21eba8504856afd9af16c910b3165a930b166c569b7d7de280c80235"
+    },
+    {
+      "path": "functions/_shared/favoriteTripRecipients.ts",
+      "baseline_sha256": null,
+      "staged_sha256": "d3bc43ad9cfe896ebf07593d17d5a1214590c57fdb4e3010b6cd28865379c4cb"
+    },
+    {
+      "path": "functions/_shared/favoriteTripSources.ts",
+      "baseline_sha256": null,
+      "staged_sha256": "df8ebdd04d4fc984dad81c91f0da1f870358eb2ff0123cfce69e1aaf263778f0"
+    },
+    {
+      "path": "functions/_shared/pushDelivery.ts",
+      "baseline_sha256": "fa299c68790a68bcd528fa0ce205408fd327303ae9fed042c630d796a29eb451",
+      "staged_sha256": "07f050668fdef25fbb10878ed760a7f056172360e722bde791a2cc9a78fb08bf"
+    },
+    {
+      "path": "functions/notify-bus-approaching/index.ts",
+      "baseline_sha256": "0108641c215fb7ce0596635ac19b1a085e617eeded51d622015f67815a308958",
+      "staged_sha256": "fd138cac3b76119b0e36053d9b567a6a705c22421c17e67d1f4b4e5ba452b13a"
+    },
+    {
+      "path": "functions/notify-trip-cancellation/index.ts",
+      "baseline_sha256": "07da5c921523c7f046e636ae5d779583e6323a28ab717744b00e98869e3d23ca",
+      "staged_sha256": "7ef2b9a7af350c54a2901e3b182e689773d83c22a9635c95b3f463a53376b82b"
+    },
+    {
+      "path": "functions/notify-trip-delay/index.ts",
+      "baseline_sha256": "d534caa08f2cdf654e45dd77251495dba30f7d7e109170455c05ef8b3b27b418",
+      "staged_sha256": "f4baf19754aed58f96c82fecbebef414643c1e9ae58169c5d5ce7795e07c7bf6"
+    },
+    {
+      "path": "migrations/20260925120000_favorite_trip_alerts.sql",
+      "baseline_sha256": null,
+      "staged_sha256": "7aec501d5da16de7d16dc7cc41ba33f3a93746665a776dbf789d6471a4d926cf"
+    },
+    {
+      "path": "migrations/20260925120100_favorite_trip_alert_cron.sql",
+      "baseline_sha256": null,
+      "staged_sha256": "490d1a383e85bab396b265388228fdc29a8b4b69d48275093086d06ac2d78100"
+    },
+    {
+      "path": "tests/device-fanout.test.mjs",
+      "baseline_sha256": "62e4050cd1058d3f09a2e7658c84d6d053e2b48679c1eb725be78e53e6ebc09d",
+      "staged_sha256": "7663e66e211d5b2c7c20bfe62c69a79db39541dfac81522427464821cd9bd8ab"
+    },
+    {
+      "path": "tests/favorite-trip-alerts.pgtest.mjs",
+      "baseline_sha256": null,
+      "staged_sha256": "143e29905c6c5adfd91ad2aed8ecf62c1e24096b367041b922acc6318b73838b"
+    },
+    {
+      "path": "tests/favorite-trip-alerts.test.mjs",
+      "baseline_sha256": null,
+      "staged_sha256": "abf27499d83d5995f77578bc7389c60aeb139e29b230d805cbb554290240cbc4"
+    },
+    {
+      "path": "tests/favorite-trip-worker.test.mjs",
+      "baseline_sha256": null,
+      "staged_sha256": "58df7844ed107e64532fdae5635e3923bf8d0f254bbaeb496a4a65a17b38b758"
+    },
+    {
+      "path": "tests/manual-trip-delay.test.mjs",
+      "baseline_sha256": "01f978a7521d66152822e0c58935873fa610d0a1deb1a2aec1dca69224ea2979",
+      "staged_sha256": "f11cbbcd3dd37efc2785e88893f9d282ee5e72a5c39cc1da35b15f5df1779b70"
+    },
+    {
+      "path": "tests/trip-tracking-expiration.test.mjs",
+      "baseline_sha256": null,
+      "staged_sha256": "f7c27b703d592973724a7246b207ab00d163f7ef6ecd5d3a4db3656abbe25f94"
+    }
+  ]
+}

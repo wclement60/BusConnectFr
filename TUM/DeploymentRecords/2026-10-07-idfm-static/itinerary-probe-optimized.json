@@ -1,0 +1,983 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-10-07T16:37:17.296Z",
+  "networkId": "IDFM",
+  "version": "c0d98d36fae57165933c5fd7b82ffa9ddb76eccca5dc00d4995773f64b192dd0",
+  "serviceDate": "2026-10-07",
+  "counts": {
+    "agency": 63,
+    "routes": 2026,
+    "stops": 53445,
+    "trips": 557448,
+    "stop_times": 12382509,
+    "calendar": 1092,
+    "calendar_dates": 2914,
+    "shapes": 3476662
+  },
+  "limits": {
+    "queryHeapMiB": 256,
+    "queryTimeoutMs": 5000,
+    "plannerMilliseconds": 2000,
+    "events": 200000,
+    "transfers": 20000,
+    "expansions": 400000
+  },
+  "setup": [
+    {
+      "label": "discover-bus35",
+      "status": "ok",
+      "durationMs": 123,
+      "memory": {
+        "pid": 27230,
+        "rssKiB": 72168,
+        "hwmKiB": 72168
+      }
+    },
+    {
+      "label": "detail-bus35",
+      "status": "ok",
+      "durationMs": 8,
+      "memory": {
+        "pid": 27230,
+        "rssKiB": 72552,
+        "hwmKiB": 72552
+      }
+    },
+    {
+      "label": "discover-metro2",
+      "status": "ok",
+      "durationMs": 13,
+      "memory": {
+        "pid": 27230,
+        "rssKiB": 227036,
+        "hwmKiB": 227036
+      }
+    },
+    {
+      "label": "detail-metro2",
+      "status": "ok",
+      "durationMs": 3,
+      "memory": {
+        "pid": 27230,
+        "rssKiB": 227036,
+        "hwmKiB": 227036
+      }
+    },
+    {
+      "label": "discover-rerA",
+      "status": "ok",
+      "durationMs": 17,
+      "memory": {
+        "pid": 27230,
+        "rssKiB": 291060,
+        "hwmKiB": 299384
+      }
+    },
+    {
+      "label": "detail-rerA",
+      "status": "ok",
+      "durationMs": 3,
+      "memory": {
+        "pid": 27230,
+        "rssKiB": 291060,
+        "hwmKiB": 299384
+      }
+    },
+    {
+      "label": "discover-trainH",
+      "status": "ok",
+      "durationMs": 19,
+      "memory": {
+        "pid": 27230,
+        "rssKiB": 324596,
+        "hwmKiB": 324596
+      }
+    },
+    {
+      "label": "detail-trainH",
+      "status": "ok",
+      "durationMs": 8,
+      "memory": {
+        "pid": 27230,
+        "rssKiB": 324596,
+        "hwmKiB": 324596
+      }
+    },
+    {
+      "label": "discover-tramT1",
+      "status": "ok",
+      "durationMs": 8,
+      "memory": {
+        "pid": 27230,
+        "rssKiB": 323868,
+        "hwmKiB": 331764
+      }
+    },
+    {
+      "label": "detail-tramT1",
+      "status": "ok",
+      "durationMs": 2,
+      "memory": {
+        "pid": 27230,
+        "rssKiB": 323868,
+        "hwmKiB": 331764
+      }
+    },
+    {
+      "label": "discover-connection-bus35",
+      "status": "ok",
+      "durationMs": 4,
+      "memory": {
+        "pid": 27230,
+        "rssKiB": 321372,
+        "hwmKiB": 331764
+      }
+    },
+    {
+      "label": "discover-connection-bus35",
+      "status": "ok",
+      "durationMs": 4,
+      "memory": {
+        "pid": 27230,
+        "rssKiB": 321372,
+        "hwmKiB": 331764
+      }
+    },
+    {
+      "label": "discover-connection-bus35",
+      "status": "ok",
+      "durationMs": 5,
+      "memory": {
+        "pid": 27230,
+        "rssKiB": 321372,
+        "hwmKiB": 331764
+      }
+    },
+    {
+      "label": "connection-detail-bus35",
+      "status": "ok",
+      "durationMs": 6,
+      "memory": {
+        "pid": 27230,
+        "rssKiB": 321372,
+        "hwmKiB": 331764
+      }
+    },
+    {
+      "label": "discover-connection-metro2",
+      "status": "ok",
+      "durationMs": 18,
+      "memory": {
+        "pid": 27230,
+        "rssKiB": 321432,
+        "hwmKiB": 331764
+      }
+    },
+    {
+      "label": "discover-connection-metro2",
+      "status": "ok",
+      "durationMs": 3,
+      "memory": {
+        "pid": 27230,
+        "rssKiB": 321432,
+        "hwmKiB": 331764
+      }
+    },
+    {
+      "label": "connection-detail-metro2",
+      "status": "ok",
+      "durationMs": 3,
+      "memory": {
+        "pid": 27230,
+        "rssKiB": 321432,
+        "hwmKiB": 331764
+      }
+    },
+    {
+      "label": "discover-connection-rerA",
+      "status": "ok",
+      "durationMs": 16,
+      "memory": {
+        "pid": 27230,
+        "rssKiB": 324760,
+        "hwmKiB": 331764
+      }
+    },
+    {
+      "label": "discover-connection-rerA",
+      "status": "ok",
+      "durationMs": 11,
+      "memory": {
+        "pid": 27230,
+        "rssKiB": 324760,
+        "hwmKiB": 331764
+      }
+    },
+    {
+      "label": "connection-detail-rerA",
+      "status": "ok",
+      "durationMs": 7,
+      "memory": {
+        "pid": 27230,
+        "rssKiB": 324760,
+        "hwmKiB": 331764
+      }
+    }
+  ],
+  "results": [
+    {
+      "label": "bus35-direct",
+      "status": "ok",
+      "durationMs": 24,
+      "memory": {
+        "pid": 27230,
+        "rssKiB": 73268,
+        "hwmKiB": 79592
+      },
+      "origins": [
+        "IDFM:36330"
+      ],
+      "destinations": [
+        "IDFM:490812"
+      ],
+      "from": "07:34:59",
+      "maxTransfers": 0,
+      "limit": 3,
+      "count": 3,
+      "verified": true,
+      "withCorrespondence": 0,
+      "sample": [
+        {
+          "segments": [
+            {
+              "trip_id": "IDFM:RCPLAINESAINTDENIS:50163924",
+              "route_id": "IDFM:C01680",
+              "service_date": "2026-10-07",
+              "from_stop_id": "IDFM:36330",
+              "to_stop_id": "IDFM:490812",
+              "departure_time": "07:35:00",
+              "arrival_time": "08:18:00",
+              "from_sequence": 0,
+              "to_sequence": 16
+            }
+          ],
+          "transfers": []
+        },
+        {
+          "segments": [
+            {
+              "trip_id": "IDFM:RCPLAINESAINTDENIS:50164018",
+              "route_id": "IDFM:C01680",
+              "service_date": "2026-10-07",
+              "from_stop_id": "IDFM:36330",
+              "to_stop_id": "IDFM:490812",
+              "departure_time": "07:44:00",
+              "arrival_time": "08:27:00",
+              "from_sequence": 0,
+              "to_sequence": 16
+            }
+          ],
+          "transfers": []
+        }
+      ]
+    },
+    {
+      "label": "bus35-ios-two-changes",
+      "status": "ok",
+      "durationMs": 886,
+      "memory": {
+        "pid": 27230,
+        "rssKiB": 222228,
+        "hwmKiB": 226496
+      },
+      "origins": [
+        "IDFM:36330"
+      ],
+      "destinations": [
+        "IDFM:490812"
+      ],
+      "from": "07:34:59",
+      "maxTransfers": 2,
+      "limit": 20,
+      "count": 20,
+      "verified": true,
+      "withCorrespondence": 20,
+      "sample": [
+        {
+          "segments": [
+            {
+              "trip_id": "IDFM:RCPLAINESAINTDENIS:50163924",
+              "route_id": "IDFM:C01680",
+              "service_date": "2026-10-07",
+              "from_stop_id": "IDFM:36330",
+              "to_stop_id": "IDFM:491012",
+              "departure_time": "07:35:00",
+              "arrival_time": "07:56:00",
+              "from_sequence": 0,
+              "to_sequence": 10
+            },
+            {
+              "trip_id": "IDFM:RCPLAINESAINTDENIS:50187842",
+              "route_id": "IDFM:C01273",
+              "service_date": "2026-10-07",
+              "from_stop_id": "IDFM:22840",
+              "to_stop_id": "IDFM:490812",
+              "departure_time": "08:05:00",
+              "arrival_time": "08:14:00",
+              "from_sequence": 13,
+              "to_sequence": 20
+            }
+          ],
+          "transfers": [
+            {
+              "from_stop_id": "IDFM:491012",
+              "to_stop_id": "IDFM:22840",
+              "walk_seconds": 445
+            }
+          ]
+        },
+        {
+          "segments": [
+            {
+              "trip_id": "IDFM:RCPLAINESAINTDENIS:50163924",
+              "route_id": "IDFM:C01680",
+              "service_date": "2026-10-07",
+              "from_stop_id": "IDFM:36330",
+              "to_stop_id": "IDFM:491011",
+              "departure_time": "07:35:00",
+              "arrival_time": "08:00:00",
+              "from_sequence": 0,
+              "to_sequence": 11
+            },
+            {
+              "trip_id": "IDFM:RCPLAINESAINTDENIS:50187842",
+              "route_id": "IDFM:C01273",
+              "service_date": "2026-10-07",
+              "from_stop_id": "IDFM:36674",
+              "to_stop_id": "IDFM:490812",
+              "departure_time": "08:08:00",
+              "arrival_time": "08:14:00",
+              "from_sequence": 14,
+              "to_sequence": 20
+            }
+          ],
+          "transfers": [
+            {
+              "from_stop_id": "IDFM:491011",
+              "to_stop_id": "IDFM:36674",
+              "walk_seconds": 364
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "metro2-direct",
+      "status": "ok",
+      "durationMs": 100,
+      "memory": {
+        "pid": 27230,
+        "rssKiB": 240348,
+        "hwmKiB": 240348
+      },
+      "origins": [
+        "IDFM:22124"
+      ],
+      "destinations": [
+        "IDFM:463256"
+      ],
+      "from": "07:30:15",
+      "maxTransfers": 0,
+      "limit": 3,
+      "count": 3,
+      "verified": true,
+      "withCorrespondence": 0,
+      "sample": [
+        {
+          "segments": [
+            {
+              "trip_id": "IDFM:RATP:COU_RATP_02JOCAMELIA4_2026_Nat224Daup07-2",
+              "route_id": "IDFM:C01372",
+              "service_date": "2026-10-07",
+              "from_stop_id": "IDFM:22124",
+              "to_stop_id": "IDFM:463256",
+              "departure_time": "07:30:16",
+              "arrival_time": "08:02:40",
+              "from_sequence": 0,
+              "to_sequence": 23
+            }
+          ],
+          "transfers": []
+        },
+        {
+          "segments": [
+            {
+              "trip_id": "IDFM:RATP:COU_RATP_02JOCAMELIA4_2026_Nat207Nat206-3",
+              "route_id": "IDFM:C01372",
+              "service_date": "2026-10-07",
+              "from_stop_id": "IDFM:22124",
+              "to_stop_id": "IDFM:463256",
+              "departure_time": "07:32:16",
+              "arrival_time": "08:04:40",
+              "from_sequence": 1,
+              "to_sequence": 24
+            }
+          ],
+          "transfers": []
+        }
+      ]
+    },
+    {
+      "label": "metro2-ios-two-changes",
+      "status": "ok",
+      "durationMs": 916,
+      "memory": {
+        "pid": 27230,
+        "rssKiB": 285940,
+        "hwmKiB": 299384
+      },
+      "origins": [
+        "IDFM:22124"
+      ],
+      "destinations": [
+        "IDFM:463256"
+      ],
+      "from": "07:30:15",
+      "maxTransfers": 2,
+      "limit": 20,
+      "count": 20,
+      "verified": true,
+      "withCorrespondence": 18,
+      "sample": [
+        {
+          "segments": [
+            {
+              "trip_id": "IDFM:RATP:COU_RATP_02JOCAMELIA4_2026_Nat224Daup07-2",
+              "route_id": "IDFM:C01372",
+              "service_date": "2026-10-07",
+              "from_stop_id": "IDFM:22124",
+              "to_stop_id": "IDFM:463256",
+              "departure_time": "07:30:16",
+              "arrival_time": "08:02:40",
+              "from_sequence": 0,
+              "to_sequence": 23
+            }
+          ],
+          "transfers": []
+        },
+        {
+          "segments": [
+            {
+              "trip_id": "IDFM:RATP:COU_RATP_02JOCAMELIA4_2026_Nat207Nat206-3",
+              "route_id": "IDFM:C01372",
+              "service_date": "2026-10-07",
+              "from_stop_id": "IDFM:22124",
+              "to_stop_id": "IDFM:463256",
+              "departure_time": "07:32:16",
+              "arrival_time": "08:04:40",
+              "from_sequence": 1,
+              "to_sequence": 24
+            }
+          ],
+          "transfers": []
+        }
+      ]
+    },
+    {
+      "label": "rerA-direct",
+      "status": "ok",
+      "durationMs": 68,
+      "memory": {
+        "pid": 27230,
+        "rssKiB": 291060,
+        "hwmKiB": 299384
+      },
+      "origins": [
+        "IDFM:monomodalStopPlace:58875"
+      ],
+      "destinations": [
+        "IDFM:monomodalStopPlace:43207"
+      ],
+      "from": "07:32:52",
+      "maxTransfers": 0,
+      "limit": 3,
+      "count": 3,
+      "verified": true,
+      "withCorrespondence": 0,
+      "sample": [
+        {
+          "segments": [
+            {
+              "trip_id": "IDFM:TN:SNCF:337e6994-81a8-4979-be55-fddae6532d75",
+              "route_id": "IDFM:C01742",
+              "service_date": "2026-10-07",
+              "from_stop_id": "IDFM:monomodalStopPlace:58875",
+              "to_stop_id": "IDFM:monomodalStopPlace:43207",
+              "departure_time": "07:32:53",
+              "arrival_time": "08:22:50",
+              "from_sequence": 5,
+              "to_sequence": 23
+            }
+          ],
+          "transfers": []
+        },
+        {
+          "segments": [
+            {
+              "trip_id": "IDFM:TN:SNCF:3ec9c466-c823-44de-9b11-08449d171596",
+              "route_id": "IDFM:C01742",
+              "service_date": "2026-10-07",
+              "from_stop_id": "IDFM:monomodalStopPlace:58875",
+              "to_stop_id": "IDFM:monomodalStopPlace:43207",
+              "departure_time": "07:35:30",
+              "arrival_time": "08:25:09",
+              "from_sequence": 5,
+              "to_sequence": 23
+            }
+          ],
+          "transfers": []
+        }
+      ]
+    },
+    {
+      "label": "rerA-ios-two-changes",
+      "status": "error",
+      "code": "search_too_large",
+      "httpStatus": 422,
+      "durationMs": 2007,
+      "memory": {
+        "pid": 27230,
+        "rssKiB": 324596,
+        "hwmKiB": 324596
+      },
+      "origins": [
+        "IDFM:monomodalStopPlace:58875"
+      ],
+      "destinations": [
+        "IDFM:monomodalStopPlace:43207"
+      ],
+      "from": "07:32:52",
+      "maxTransfers": 2,
+      "limit": 20
+    },
+    {
+      "label": "trainH-direct",
+      "status": "ok",
+      "durationMs": 285,
+      "memory": {
+        "pid": 27230,
+        "rssKiB": 331636,
+        "hwmKiB": 331636
+      },
+      "origins": [
+        "IDFM:monomodalStopPlace:48964"
+      ],
+      "destinations": [
+        "IDFM:monomodalStopPlace:462394"
+      ],
+      "from": "07:30:59",
+      "maxTransfers": 0,
+      "limit": 3,
+      "count": 3,
+      "verified": true,
+      "withCorrespondence": 0,
+      "sample": [
+        {
+          "segments": [
+            {
+              "trip_id": "IDFM:TN:SNCF:04ed53bf-b784-4b70-88f9-0728752c97e3",
+              "route_id": "IDFM:C01737",
+              "service_date": "2026-10-07",
+              "from_stop_id": "IDFM:monomodalStopPlace:48964",
+              "to_stop_id": "IDFM:monomodalStopPlace:462394",
+              "departure_time": "07:31:00",
+              "arrival_time": "07:59:00",
+              "from_sequence": 11,
+              "to_sequence": 20
+            }
+          ],
+          "transfers": []
+        },
+        {
+          "segments": [
+            {
+              "trip_id": "IDFM:TN:SNCF:ffab2373-8b2f-4990-a2aa-7e6153b51f6a",
+              "route_id": "IDFM:C01737",
+              "service_date": "2026-10-07",
+              "from_stop_id": "IDFM:monomodalStopPlace:48964",
+              "to_stop_id": "IDFM:monomodalStopPlace:462394",
+              "departure_time": "07:40:10",
+              "arrival_time": "08:06:00",
+              "from_sequence": 11,
+              "to_sequence": 20
+            }
+          ],
+          "transfers": []
+        }
+      ]
+    },
+    {
+      "label": "trainH-ios-two-changes",
+      "status": "ok",
+      "durationMs": 1016,
+      "memory": {
+        "pid": 27230,
+        "rssKiB": 323316,
+        "hwmKiB": 331764
+      },
+      "origins": [
+        "IDFM:monomodalStopPlace:48964"
+      ],
+      "destinations": [
+        "IDFM:monomodalStopPlace:462394"
+      ],
+      "from": "07:30:59",
+      "maxTransfers": 2,
+      "limit": 20,
+      "count": 20,
+      "verified": true,
+      "withCorrespondence": 18,
+      "sample": [
+        {
+          "segments": [
+            {
+              "trip_id": "IDFM:TN:SNCF:04ed53bf-b784-4b70-88f9-0728752c97e3",
+              "route_id": "IDFM:C01737",
+              "service_date": "2026-10-07",
+              "from_stop_id": "IDFM:monomodalStopPlace:48964",
+              "to_stop_id": "IDFM:monomodalStopPlace:462394",
+              "departure_time": "07:31:00",
+              "arrival_time": "07:59:00",
+              "from_sequence": 11,
+              "to_sequence": 20
+            }
+          ],
+          "transfers": []
+        },
+        {
+          "segments": [
+            {
+              "trip_id": "IDFM:TN:SNCF:04ed53bf-b784-4b70-88f9-0728752c97e3",
+              "route_id": "IDFM:C01737",
+              "service_date": "2026-10-07",
+              "from_stop_id": "IDFM:monomodalStopPlace:48964",
+              "to_stop_id": "IDFM:monomodalStopPlace:43078",
+              "departure_time": "07:31:00",
+              "arrival_time": "07:47:30",
+              "from_sequence": 11,
+              "to_sequence": 18
+            },
+            {
+              "trip_id": "IDFM:TN:SNCF:1b72fb5e-bd5b-4a1b-bdb6-d5754e9b6815",
+              "route_id": "IDFM:C01737",
+              "service_date": "2026-10-07",
+              "from_stop_id": "IDFM:monomodalStopPlace:43078",
+              "to_stop_id": "IDFM:monomodalStopPlace:462394",
+              "departure_time": "07:50:50",
+              "arrival_time": "08:01:20",
+              "from_sequence": 11,
+              "to_sequence": 13
+            }
+          ],
+          "transfers": [
+            {
+              "from_stop_id": "IDFM:monomodalStopPlace:43078",
+              "to_stop_id": "IDFM:monomodalStopPlace:43078",
+              "walk_seconds": 120
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "tramT1-direct",
+      "status": "ok",
+      "durationMs": 50,
+      "memory": {
+        "pid": 27230,
+        "rssKiB": 323868,
+        "hwmKiB": 331764
+      },
+      "origins": [
+        "IDFM:23310"
+      ],
+      "destinations": [
+        "IDFM:477913"
+      ],
+      "from": "07:29:59",
+      "maxTransfers": 0,
+      "limit": 3,
+      "count": 3,
+      "verified": true,
+      "withCorrespondence": 0,
+      "sample": [
+        {
+          "segments": [
+            {
+              "trip_id": "IDFM:RATP:COU_RATP_011LAJ01L-Ma-Me-J14T012026_254_545818739",
+              "route_id": "IDFM:C01389",
+              "service_date": "2026-10-07",
+              "from_stop_id": "IDFM:23310",
+              "to_stop_id": "IDFM:477913",
+              "departure_time": "07:30:00",
+              "arrival_time": "08:39:43",
+              "from_sequence": 0,
+              "to_sequence": 36
+            }
+          ],
+          "transfers": []
+        },
+        {
+          "segments": [
+            {
+              "trip_id": "IDFM:RATP:COU_RATP_011LAJ01L-Ma-Me-J14T012026_254_545819047",
+              "route_id": "IDFM:C01389",
+              "service_date": "2026-10-07",
+              "from_stop_id": "IDFM:23310",
+              "to_stop_id": "IDFM:477913",
+              "departure_time": "07:35:00",
+              "arrival_time": "08:45:00",
+              "from_sequence": 0,
+              "to_sequence": 36
+            }
+          ],
+          "transfers": []
+        }
+      ]
+    },
+    {
+      "label": "tramT1-ios-two-changes",
+      "status": "ok",
+      "durationMs": 1550,
+      "memory": {
+        "pid": 27230,
+        "rssKiB": 323868,
+        "hwmKiB": 331764
+      },
+      "origins": [
+        "IDFM:23310"
+      ],
+      "destinations": [
+        "IDFM:477913"
+      ],
+      "from": "07:29:59",
+      "maxTransfers": 2,
+      "limit": 20,
+      "count": 20,
+      "verified": true,
+      "withCorrespondence": 18,
+      "sample": [
+        {
+          "segments": [
+            {
+              "trip_id": "IDFM:RATP:COU_RATP_011LAJ01L-Ma-Me-J14T012026_254_545818739",
+              "route_id": "IDFM:C01389",
+              "service_date": "2026-10-07",
+              "from_stop_id": "IDFM:23310",
+              "to_stop_id": "IDFM:477913",
+              "departure_time": "07:30:00",
+              "arrival_time": "08:39:43",
+              "from_sequence": 0,
+              "to_sequence": 36
+            }
+          ],
+          "transfers": []
+        },
+        {
+          "segments": [
+            {
+              "trip_id": "IDFM:RATP:COU_RATP_011LAJ01L-Ma-Me-J14T012026_254_545819047",
+              "route_id": "IDFM:C01389",
+              "service_date": "2026-10-07",
+              "from_stop_id": "IDFM:23310",
+              "to_stop_id": "IDFM:477913",
+              "departure_time": "07:35:00",
+              "arrival_time": "08:45:00",
+              "from_sequence": 0,
+              "to_sequence": 36
+            }
+          ],
+          "transfers": []
+        }
+      ]
+    },
+    {
+      "label": "bus35-transfer-chain-1",
+      "status": "ok",
+      "durationMs": 931,
+      "memory": {
+        "pid": 27230,
+        "rssKiB": 323292,
+        "hwmKiB": 331764
+      },
+      "origins": [
+        "IDFM:36330"
+      ],
+      "destinations": [
+        "IDFM:25262"
+      ],
+      "from": "07:34:59",
+      "maxTransfers": 2,
+      "limit": 20,
+      "count": 20,
+      "verified": true,
+      "withCorrespondence": 20,
+      "sample": [
+        {
+          "segments": [
+            {
+              "trip_id": "IDFM:RCPLAINESAINTDENIS:50163924",
+              "route_id": "IDFM:C01680",
+              "service_date": "2026-10-07",
+              "from_stop_id": "IDFM:36330",
+              "to_stop_id": "IDFM:483908",
+              "departure_time": "07:35:00",
+              "arrival_time": "07:39:00",
+              "from_sequence": 0,
+              "to_sequence": 2
+            },
+            {
+              "trip_id": "IDFM:RCPLAINESAINTDENIS:50164914",
+              "route_id": "IDFM:C01165",
+              "service_date": "2026-10-07",
+              "from_stop_id": "IDFM:483909",
+              "to_stop_id": "IDFM:25262",
+              "departure_time": "07:45:00",
+              "arrival_time": "08:00:00",
+              "from_sequence": 17,
+              "to_sequence": 21
+            }
+          ],
+          "transfers": [
+            {
+              "from_stop_id": "IDFM:483908",
+              "to_stop_id": "IDFM:483909",
+              "walk_seconds": 240
+            }
+          ]
+        },
+        {
+          "segments": [
+            {
+              "trip_id": "IDFM:RCPLAINESAINTDENIS:50163924",
+              "route_id": "IDFM:C01680",
+              "service_date": "2026-10-07",
+              "from_stop_id": "IDFM:36330",
+              "to_stop_id": "IDFM:40025",
+              "departure_time": "07:35:00",
+              "arrival_time": "07:37:00",
+              "from_sequence": 0,
+              "to_sequence": 1
+            },
+            {
+              "trip_id": "IDFM:RCPLAINESAINTDENIS:50173188",
+              "route_id": "IDFM:C01174",
+              "service_date": "2026-10-07",
+              "from_stop_id": "IDFM:22353",
+              "to_stop_id": "IDFM:25262",
+              "departure_time": "07:45:00",
+              "arrival_time": "08:03:00",
+              "from_sequence": 14,
+              "to_sequence": 20
+            }
+          ],
+          "transfers": [
+            {
+              "from_stop_id": "IDFM:40025",
+              "to_stop_id": "IDFM:22353",
+              "walk_seconds": 475
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "metro2-transfer-chain-2",
+      "status": "error",
+      "code": "search_too_large",
+      "httpStatus": 422,
+      "durationMs": 2009,
+      "memory": {
+        "pid": 27230,
+        "rssKiB": 323096,
+        "hwmKiB": 331764
+      },
+      "origins": [
+        "IDFM:22124"
+      ],
+      "destinations": [
+        "IDFM:463659"
+      ],
+      "from": "07:30:15",
+      "maxTransfers": 2,
+      "limit": 20
+    },
+    {
+      "label": "rerA-transfer-chain-3",
+      "status": "error",
+      "code": "search_too_large",
+      "httpStatus": 422,
+      "durationMs": 2062,
+      "memory": {
+        "pid": 27230,
+        "rssKiB": 389016,
+        "hwmKiB": 389016
+      },
+      "origins": [
+        "IDFM:monomodalStopPlace:58875"
+      ],
+      "destinations": [
+        "IDFM:39716"
+      ],
+      "from": "07:32:52",
+      "maxTransfers": 2,
+      "limit": 20
+    },
+    {
+      "label": "regional-trainH-to-rerA",
+      "status": "error",
+      "code": "search_too_large",
+      "httpStatus": 422,
+      "durationMs": 2008,
+      "memory": {
+        "pid": 27230,
+        "rssKiB": 390216,
+        "hwmKiB": 411076
+      },
+      "origins": [
+        "IDFM:monomodalStopPlace:48964"
+      ],
+      "destinations": [
+        "IDFM:monomodalStopPlace:43207"
+      ],
+      "from": "07:30:00",
+      "maxTransfers": 2,
+      "limit": 20
+    }
+  ],
+  "published": false,
+  "executor": {
+    "spawnCount": 1,
+    "completedCount": 30,
+    "timeoutCount": 0,
+    "active": false,
+    "pid": 27230
+  },
+  "summary": {
+    "requests": 14,
+    "successful": 10,
+    "nonempty": 10,
+    "invalid": 0,
+    "boundedErrors": 4,
+    "correspondenceCases": 5,
+    "maximumObservedWorkerHwmKiB": 411076,
+    "directModesWithResults": 5,
+    "allRequestedModesDiscovered": true
+  },
+  "ok": false,
+  "limitations": [
+    "Representative isolated snapshot checks, not a full-network coverage or concurrency guarantee.",
+    "RSS sampling includes native SQLite/cache; HWM is cumulative for each worker PID, not a per-query allocation; heap remains 256 MiB.",
+    "Some searches may fail explicitly within the unchanged bounded budget. Inspect each result before activation."
+  ]
+}

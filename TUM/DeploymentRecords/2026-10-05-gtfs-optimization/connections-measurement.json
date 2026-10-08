@@ -1,0 +1,32 @@
+{
+  "measuredAtDate": "2026-10-05",
+  "scope": "Local read-only SQLite comparison; not a network load test or Vercel billing benchmark",
+  "networkId": "STAR",
+  "routeShortName": "C1",
+  "tripId": "5_DIMANCHE-17821662",
+  "snapshotVersion": "1b331b30acce7a2e64429524c0f22dbc83a5acc2a80cff1a27f9aed80655c28e",
+  "snapshotPath": "/Users/weibel/Downloads/TUM/TUM/Server/gtfs-data-service/data/STAR/versions/1b331b30acce7a2e64429524c0f22dbc83a5acc2a80cff1a27f9aed80655c28e.sqlite",
+  "uniqueStopCount": 41,
+  "stopRouteAssociationCount": 116,
+  "requestPageLimit": 1000,
+  "batched": {
+    "endpoint": "stop-routes-batch",
+    "requestCount": 1,
+    "responseBytes": 33521,
+    "hasMore": false,
+    "localQueryMillisecondsRounded": 70
+  },
+  "previousPerStop": {
+    "endpoint": "stop-routes",
+    "requestCount": 41,
+    "cumulativeResponseBytes": 38769,
+    "localSequentialQueryMillisecondsRounded": 28
+  },
+  "method": "Call queryApi directly on the same pinned local snapshot: one batch for the 41 distinct stop IDs, then 41 individual calls; measure UTF-8 JSON response sizes and performance.now elapsed times.",
+  "limitations": [
+    "No public HTTP request, concurrent users, function invocation cost, Blob transfer, or cache-hit rate was measured.",
+    "The batch ran before the individual queries, so filesystem cache state differed; these timings do not establish comparative CPU efficiency or production latency.",
+    "The request reduction applies only to this trip's stop-route connections, not all application requests or the Vercel bill.",
+    "The local snapshot version differs from the currently published STAR snapshot."
+  ]
+}

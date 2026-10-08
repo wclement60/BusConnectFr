@@ -1,0 +1,90 @@
+[
+  {
+    "vehicle": "739",
+    "line": "N3",
+    "journeyId": "2-N3-8-B-163501",
+    "status": "ready",
+    "recordedAt": "2026-10-07T14:59:53.000Z",
+    "stops": 27,
+    "realtime": 27,
+    "examples": [
+      {
+        "name": "Alsace Lorraine",
+        "scheduled": "2026-10-07T15:03:01.000Z",
+        "expected": "2026-10-07T15:01:39.000Z"
+      },
+      {
+        "name": "Place du Don",
+        "scheduled": "2026-10-07T15:05:04.000Z",
+        "expected": "2026-10-07T15:03:48.000Z"
+      }
+    ],
+    "elapsedMs": 366
+  },
+  {
+    "vehicle": "135",
+    "line": "7",
+    "journeyId": "2-7-11-B-161701",
+    "status": "ready",
+    "recordedAt": "2026-10-07T14:59:43.000Z",
+    "stops": 53,
+    "realtime": 45,
+    "examples": [
+      {
+        "name": "Gare Routière",
+        "scheduled": "2026-10-07T15:01:08.000Z",
+        "expected": "2026-10-07T15:00:37.000Z"
+      },
+      {
+        "name": "Legrand d'Aussy",
+        "scheduled": "2026-10-07T15:02:13.000Z",
+        "expected": "2026-10-07T15:01:42.000Z"
+      }
+    ],
+    "elapsedMs": 179
+  },
+  {
+    "vehicle": "160",
+    "line": "7",
+    "journeyId": "2-7-15-B-161701",
+    "status": "ready",
+    "recordedAt": "2026-10-07T14:59:53.000Z",
+    "stops": 52,
+    "realtime": 43,
+    "examples": [
+      {
+        "name": "Rembault",
+        "scheduled": "2026-10-07T15:01:57.000Z",
+        "expected": "2026-10-07T15:01:30.000Z"
+      },
+      {
+        "name": "Tivoli",
+        "scheduled": "2026-10-07T15:02:43.000Z",
+        "expected": "2026-10-07T15:02:42.000Z"
+      }
+    ],
+    "elapsedMs": 216
+  },
+  {
+    "vehicle": "823",
+    "line": "7",
+    "journeyId": "2-7-1-B-160500",
+    "status": "ready",
+    "recordedAt": "2026-10-07T14:59:33.000Z",
+    "stops": 53,
+    "realtime": 45,
+    "examples": [
+      {
+        "name": "Eglise de Camon",
+        "scheduled": "2026-10-07T14:59:00.000Z",
+        "expected": "2026-10-07T15:00:31.000Z"
+      },
+      {
+        "name": "La Vallée",
+        "scheduled": "2026-10-07T14:59:41.000Z",
+        "expected": "2026-10-07T15:00:32.000Z"
+      }
+    ],
+    "elapsedMs": 119
+  }
+]

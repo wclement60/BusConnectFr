@@ -1,0 +1,16 @@
+{
+  "date": "2026-10-07",
+  "deployment": "dpl_9DzjfVNZiqjsLxkUNe86LEaC8GZz",
+  "website": "https://www.busconnect.fr/plan-interactif",
+  "rollback": "dpl_DsMhMQqNaDTidUFLt84VoWBaVbpW",
+  "mapTests": 607,
+  "typecheck": "PASS",
+  "eslint": "PASS",
+  "candidatePage": "HTTP200",
+  "runtimeChange": "Only currentVisit matching: unique GTFS stopId is accepted if currentStopSequence is absent. Supplied sequence stays authoritative. No added network request or server polling.",
+  "movement": "Real C1/705 advances17.33% to21.10%; C1/73329.15% to33.16%; C1/74066.85% to70.07%.",
+  "spec": "https://gtfs.org/documentation/realtime/reference/#message-vehicleposition",
+  "visualQA": "PASS: public STAR C1/705 progression advanced from 28.19% to 30.70%; screenshot shows 4.9 km of 16.0 km, 170 m before Croix Saint-Hélier, passed stops, GPS timeline marker, and realtime predictions.",
+  "screenshot": "star-c1-progress-production.png",
+  "status": "PASS"
+}

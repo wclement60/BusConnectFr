@@ -1,0 +1,53 @@
+[
+  {
+    "id": "602",
+    "nextIndex": 0,
+    "stop": "Champ Daguet",
+    "passed": 0,
+    "status": "ready",
+    "metersToNext": 0,
+    "diagramPosition": 0,
+    "progress": 0
+  },
+  {
+    "id": "705",
+    "nextIndex": 7,
+    "stop": "Sauvaie",
+    "passed": 7,
+    "status": "ready",
+    "metersToNext": 28.30750570965074,
+    "diagramPosition": 6.969085496903506,
+    "progress": 17.32981006767849
+  },
+  {
+    "id": "733",
+    "nextIndex": 13,
+    "stop": "Mouézy",
+    "passed": 13,
+    "status": "ready",
+    "metersToNext": 0,
+    "diagramPosition": 13,
+    "progress": 29.149378120669073
+  },
+  {
+    "id": "740",
+    "nextIndex": 27,
+    "stop": "Trois Croix",
+    "passed": 27,
+    "status": "ready",
+    "metersToNext": 142.95243276106703,
+    "diagramPosition": 26.726814726088236,
+    "progress": 66.84529424472689
+  },
+  {
+    "id": "903",
+    "nextIndex": 21,
+    "stop": "Brest Verdun",
+    "passed": 21,
+    "status": "unavailable",
+    "reason": "off-route",
+    "metersToNext": null,
+    "diagramPosition": null,
+    "progress": null
+  }
+]

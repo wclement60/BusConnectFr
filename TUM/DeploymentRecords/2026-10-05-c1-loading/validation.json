@@ -1,0 +1,17 @@
+{
+  "date": "2026-10-05",
+  "change": "Prevent redundant timetable source assignments from invalidating active trip hydration; represent active, unavailable and cancelled hydration explicitly.",
+  "source": "Features/Lines/LineScheduleMapView.swift",
+  "checks": {
+    "hydration": "29 deterministic assertions pass; old didSet mutation fails slow-detail display assertion",
+    "loading_ui": "Spinner depends on actual load or hydration; unavailable trip offers retry",
+    "gtfs_screen_sources": "34 checks pass in Europe/Paris and America/Los_Angeles",
+    "manual_status": "46 assertions pass",
+    "admin_identity": "50 checks pass",
+    "build": "Debug iOS Simulator build succeeded with normal signing",
+    "simulator": "Installed and launched com.bustum.app on iPhone 17 Pro Max. STAR C1 timetable loaded, live vehicle 932 selected, direction changed, previous trip selected with vehicle 714 and realtime delays visible."
+  },
+  "screenshot": "c1-timeline.png",
+  "build_log": "/private/tmp/gtfs-c1-loading-signed-build.log",
+  "deployment": "Simulator only; no backend or App Store deployment for this fix."
+}

@@ -1,0 +1,35 @@
+{
+  "rollback": {
+    "id": "dpl_4H4sdrXL2vwAnJxCgJJaxERc32nz",
+    "url": "https://bus-connect-oltqjfo9e-busconnect.vercel.app"
+  },
+  "candidate": "https://bus-connect-cpy3jx8li-busconnect.vercel.app",
+  "status": "published",
+  "tests": 661,
+  "scope": "Website Am\u00e9tis realtime and distance-based journey gauges; isolated delta from previous production",
+  "deploymentId": "dpl_EBH7sxnEBomByf8chBKyy3RPoQHd",
+  "url": "https://www.busconnect.fr/plan-interactif",
+  "sourceAndStageHashesVerified": true,
+  "validatedPublicCourses": [
+    {
+      "network": "KEOL",
+      "line": "N3",
+      "realtimeStops": 27
+    },
+    {
+      "network": "KEOL",
+      "line": "7",
+      "realtimeStops": 45
+    },
+    {
+      "network": "STAR",
+      "line": "C1",
+      "realtimeStops": 41
+    }
+  ],
+  "visualChecks": {
+    "ametis": "N3 vehicle 731 real-time forecasts visible, unavailable message gone",
+    "axo": "A vehicle RCR69 metric gauge at about 10.6 / 13.2 km with estimated label"
+  },
+  "limitation": "Distance remains unavailable when the supplied course geometry or current GPS cannot be matched confidently; no fabricated metric progress."
+}

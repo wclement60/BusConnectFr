@@ -1,0 +1,758 @@
+{
+  "route_departures": [
+    {
+      "real_time_route_id": "C01680",
+      "global_route_id": "RATP:11505",
+      "mode_key": "Bus",
+      "merged_itineraries": [
+        {
+          "closest_stop": {
+            "city_name": "Paris",
+            "global_stop_id": "RATP:184349",
+            "location_type": 0,
+            "parent_station": null,
+            "raw_stop_id": "IDFM:27889",
+            "route_type": 3,
+            "rt_stop_id": "27889",
+            "stop_code": "",
+            "stop_lat": 48.88513788507899,
+            "stop_lon": 2.3591960293018577,
+            "stop_name": "Place de la Chapelle",
+            "wheelchair_boarding": 1
+          },
+          "itineraries": [
+            {
+              "branch_code": "",
+              "canonical_itinerary": true,
+              "direction_headsign": "Gare du Nord",
+              "direction_id": 1,
+              "headsign": "Gare du Nord",
+              "internal_itinerary_id": "60",
+              "is_active": true,
+              "merged_headsign": "Gare du Nord"
+            }
+          ],
+          "schedule_items": [
+            {
+              "arrival_time": 1790520962,
+              "departure_time": 1790520962,
+              "internal_itinerary_id": "60",
+              "is_cancelled": false,
+              "is_last": false,
+              "is_real_time": true,
+              "rt_trip_id": "IDFM:stif:local-255975-C01680-48177",
+              "scheduled_arrival_time": 1790520840,
+              "scheduled_departure_time": 1790520840,
+              "trip_search_key": "RATP:52819730:60:7:56",
+              "wheelchair_accessible": 1
+            },
+            {
+              "arrival_time": 1790521081,
+              "departure_time": 1790521081,
+              "internal_itinerary_id": "60",
+              "is_cancelled": false,
+              "is_last": false,
+              "is_real_time": true,
+              "rt_trip_id": "IDFM:stif:local-255975-C01680-48093",
+              "scheduled_arrival_time": 1790521320,
+              "scheduled_departure_time": 1790521320,
+              "trip_search_key": "RATP:52819730:60:7:57",
+              "wheelchair_accessible": 1
+            },
+            {
+              "arrival_time": 1790521740,
+              "departure_time": 1790521740,
+              "internal_itinerary_id": "60",
+              "is_cancelled": false,
+              "is_last": false,
+              "is_real_time": false,
+              "rt_trip_id": "IDFM:stif:local-255975-C01680-48142",
+              "scheduled_arrival_time": 1790521740,
+              "scheduled_departure_time": 1790521740,
+              "trip_search_key": "RATP:52819730:60:7:58",
+              "wheelchair_accessible": 1
+            },
+            {
+              "arrival_time": 1790522160,
+              "departure_time": 1790522160,
+              "internal_itinerary_id": "60",
+              "is_cancelled": false,
+              "is_last": false,
+              "is_real_time": false,
+              "rt_trip_id": "IDFM:stif:local-255975-C01680-48252",
+              "scheduled_arrival_time": 1790522160,
+              "scheduled_departure_time": 1790522160,
+              "trip_search_key": "RATP:52819730:60:7:59",
+              "wheelchair_accessible": 1
+            },
+            {
+              "arrival_time": 1790522580,
+              "departure_time": 1790522580,
+              "internal_itinerary_id": "60",
+              "is_cancelled": false,
+              "is_last": false,
+              "is_real_time": false,
+              "rt_trip_id": "IDFM:stif:local-255975-C01680-48253",
+              "scheduled_arrival_time": 1790522580,
+              "scheduled_departure_time": 1790522580,
+              "trip_search_key": "RATP:52819730:60:7:60",
+              "wheelchair_accessible": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "real_time_route_id": "C01680",
+      "global_route_id": "RATP:11505",
+      "mode_key": "Bus",
+      "merged_itineraries": [
+        {
+          "closest_stop": {
+            "city_name": "Paris",
+            "global_stop_id": "RATP:164125",
+            "location_type": 0,
+            "parent_station": null,
+            "raw_stop_id": "IDFM:22823",
+            "route_type": 3,
+            "rt_stop_id": "22823",
+            "stop_code": "",
+            "stop_lat": 48.882601801732896,
+            "stop_lon": 2.358773348744176,
+            "stop_name": "Cail - Demarquay",
+            "wheelchair_boarding": 1
+          },
+          "itineraries": [
+            {
+              "branch_code": "",
+              "canonical_itinerary": true,
+              "direction_headsign": "Gare du Nord",
+              "direction_id": 1,
+              "headsign": "Gare du Nord",
+              "internal_itinerary_id": "60",
+              "is_active": true,
+              "merged_headsign": "Gare du Nord"
+            }
+          ],
+          "schedule_items": [
+            {
+              "arrival_time": 1790521051,
+              "departure_time": 1790521051,
+              "internal_itinerary_id": "60",
+              "is_cancelled": false,
+              "is_last": false,
+              "is_real_time": true,
+              "rt_trip_id": "IDFM:stif:local-255975-C01680-48177",
+              "scheduled_arrival_time": 1790521020,
+              "scheduled_departure_time": 1790521020,
+              "trip_search_key": "RATP:52819730:60:7:56",
+              "wheelchair_accessible": 1
+            },
+            {
+              "arrival_time": 1790521219,
+              "departure_time": 1790521219,
+              "internal_itinerary_id": "60",
+              "is_cancelled": false,
+              "is_last": false,
+              "is_real_time": true,
+              "rt_trip_id": "IDFM:stif:local-255975-C01680-48093",
+              "scheduled_arrival_time": 1790521500,
+              "scheduled_departure_time": 1790521500,
+              "trip_search_key": "RATP:52819730:60:7:57",
+              "wheelchair_accessible": 1
+            },
+            {
+              "arrival_time": 1790521920,
+              "departure_time": 1790521920,
+              "internal_itinerary_id": "60",
+              "is_cancelled": false,
+              "is_last": false,
+              "is_real_time": false,
+              "rt_trip_id": "IDFM:stif:local-255975-C01680-48142",
+              "scheduled_arrival_time": 1790521920,
+              "scheduled_departure_time": 1790521920,
+              "trip_search_key": "RATP:52819730:60:7:58",
+              "wheelchair_accessible": 1
+            },
+            {
+              "arrival_time": 1790522340,
+              "departure_time": 1790522340,
+              "internal_itinerary_id": "60",
+              "is_cancelled": false,
+              "is_last": false,
+              "is_real_time": false,
+              "rt_trip_id": "IDFM:stif:local-255975-C01680-48252",
+              "scheduled_arrival_time": 1790522340,
+              "scheduled_departure_time": 1790522340,
+              "trip_search_key": "RATP:52819730:60:7:59",
+              "wheelchair_accessible": 1
+            },
+            {
+              "arrival_time": 1790522760,
+              "departure_time": 1790522760,
+              "internal_itinerary_id": "60",
+              "is_cancelled": false,
+              "is_last": false,
+              "is_real_time": false,
+              "rt_trip_id": "IDFM:stif:local-255975-C01680-48253",
+              "scheduled_arrival_time": 1790522760,
+              "scheduled_departure_time": 1790522760,
+              "trip_search_key": "RATP:52819730:60:7:60",
+              "wheelchair_accessible": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "real_time_route_id": "C01372",
+      "global_route_id": "RATPS_1:179630",
+      "mode_key": "Subway",
+      "merged_itineraries": [
+        {
+          "closest_stop": {
+            "city_name": "Paris",
+            "global_stop_id": "RATPS_1:8647",
+            "location_type": 0,
+            "parent_station": {
+              "city_name": "",
+              "global_stop_id": "RATPS_1:6789",
+              "location_type": 1,
+              "raw_stop_id": "IDFM:71434",
+              "rt_stop_id": "71434",
+              "station_code": "",
+              "station_name": "La Chapelle"
+            },
+            "raw_stop_id": "IDFM:22119",
+            "route_type": 1,
+            "rt_stop_id": "22119",
+            "stop_code": "",
+            "stop_lat": 48.884364469590466,
+            "stop_lon": 2.360392125348063,
+            "stop_name": "La Chapelle",
+            "wheelchair_boarding": 2
+          },
+          "itineraries": [
+            {
+              "branch_code": "",
+              "canonical_itinerary": true,
+              "direction_headsign": "Nation",
+              "direction_id": 0,
+              "headsign": "Nation",
+              "internal_itinerary_id": "9",
+              "is_active": true,
+              "merged_headsign": "Nation"
+            }
+          ],
+          "schedule_items": [
+            {
+              "arrival_time": 1790520684,
+              "departure_time": 1790520684,
+              "internal_itinerary_id": "9",
+              "is_cancelled": false,
+              "is_last": false,
+              "is_real_time": true,
+              "rt_trip_id": "IDFM:RATP:COU_RATP_02DIMARGUERITE1_2026_Daup07Daup07-6",
+              "scheduled_arrival_time": 1790520720,
+              "scheduled_departure_time": 1790520720,
+              "trip_search_key": "RATPS_1:52819699:9:7:134",
+              "wheelchair_accessible": 2
+            },
+            {
+              "arrival_time": 1790520973,
+              "departure_time": 1790520973,
+              "internal_itinerary_id": "9",
+              "is_cancelled": false,
+              "is_last": false,
+              "is_real_time": true,
+              "rt_trip_id": "IDFM:RATP:COU_RATP_02DICROCUS_2026_Daup03Nat205-19",
+              "scheduled_arrival_time": 1790520960,
+              "scheduled_departure_time": 1790520960,
+              "trip_search_key": "RATPS_1:52819699:9:7:135",
+              "wheelchair_accessible": 2
+            },
+            {
+              "arrival_time": 1790521133,
+              "departure_time": 1790521193,
+              "internal_itinerary_id": "9",
+              "is_cancelled": false,
+              "is_last": false,
+              "is_real_time": true,
+              "rt_trip_id": "IDFM:RATP:COU_RATP_02DIMARGUERITE1_2026_Nat207Nat208-14",
+              "scheduled_arrival_time": 1790521140,
+              "scheduled_departure_time": 1790521200,
+              "trip_search_key": "RATPS_1:52819699:9:7:136",
+              "wheelchair_accessible": 2
+            },
+            {
+              "arrival_time": 1790521380,
+              "departure_time": 1790521380,
+              "internal_itinerary_id": "9",
+              "is_cancelled": false,
+              "is_last": false,
+              "is_real_time": false,
+              "rt_trip_id": "IDFM:RATP:COU_RATP_02DIMARGUERITE1_2026_Nat212Nat202-4",
+              "scheduled_arrival_time": 1790521380,
+              "scheduled_departure_time": 1790521380,
+              "trip_search_key": "RATPS_1:52819699:9:7:137",
+              "wheelchair_accessible": 2
+            },
+            {
+              "arrival_time": 1790521620,
+              "departure_time": 1790521620,
+              "internal_itinerary_id": "9",
+              "is_cancelled": false,
+              "is_last": false,
+              "is_real_time": false,
+              "rt_trip_id": "IDFM:RATP:COU_RATP_02DIMARGUERITE1_2026_Daup04Nat209-19",
+              "scheduled_arrival_time": 1790521620,
+              "scheduled_departure_time": 1790521620,
+              "trip_search_key": "RATPS_1:52819699:9:7:138",
+              "wheelchair_accessible": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "real_time_route_id": "C01372",
+      "global_route_id": "RATPS_1:179630",
+      "mode_key": "Subway",
+      "merged_itineraries": [
+        {
+          "closest_stop": {
+            "city_name": "Paris",
+            "global_stop_id": "RATPS_1:8648",
+            "location_type": 0,
+            "parent_station": {
+              "city_name": "",
+              "global_stop_id": "RATPS_1:7127",
+              "location_type": 1,
+              "raw_stop_id": "IDFM:71961",
+              "rt_stop_id": "71961",
+              "station_code": "",
+              "station_name": "Stalingrad"
+            },
+            "raw_stop_id": "IDFM:22107",
+            "route_type": 1,
+            "rt_stop_id": "22107",
+            "stop_code": "",
+            "stop_lat": 48.88425655115021,
+            "stop_lon": 2.3658060337677305,
+            "stop_name": "Stalingrad",
+            "wheelchair_boarding": 2
+          },
+          "itineraries": [
+            {
+              "branch_code": "",
+              "canonical_itinerary": true,
+              "direction_headsign": "Nation",
+              "direction_id": 0,
+              "headsign": "Nation",
+              "internal_itinerary_id": "9",
+              "is_active": true,
+              "merged_headsign": "Nation"
+            }
+          ],
+          "schedule_items": [
+            {
+              "arrival_time": 1790520443,
+              "departure_time": 1790520503,
+              "internal_itinerary_id": "9",
+              "is_cancelled": false,
+              "is_last": false,
+              "is_real_time": true,
+              "rt_trip_id": "IDFM:RATP:COU_RATP_02DIMARGUERITE1_2026_Daup02Nat201-20",
+              "scheduled_arrival_time": 1790520540,
+              "scheduled_departure_time": 1790520600,
+              "trip_search_key": "RATPS_1:52819699:9:7:133",
+              "wheelchair_accessible": 2
+            },
+            {
+              "arrival_time": 1790520761,
+              "departure_time": 1790520761,
+              "internal_itinerary_id": "9",
+              "is_cancelled": false,
+              "is_last": false,
+              "is_real_time": true,
+              "rt_trip_id": "IDFM:RATP:COU_RATP_02DIMARGUERITE1_2026_Daup07Daup07-6",
+              "scheduled_arrival_time": 1790520780,
+              "scheduled_departure_time": 1790520780,
+              "trip_search_key": "RATPS_1:52819699:9:7:134",
+              "wheelchair_accessible": 2
+            },
+            {
+              "arrival_time": 1790521018,
+              "departure_time": 1790521018,
+              "internal_itinerary_id": "9",
+              "is_cancelled": false,
+              "is_last": false,
+              "is_real_time": true,
+              "rt_trip_id": "IDFM:RATP:COU_RATP_02DICROCUS_2026_Daup03Nat205-19",
+              "scheduled_arrival_time": 1790521020,
+              "scheduled_departure_time": 1790521020,
+              "trip_search_key": "RATPS_1:52819699:9:7:135",
+              "wheelchair_accessible": 2
+            },
+            {
+              "arrival_time": 1790521204,
+              "departure_time": 1790521204,
+              "internal_itinerary_id": "9",
+              "is_cancelled": false,
+              "is_last": false,
+              "is_real_time": true,
+              "rt_trip_id": "IDFM:RATP:COU_RATP_02DIMARGUERITE1_2026_Nat207Nat208-14",
+              "scheduled_arrival_time": 1790521260,
+              "scheduled_departure_time": 1790521260,
+              "trip_search_key": "RATPS_1:52819699:9:7:136",
+              "wheelchair_accessible": 2
+            },
+            {
+              "arrival_time": 1790521440,
+              "departure_time": 1790521500,
+              "internal_itinerary_id": "9",
+              "is_cancelled": false,
+              "is_last": false,
+              "is_real_time": false,
+              "rt_trip_id": "IDFM:RATP:COU_RATP_02DIMARGUERITE1_2026_Nat212Nat202-4",
+              "scheduled_arrival_time": 1790521440,
+              "scheduled_departure_time": 1790521500,
+              "trip_search_key": "RATPS_1:52819699:9:7:137",
+              "wheelchair_accessible": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "real_time_route_id": "C01372",
+      "global_route_id": "RATPS_1:179630",
+      "mode_key": "Subway",
+      "merged_itineraries": [
+        {
+          "closest_stop": {
+            "city_name": "Paris",
+            "global_stop_id": "RATPS_1:3023",
+            "location_type": 0,
+            "parent_station": {
+              "city_name": "",
+              "global_stop_id": "RATPS_1:4745",
+              "location_type": 1,
+              "raw_stop_id": "IDFM:71940",
+              "rt_stop_id": "71940",
+              "station_code": "",
+              "station_name": "Jaurès"
+            },
+            "raw_stop_id": "IDFM:462981",
+            "route_type": 1,
+            "rt_stop_id": "462981",
+            "stop_code": "",
+            "stop_lat": 48.88159456295715,
+            "stop_lon": 2.3701767305982258,
+            "stop_name": "Jaurès",
+            "wheelchair_boarding": 2
+          },
+          "itineraries": [
+            {
+              "branch_code": "",
+              "canonical_itinerary": true,
+              "direction_headsign": "Nation",
+              "direction_id": 0,
+              "headsign": "Nation",
+              "internal_itinerary_id": "9",
+              "is_active": true,
+              "merged_headsign": "Nation"
+            }
+          ],
+          "schedule_items": [
+            {
+              "arrival_time": 1790520593,
+              "departure_time": 1790520593,
+              "internal_itinerary_id": "9",
+              "is_cancelled": false,
+              "is_last": false,
+              "is_real_time": true,
+              "rt_trip_id": "IDFM:RATP:COU_RATP_02DIMARGUERITE1_2026_Daup02Nat201-20",
+              "scheduled_arrival_time": 1790520660,
+              "scheduled_departure_time": 1790520660,
+              "trip_search_key": "RATPS_1:52819699:9:7:133",
+              "wheelchair_accessible": 2
+            },
+            {
+              "arrival_time": 1790520842,
+              "departure_time": 1790520842,
+              "internal_itinerary_id": "9",
+              "is_cancelled": false,
+              "is_last": false,
+              "is_real_time": true,
+              "rt_trip_id": "IDFM:RATP:COU_RATP_02DIMARGUERITE1_2026_Daup07Daup07-6",
+              "scheduled_arrival_time": 1790520900,
+              "scheduled_departure_time": 1790520900,
+              "trip_search_key": "RATPS_1:52819699:9:7:134",
+              "wheelchair_accessible": 2
+            },
+            {
+              "arrival_time": 1790521083,
+              "departure_time": 1790521143,
+              "internal_itinerary_id": "9",
+              "is_cancelled": false,
+              "is_last": false,
+              "is_real_time": true,
+              "rt_trip_id": "IDFM:RATP:COU_RATP_02DICROCUS_2026_Daup03Nat205-19",
+              "scheduled_arrival_time": 1790521080,
+              "scheduled_departure_time": 1790521140,
+              "trip_search_key": "RATPS_1:52819699:9:7:135",
+              "wheelchair_accessible": 2
+            },
+            {
+              "arrival_time": 1790521320,
+              "departure_time": 1790521320,
+              "internal_itinerary_id": "9",
+              "is_cancelled": false,
+              "is_last": false,
+              "is_real_time": false,
+              "rt_trip_id": "IDFM:RATP:COU_RATP_02DIMARGUERITE1_2026_Nat207Nat208-14",
+              "scheduled_arrival_time": 1790521320,
+              "scheduled_departure_time": 1790521320,
+              "trip_search_key": "RATPS_1:52819699:9:7:136",
+              "wheelchair_accessible": 2
+            },
+            {
+              "arrival_time": 1790521560,
+              "departure_time": 1790521560,
+              "internal_itinerary_id": "9",
+              "is_cancelled": false,
+              "is_last": false,
+              "is_real_time": false,
+              "rt_trip_id": "IDFM:RATP:COU_RATP_02DIMARGUERITE1_2026_Nat212Nat202-4",
+              "scheduled_arrival_time": 1790521560,
+              "scheduled_departure_time": 1790521560,
+              "trip_search_key": "RATPS_1:52819699:9:7:137",
+              "wheelchair_accessible": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "real_time_route_id": "C01372",
+      "global_route_id": "RATPS_1:179630",
+      "mode_key": "Subway",
+      "merged_itineraries": [
+        {
+          "closest_stop": {
+            "city_name": "Paris",
+            "global_stop_id": "RATPS_1:3024",
+            "location_type": 0,
+            "parent_station": {
+              "city_name": "",
+              "global_stop_id": "RATPS_1:8413",
+              "location_type": 1,
+              "raw_stop_id": "IDFM:71893",
+              "rt_stop_id": "71893",
+              "station_code": "",
+              "station_name": "Colonel Fabien"
+            },
+            "raw_stop_id": "IDFM:462984",
+            "route_type": 1,
+            "rt_stop_id": "462984",
+            "stop_code": "",
+            "stop_lat": 48.87764654668433,
+            "stop_lon": 2.3704645131055835,
+            "stop_name": "Colonel Fabien",
+            "wheelchair_boarding": 2
+          },
+          "itineraries": [
+            {
+              "branch_code": "",
+              "canonical_itinerary": true,
+              "direction_headsign": "Nation",
+              "direction_id": 0,
+              "headsign": "Nation",
+              "internal_itinerary_id": "9",
+              "is_active": true,
+              "merged_headsign": "Nation"
+            }
+          ],
+          "schedule_items": [
+            {
+              "arrival_time": 1790520403,
+              "departure_time": 1790520463,
+              "internal_itinerary_id": "9",
+              "is_cancelled": false,
+              "is_last": false,
+              "is_real_time": true,
+              "rt_trip_id": "IDFM:RATP:COU_RATP_02DIMARGUERITE1_2026_Nat211Daup06-4",
+              "scheduled_arrival_time": 1790520480,
+              "scheduled_departure_time": 1790520540,
+              "trip_search_key": "RATPS_1:52819699:9:7:132",
+              "wheelchair_accessible": 2
+            },
+            {
+              "arrival_time": 1790520703,
+              "departure_time": 1790520703,
+              "internal_itinerary_id": "9",
+              "is_cancelled": false,
+              "is_last": false,
+              "is_real_time": true,
+              "rt_trip_id": "IDFM:RATP:COU_RATP_02DIMARGUERITE1_2026_Daup02Nat201-20",
+              "scheduled_arrival_time": 1790520720,
+              "scheduled_departure_time": 1790520720,
+              "trip_search_key": "RATPS_1:52819699:9:7:133",
+              "wheelchair_accessible": 2
+            },
+            {
+              "arrival_time": 1790520893,
+              "departure_time": 1790520893,
+              "internal_itinerary_id": "9",
+              "is_cancelled": false,
+              "is_last": false,
+              "is_real_time": true,
+              "rt_trip_id": "IDFM:RATP:COU_RATP_02DIMARGUERITE1_2026_Daup07Daup07-6",
+              "scheduled_arrival_time": 1790520960,
+              "scheduled_departure_time": 1790520960,
+              "trip_search_key": "RATPS_1:52819699:9:7:134",
+              "wheelchair_accessible": 2
+            },
+            {
+              "arrival_time": 1790521204,
+              "departure_time": 1790521204,
+              "internal_itinerary_id": "9",
+              "is_cancelled": false,
+              "is_last": false,
+              "is_real_time": true,
+              "rt_trip_id": "IDFM:RATP:COU_RATP_02DICROCUS_2026_Daup03Nat205-19",
+              "scheduled_arrival_time": 1790521200,
+              "scheduled_departure_time": 1790521200,
+              "trip_search_key": "RATPS_1:52819699:9:7:135",
+              "wheelchair_accessible": 2
+            },
+            {
+              "arrival_time": 1790521380,
+              "departure_time": 1790521440,
+              "internal_itinerary_id": "9",
+              "is_cancelled": false,
+              "is_last": false,
+              "is_real_time": false,
+              "rt_trip_id": "IDFM:RATP:COU_RATP_02DIMARGUERITE1_2026_Nat207Nat208-14",
+              "scheduled_arrival_time": 1790521380,
+              "scheduled_departure_time": 1790521440,
+              "trip_search_key": "RATPS_1:52819699:9:7:136",
+              "wheelchair_accessible": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "real_time_route_id": "C01372",
+      "global_route_id": "RATPS_1:179630",
+      "mode_key": "Subway",
+      "merged_itineraries": [
+        {
+          "closest_stop": {
+            "city_name": "Paris",
+            "global_stop_id": "RATPS_1:5331",
+            "location_type": 0,
+            "parent_station": {
+              "city_name": "",
+              "global_stop_id": "RATPS_1:8664",
+              "location_type": 1,
+              "raw_stop_id": "IDFM:71853",
+              "rt_stop_id": "71853",
+              "station_code": "",
+              "station_name": "Belleville"
+            },
+            "raw_stop_id": "IDFM:463111",
+            "route_type": 1,
+            "rt_stop_id": "463111",
+            "stop_code": "",
+            "stop_lat": 48.87225062467137,
+            "stop_lon": 2.3766428438104197,
+            "stop_name": "Belleville",
+            "wheelchair_boarding": 2
+          },
+          "itineraries": [
+            {
+              "branch_code": "",
+              "canonical_itinerary": true,
+              "direction_headsign": "Nation",
+              "direction_id": 0,
+              "headsign": "Nation",
+              "internal_itinerary_id": "9",
+              "is_active": true,
+              "merged_headsign": "Nation"
+            }
+          ],
+          "schedule_items": [
+            {
+              "arrival_time": 1790520563,
+              "departure_time": 1790520563,
+              "internal_itinerary_id": "9",
+              "is_cancelled": false,
+              "is_last": false,
+              "is_real_time": true,
+              "rt_trip_id": "IDFM:RATP:COU_RATP_02DIMARGUERITE1_2026_Nat211Daup06-4",
+              "scheduled_arrival_time": 1790520600,
+              "scheduled_departure_time": 1790520600,
+              "trip_search_key": "RATPS_1:52819699:9:7:132",
+              "wheelchair_accessible": 2
+            },
+            {
+              "arrival_time": 1790520703,
+              "departure_time": 1790520763,
+              "internal_itinerary_id": "9",
+              "is_cancelled": false,
+              "is_last": false,
+              "is_real_time": true,
+              "rt_trip_id": "IDFM:RATP:COU_RATP_02DIMARGUERITE1_2026_Daup02Nat201-20",
+              "scheduled_arrival_time": 1790520780,
+              "scheduled_departure_time": 1790520840,
+              "trip_search_key": "RATPS_1:52819699:9:7:133",
+              "wheelchair_accessible": 2
+            },
+            {
+              "arrival_time": 1790520913,
+              "departure_time": 1790520973,
+              "internal_itinerary_id": "9",
+              "is_cancelled": false,
+              "is_last": false,
+              "is_real_time": true,
+              "rt_trip_id": "IDFM:RATP:COU_RATP_02DIMARGUERITE1_2026_Daup07Daup07-6",
+              "scheduled_arrival_time": 1790521020,
+              "scheduled_departure_time": 1790521080,
+              "trip_search_key": "RATPS_1:52819699:9:7:134",
+              "wheelchair_accessible": 2
+            },
+            {
+              "arrival_time": 1790521292,
+              "departure_time": 1790521292,
+              "internal_itinerary_id": "9",
+              "is_cancelled": false,
+              "is_last": false,
+              "is_real_time": true,
+              "rt_trip_id": "IDFM:RATP:COU_RATP_02DICROCUS_2026_Daup03Nat205-19",
+              "scheduled_arrival_time": 1790521260,
+              "scheduled_departure_time": 1790521260,
+              "trip_search_key": "RATPS_1:52819699:9:7:135",
+              "wheelchair_accessible": 2
+            },
+            {
+              "arrival_time": 1790521500,
+              "departure_time": 1790521500,
+              "internal_itinerary_id": "9",
+              "is_cancelled": false,
+              "is_last": false,
+              "is_real_time": false,
+              "rt_trip_id": "IDFM:RATP:COU_RATP_02DIMARGUERITE1_2026_Nat207Nat208-14",
+              "scheduled_arrival_time": 1790521500,
+              "scheduled_departure_time": 1790521500,
+              "trip_search_key": "RATPS_1:52819699:9:7:136",
+              "wheelchair_accessible": 2
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

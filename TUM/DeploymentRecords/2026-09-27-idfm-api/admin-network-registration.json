@@ -1,0 +1,12 @@
+{
+  "network_id": "IDFM",
+  "network_name": "Île-de-France Mobilités",
+  "network_description": "Métro, RER, trains, tramways et bus — horaires via Oise Mobilité",
+  "region": "Île-de-France",
+  "has_siri_api": false,
+  "has_gtfs_rt_api": false,
+  "requires_api_key": false,
+  "has_gtfs_rt_vp_api": false,
+  "has_siri_vm_api": false,
+  "vp_requires_api_key": false
+}

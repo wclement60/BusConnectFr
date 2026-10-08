@@ -1,0 +1,32 @@
+[
+  {
+    "path": "_shared/favoriteTripRecipients.ts",
+    "sha256": "924ff7ce4b79b1a1751d6631c7bedd9f922f5f8d7c51047fa3cfdfbd0acda748",
+    "matches_local": true
+  },
+  {
+    "path": "_shared/gtfsNotificationContext.ts",
+    "sha256": "6b49a66ee6f5d04354de4599dad374fb42c0b09c1eca9cc1a6741c124a2bc042",
+    "matches_local": true
+  },
+  {
+    "path": "_shared/networkDisplayName.ts",
+    "sha256": "dea5129e76f855c82b43edfc5dac936adb0e4fe23ba38a8c06db74898ba723b3",
+    "matches_local": true
+  },
+  {
+    "path": "_shared/pushDelivery.ts",
+    "sha256": "07f050668fdef25fbb10878ed760a7f056172360e722bde791a2cc9a78fb08bf",
+    "matches_local": true
+  },
+  {
+    "path": "_shared/tripNotificationEvents.ts",
+    "sha256": "88b6030c36a127ac3f39ce6568c6aa7ab7e8321d30fca7cae1e37e6a3398fb7f",
+    "matches_local": true
+  },
+  {
+    "path": "notify-trip-cancellation/index.ts",
+    "sha256": "faf40041195f72bbb3447143064d442378d4c32e081163304057927656bb5b70",
+    "matches_local": true
+  }
+]

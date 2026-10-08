@@ -1,0 +1,44 @@
+{
+  "preparedAt": "2026-10-05T13:59:14.808Z",
+  "functionsBefore": [
+    {
+      "id": "412e020a-4396-4c85-857b-d91501fae81a",
+      "name": "notify-trip-cancellation",
+      "status": "ACTIVE",
+      "version": 49,
+      "verifyJWT": true,
+      "updatedAt": 1789090185793
+    },
+    {
+      "id": "4e239958-1011-494f-975f-d807886acc0d",
+      "name": "notify-bus-approaching",
+      "status": "ACTIVE",
+      "version": 43,
+      "verifyJWT": true,
+      "updatedAt": 1789090186908
+    },
+    {
+      "id": "5c3dee1c-42b7-4c00-8586-c0836767a5a9",
+      "name": "notify-trip-delay",
+      "status": "ACTIVE",
+      "version": 38,
+      "verifyJWT": true,
+      "updatedAt": 1789138550153
+    }
+  ],
+  "cron": {
+    "jobId": 22,
+    "name": "notify-bus-approaching",
+    "schedule": "* * * * *",
+    "active": true,
+    "privateHeaderAdded": true,
+    "commandOtherwiseUnchanged": true,
+    "originalGatewayAuthorizationPreserved": true,
+    "originalTimeoutPreserved": true,
+    "previousCommandSha256": "dfa0c3392d716938c8f429452559866d85ce7f8bb982fe5ea456c1ebf1eb9e5c",
+    "currentCommandSha256": "4b01515e79889de08024a0d197540989801ae91b44cdfdbbd753f365d596b761"
+  },
+  "secretConfigured": true,
+  "sourceBackup": "/private/tmp/gtfs-edge-backup",
+  "manualNotificationInvocation": false
+}

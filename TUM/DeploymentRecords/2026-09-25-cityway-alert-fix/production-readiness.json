@@ -1,0 +1,117 @@
+{
+  "schema": {
+    "badge_rpc": true,
+    "columns": [
+      {
+        "column": "monday",
+        "table": "calendar",
+        "type": "boolean"
+      },
+      {
+        "column": "start_date",
+        "table": "calendar",
+        "type": "date"
+      },
+      {
+        "column": "end_date",
+        "table": "calendar",
+        "type": "date"
+      },
+      {
+        "column": "date",
+        "table": "calendar_dates",
+        "type": "date"
+      },
+      {
+        "column": "exception_type",
+        "table": "calendar_dates",
+        "type": "integer"
+      },
+      {
+        "column": "cityway_vjourney_id",
+        "table": "favorite_trips",
+        "type": "bigint"
+      },
+      {
+        "column": "alert_preferences",
+        "table": "favorite_trips",
+        "type": "jsonb"
+      },
+      {
+        "column": "service_date",
+        "table": "user_notifications",
+        "type": "date"
+      },
+      {
+        "column": "event_key",
+        "table": "user_notifications",
+        "type": "text"
+      },
+      {
+        "column": "type",
+        "table": "user_notifications",
+        "type": "text"
+      },
+      {
+        "column": "scheduled_departure_time",
+        "table": "favorite_trips",
+        "type": "text"
+      },
+      {
+        "column": "scheduled_arrival_time",
+        "table": "favorite_trips",
+        "type": "text"
+      }
+    ],
+    "cron_key_configured": true,
+    "cron_url_configured": true,
+    "notification_event_unique_index": true
+  },
+  "course": {
+    "a2": [
+      {
+        "line": null,
+        "route": "A2",
+        "trip": "2655"
+      }
+    ],
+    "line_mapping_columns": null,
+    "mapping_columns": [
+      "network_id",
+      "service_date",
+      "v_journey_id",
+      "trip_id",
+      "route_id",
+      "direction_id",
+      "cityway_line_id",
+      "departure_mins",
+      "updated_at"
+    ]
+  },
+  "route": {
+    "route_mapping": null
+  },
+  "agency": {
+    "agency": [
+      {
+        "base": "https://api.oisemob.cityway.fr",
+        "network_code": 67,
+        "network_type": null
+      }
+    ]
+  },
+  "public_line_catalog": {
+    "url": "https://api.oisemob.cityway.fr/api/transport/v3/line/GetLines/json?NetworkIds=67",
+    "matches": [
+      {
+        "Id": 76551,
+        "Code": "A2",
+        "Number": "A2",
+        "NetworkId": 67,
+        "IsPublished": true,
+        "IsDeleted": false
+      }
+    ]
+  },
+  "mode": "read_only_no_account_identifiers_or_secrets"
+}

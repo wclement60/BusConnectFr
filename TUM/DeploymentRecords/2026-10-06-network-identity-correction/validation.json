@@ -1,0 +1,51 @@
+{
+  "sourceNetworkId": "TBM",
+  "networkId": "tbm",
+  "vpsRelease": "/opt/busconnect-gtfs/releases/20261006-network-correction",
+  "deploymentId": "dpl_7qn3p3rFLaGxPsDsHmPHS3zmhb2D",
+  "deploymentUrl": "https://bus-connect-knbi4rb67-busconnect.vercel.app",
+  "adminUrl": "https://www.busconnect.fr/admin/gtfs-auto-update",
+  "backendTests": {
+    "local": 192,
+    "vps": 192
+  },
+  "websiteTests": 39,
+  "iosBuild": "succeeded",
+  "iosInstallLaunch": "succeeded without resetting data",
+  "supabaseRPC": "200 alreadyCorrected true",
+  "anonymousReassign": "401",
+  "canonicalMetadataUnchanged": true,
+  "favoriteCountsUnchanged": true,
+  "legacyGTFSCountsUnchanged": true,
+  "vehicleCountBefore": 261,
+  "vehicleCountAfter": 293,
+  "correctionDurationMs": 14605,
+  "scheduleEveryMinutes": 1440,
+  "nextRunAt": "2026-10-07T15:40:53.403Z",
+  "newVersion": "bd1f8afdadb76774f83827ec62575455f162a4c0d7b9934feee61b4c3191a18e",
+  "oldVersion": "87740a6c3794739c891658dfb512d831dba1be1f8ea2e1aa5079354e6b2f18c4",
+  "backups": [
+    "/root/busconnect-backups/metadata-before-network-correction.sqlite",
+    "/root/busconnect-backups/tbm-before-identity-correction.json",
+    "public.gtfs_network_identity_corrections"
+  ],
+  "limitations": [
+    "Automatic correction rejects source networks with own metadata/agencies/legacy GTFS/favorites/manual actions or conflicting vehicles.",
+    "iOS simulator installed and launched; visual Home validation not performed.",
+    "Old pinned snapshots remain subject to existing retention."
+  ],
+  "publicSmoke": {
+    "passed": true,
+    "requests": 26,
+    "checks": 29,
+    "variants": [
+      "tbm pinned current",
+      "TBM unpinned",
+      "TBM pinned canonical",
+      "TBM pinned old"
+    ],
+    "STARUnchanged": true
+  },
+  "adminBrowserVerified": true,
+  "screenshot": "admin-correction.png"
+}

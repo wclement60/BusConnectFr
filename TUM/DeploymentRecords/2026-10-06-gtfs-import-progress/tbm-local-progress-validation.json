@@ -1,0 +1,274 @@
+{
+  "durationSeconds": 19.114669999999997,
+  "result": {
+    "status": "failed",
+    "name": "Error",
+    "message": "Snapshot exceeds cloud database size limit",
+    "code": "snapshot_too_large",
+    "cause": {
+      "name": "Error",
+      "message": "database or disk is full",
+      "code": "ERR_SQLITE_ERROR"
+    }
+  },
+  "stages": [
+    {
+      "stage": "validate",
+      "elapsedSeconds": 18.159761458000002
+    }
+  ],
+  "samples": [
+    {
+      "elapsedSeconds": 0.046510125,
+      "stage": "import",
+      "table": "agency",
+      "totalBytes": 256067119,
+      "completedBytes": 0,
+      "processedRows": 0,
+      "measuredPercent": 0
+    },
+    {
+      "elapsedSeconds": 0.058549082999999995,
+      "stage": "import",
+      "table": "routes",
+      "totalBytes": 256067119,
+      "completedBytes": 136,
+      "processedRows": 1,
+      "measuredPercent": 0.000053111075147449915
+    },
+    {
+      "elapsedSeconds": 0.0631225,
+      "stage": "import",
+      "table": "stops",
+      "totalBytes": 256067119,
+      "completedBytes": 8742,
+      "processedRows": 203,
+      "measuredPercent": 0.0034139486686691704
+    },
+    {
+      "elapsedSeconds": 0.121152333,
+      "stage": "import",
+      "table": "trips",
+      "totalBytes": 256067119,
+      "completedBytes": 701664,
+      "processedRows": 7614,
+      "measuredPercent": 0.27401565759014923
+    },
+    {
+      "elapsedSeconds": 0.5750412080000001,
+      "stage": "import",
+      "table": "stop_times",
+      "totalBytes": 256067119,
+      "completedBytes": 8611385,
+      "processedRows": 85520,
+      "measuredPercent": 3.3629405577839924
+    },
+    {
+      "elapsedSeconds": 0.8971030000000001,
+      "stage": "import",
+      "table": "stop_times",
+      "totalBytes": 256067119,
+      "completedBytes": 12982032,
+      "processedRows": 145520,
+      "measuredPercent": 5.0697770376367615
+    },
+    {
+      "elapsedSeconds": 1.895644166,
+      "stage": "import",
+      "table": "stop_times",
+      "totalBytes": 256067119,
+      "completedBytes": 25689435,
+      "processedRows": 315520,
+      "measuredPercent": 10.03230524103331
+    },
+    {
+      "elapsedSeconds": 2.805235875,
+      "stage": "import",
+      "table": "stop_times",
+      "totalBytes": 256067119,
+      "completedBytes": 38574058,
+      "processedRows": 490520,
+      "measuredPercent": 15.064041861618321
+    },
+    {
+      "elapsedSeconds": 3.719838333,
+      "stage": "import",
+      "table": "stop_times",
+      "totalBytes": 256067119,
+      "completedBytes": 51426740,
+      "processedRows": 665520,
+      "measuredPercent": 20.083304799473296
+    },
+    {
+      "elapsedSeconds": 4.631849375,
+      "stage": "import",
+      "table": "stop_times",
+      "totalBytes": 256067119,
+      "completedBytes": 64214832,
+      "processedRows": 840520,
+      "measuredPercent": 25.07734388185935
+    },
+    {
+      "elapsedSeconds": 5.562908625,
+      "stage": "import",
+      "table": "stop_times",
+      "totalBytes": 256067119,
+      "completedBytes": 77136458,
+      "processedRows": 1020520,
+      "measuredPercent": 30.123531010633194
+    },
+    {
+      "elapsedSeconds": 6.483520458,
+      "stage": "import",
+      "table": "stop_times",
+      "totalBytes": 256067119,
+      "completedBytes": 89747021,
+      "processedRows": 1200520,
+      "measuredPercent": 35.048241004343865
+    },
+    {
+      "elapsedSeconds": 7.369035,
+      "stage": "import",
+      "table": "stop_times",
+      "totalBytes": 256067119,
+      "completedBytes": 102508775,
+      "processedRows": 1365520,
+      "measuredPercent": 40.03199450219144
+    },
+    {
+      "elapsedSeconds": 8.306585333,
+      "stage": "import",
+      "table": "stop_times",
+      "totalBytes": 256067119,
+      "completedBytes": 115359205,
+      "processedRows": 1545520,
+      "measuredPercent": 45.050377983125586
+    },
+    {
+      "elapsedSeconds": 9.300271624999999,
+      "stage": "import",
+      "table": "stop_times",
+      "totalBytes": 256067119,
+      "completedBytes": 128077737,
+      "processedRows": 1730520,
+      "measuredPercent": 50.01725231266416
+    },
+    {
+      "elapsedSeconds": 10.303140625,
+      "stage": "import",
+      "table": "stop_times",
+      "totalBytes": 256067119,
+      "completedBytes": 141031540,
+      "processedRows": 1920520,
+      "measuredPercent": 55.07600528750433
+    },
+    {
+      "elapsedSeconds": 11.232334999999999,
+      "stage": "import",
+      "table": "stop_times",
+      "totalBytes": 256067119,
+      "completedBytes": 153847417,
+      "processedRows": 2080520,
+      "measuredPercent": 60.080895040647526
+    },
+    {
+      "elapsedSeconds": 12.072755416,
+      "stage": "import",
+      "table": "stop_times",
+      "totalBytes": 256067119,
+      "completedBytes": 166563269,
+      "processedRows": 2230520,
+      "measuredPercent": 65.0467227695876
+    },
+    {
+      "elapsedSeconds": 12.914874207999999,
+      "stage": "import",
+      "table": "stop_times",
+      "totalBytes": 256067119,
+      "completedBytes": 179270691,
+      "processedRows": 2380520,
+      "measuredPercent": 70.00925839291378
+    },
+    {
+      "elapsedSeconds": 13.755269457999999,
+      "stage": "import",
+      "table": "stop_times",
+      "totalBytes": 256067119,
+      "completedBytes": 192366236,
+      "processedRows": 2535520,
+      "measuredPercent": 75.12336482373593
+    },
+    {
+      "elapsedSeconds": 14.560405541,
+      "stage": "import",
+      "table": "stop_times",
+      "totalBytes": 256067119,
+      "completedBytes": 205066244,
+      "processedRows": 2685520,
+      "measuredPercent": 80.08300511242133
+    },
+    {
+      "elapsedSeconds": 15.475859708,
+      "stage": "import",
+      "table": "stop_times",
+      "totalBytes": 256067119,
+      "completedBytes": 217937674,
+      "processedRows": 2845520,
+      "measuredPercent": 85.10958956819442
+    },
+    {
+      "elapsedSeconds": 16.360835374999997,
+      "stage": "import",
+      "table": "stop_times",
+      "totalBytes": 256067119,
+      "completedBytes": 230647350,
+      "processedRows": 3015520,
+      "measuredPercent": 90.07300542948663
+    },
+    {
+      "elapsedSeconds": 16.603414416,
+      "stage": "import",
+      "table": "calendar",
+      "totalBytes": 256067119,
+      "completedBytes": 234220310,
+      "processedRows": 3061902,
+      "measuredPercent": 91.46832709903687
+    },
+    {
+      "elapsedSeconds": 16.609141583,
+      "stage": "import",
+      "table": "calendar_dates",
+      "totalBytes": 256067119,
+      "completedBytes": 234253344,
+      "processedRows": 3062212,
+      "measuredPercent": 91.48122762298115
+    },
+    {
+      "elapsedSeconds": 16.616714207999998,
+      "stage": "import",
+      "table": "shapes",
+      "totalBytes": 256067119,
+      "completedBytes": 234323356,
+      "processedRows": 3063854,
+      "measuredPercent": 91.50856889204897
+    },
+    {
+      "elapsedSeconds": 17.293123165999997,
+      "stage": "import",
+      "table": "shapes",
+      "totalBytes": 256067119,
+      "completedBytes": 243425123,
+      "processedRows": 3263854,
+      "measuredPercent": 95.06301470904587
+    },
+    {
+      "elapsedSeconds": 18.159647832999998,
+      "stage": "import",
+      "table": "shapes",
+      "totalBytes": 256067119,
+      "completedBytes": 256067119,
+      "processedRows": 3545358,
+      "measuredPercent": 100
+    }
+  ]
+}

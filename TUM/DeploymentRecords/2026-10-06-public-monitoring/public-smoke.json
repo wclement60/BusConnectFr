@@ -1,0 +1,286 @@
+{
+  "status": "PASS",
+  "base": "https://gtfs.busconnect.fr",
+  "serviceDate": "2026-10-06",
+  "requests": [
+    {
+      "path": "/health",
+      "method": "GET",
+      "status": 200,
+      "bytes": 43,
+      "elapsedMs": 43.4
+    },
+    {
+      "path": "/",
+      "method": "GET",
+      "status": 200,
+      "bytes": 5849,
+      "elapsedMs": 24
+    },
+    {
+      "path": "/",
+      "method": "HEAD",
+      "status": 200,
+      "bytes": 0,
+      "elapsedMs": 8.2
+    },
+    {
+      "path": "/status.json",
+      "method": "GET",
+      "status": 200,
+      "bytes": 2362,
+      "elapsedMs": 7.8
+    },
+    {
+      "path": "/status/logos/caeb2aab12c10c827ad1239540deda0206c0308d3ae4626b260fb9c7a9a52cfd.webp",
+      "method": "HEAD",
+      "status": 200,
+      "bytes": 0,
+      "elapsedMs": 22.6
+    },
+    {
+      "path": "/status/logos/d3bb435ce8f946c21d5c097355f70c6d7db0bc5d4472d5eedc1d6472b4946996.webp",
+      "method": "HEAD",
+      "status": 200,
+      "bytes": 0,
+      "elapsedMs": 8.6
+    },
+    {
+      "path": "/v1/networks",
+      "method": "GET",
+      "status": 200,
+      "bytes": 1871,
+      "elapsedMs": 25.8
+    },
+    {
+      "path": "/v1/networks/STAR/manifest?",
+      "method": "GET",
+      "status": 200,
+      "bytes": 720,
+      "elapsedMs": 29.5
+    },
+    {
+      "path": "/v1/networks/STAR/routes?version=a9b2370796b50cce846a3fdce3fbbbd83870bcbab02cfcc8aee5877c8efe6511&limit=1000",
+      "method": "GET",
+      "status": 200,
+      "bytes": 43561,
+      "elapsedMs": 1774.5
+    },
+    {
+      "path": "/v1/networks/STAR/trips?version=a9b2370796b50cce846a3fdce3fbbbd83870bcbab02cfcc8aee5877c8efe6511&route_id=7-0001&service_date=2026-10-06&limit=1",
+      "method": "GET",
+      "status": 200,
+      "bytes": 499,
+      "elapsedMs": 18.6
+    },
+    {
+      "path": "/v1/networks/STAR/trip?version=a9b2370796b50cce846a3fdce3fbbbd83870bcbab02cfcc8aee5877c8efe6511&trip_id=6_MARDI-17818690",
+      "method": "GET",
+      "status": 200,
+      "bytes": 15461,
+      "elapsedMs": 35.6
+    },
+    {
+      "path": "/v1/networks/tbm/manifest?",
+      "method": "GET",
+      "status": 200,
+      "bytes": 727,
+      "elapsedMs": 10.2
+    },
+    {
+      "path": "/v1/networks/tbm/routes?version=bd1f8afdadb76774f83827ec62575455f162a4c0d7b9934feee61b4c3191a18e&limit=1000",
+      "method": "GET",
+      "status": 200,
+      "bytes": 43395,
+      "elapsedMs": 4292.2
+    },
+    {
+      "path": "/v1/networks/tbm/trips?version=bd1f8afdadb76774f83827ec62575455f162a4c0d7b9934feee61b4c3191a18e&route_id=01&service_date=2026-10-06&limit=1",
+      "method": "GET",
+      "status": 200,
+      "bytes": 481,
+      "elapsedMs": 20.8
+    },
+    {
+      "path": "/v1/networks/tbm/trip?version=bd1f8afdadb76774f83827ec62575455f162a4c0d7b9934feee61b4c3191a18e&trip_id=b_268435457_6",
+      "method": "GET",
+      "status": 200,
+      "bytes": 20035,
+      "elapsedMs": 31.9
+    },
+    {
+      "path": "/v1/networks/TBM/manifest?",
+      "method": "GET",
+      "status": 200,
+      "bytes": 727,
+      "elapsedMs": 9.2
+    },
+    {
+      "path": "/v1/networks/TBM/routes?version=bd1f8afdadb76774f83827ec62575455f162a4c0d7b9934feee61b4c3191a18e&limit=1000",
+      "method": "GET",
+      "status": 200,
+      "bytes": 43395,
+      "elapsedMs": 17.7
+    },
+    {
+      "path": "/v1/networks/TBM/trips?version=bd1f8afdadb76774f83827ec62575455f162a4c0d7b9934feee61b4c3191a18e&route_id=01&service_date=2026-10-06&limit=1",
+      "method": "GET",
+      "status": 200,
+      "bytes": 481,
+      "elapsedMs": 22.2
+    },
+    {
+      "path": "/v1/networks/TBM/trip?version=bd1f8afdadb76774f83827ec62575455f162a4c0d7b9934feee61b4c3191a18e&trip_id=b_268435457_6",
+      "method": "GET",
+      "status": 200,
+      "bytes": 20035,
+      "elapsedMs": 13.7
+    },
+    {
+      "path": "/v1/networks/TBM/trip?version=87740a6c3794739c891658dfb512d831dba1be1f8ea2e1aa5079354e6b2f18c4&trip_id=b_268435495_6",
+      "method": "GET",
+      "status": 200,
+      "bytes": 17185,
+      "elapsedMs": 3813.6
+    }
+  ],
+  "networks": [
+    {
+      "networkId": "STAR",
+      "version": "a9b2370796b50cce846a3fdce3fbbbd83870bcbab02cfcc8aee5877c8efe6511",
+      "routeId": "7-0001",
+      "tripId": "6_MARDI-17818690",
+      "stops": 41
+    },
+    {
+      "networkId": "tbm",
+      "version": "bd1f8afdadb76774f83827ec62575455f162a4c0d7b9934feee61b4c3191a18e",
+      "routeId": "01",
+      "tripId": "b_268435457_6",
+      "stops": 55
+    },
+    {
+      "networkId": "TBM",
+      "version": "bd1f8afdadb76774f83827ec62575455f162a4c0d7b9934feee61b4c3191a18e",
+      "routeId": "01",
+      "tripId": "b_268435457_6",
+      "stops": 55
+    }
+  ],
+  "monitoring": {
+    "schemaVersion": 1,
+    "generatedAt": "2026-10-06T16:42:15.612Z",
+    "status": "operational",
+    "refreshAfterSeconds": 30,
+    "networks": [
+      {
+        "networkId": "STAR",
+        "name": "STAR",
+        "logoUrl": "/status/logos/caeb2aab12c10c827ad1239540deda0206c0308d3ae4626b260fb9c7a9a52cfd.webp",
+        "enabled": true,
+        "availability": "available",
+        "coverage": "current",
+        "serviceStart": "2026-10-06",
+        "serviceEnd": "2026-10-18",
+        "timezone": "Europe/Paris",
+        "lastCheckedAt": "2026-10-06T13:10:07.649Z",
+        "lastPublishedAt": "2026-10-06T13:09:53.005Z",
+        "lastAttemptAt": "2026-10-06T13:09:11.896Z",
+        "lastCheckStatus": "succeeded",
+        "nextRunAt": "2026-10-06T19:09:11.262Z",
+        "intervalMinutes": 360,
+        "automaticUpdates": true,
+        "import": null,
+        "counts": {
+          "routes": 151,
+          "stops": 1802,
+          "trips": 61768,
+          "stop_times": 1374419
+        }
+      },
+      {
+        "networkId": "tbm",
+        "name": "TBM",
+        "logoUrl": "/status/logos/d3bb435ce8f946c21d5c097355f70c6d7db0bc5d4472d5eedc1d6472b4946996.webp",
+        "enabled": true,
+        "availability": "available",
+        "coverage": "current",
+        "serviceStart": "2026-10-02",
+        "serviceEnd": "2027-07-02",
+        "timezone": "Europe/Paris",
+        "lastCheckedAt": "2026-10-06T15:40:55.357Z",
+        "lastPublishedAt": "2026-10-06T15:27:21.878Z",
+        "lastAttemptAt": "2026-10-06T15:40:53.412Z",
+        "lastCheckStatus": "succeeded",
+        "nextRunAt": "2026-10-07T15:40:53.403Z",
+        "intervalMinutes": 1440,
+        "automaticUpdates": true,
+        "import": null,
+        "counts": {
+          "routes": 202,
+          "stops": 7411,
+          "trips": 77906,
+          "stop_times": 2976382
+        }
+      },
+      {
+        "networkId": "lemet",
+        "name": "LE MET'",
+        "logoUrl": null,
+        "enabled": true,
+        "availability": "available",
+        "coverage": "current",
+        "serviceStart": "2026-10-05",
+        "serviceEnd": "2026-10-18",
+        "timezone": "Europe/Paris",
+        "lastCheckedAt": "2026-10-06T16:24:24.534Z",
+        "lastPublishedAt": "2026-10-06T16:24:23.801Z",
+        "lastAttemptAt": "2026-10-06T16:24:11.992Z",
+        "lastCheckStatus": "succeeded",
+        "nextRunAt": "2026-10-06T22:24:32.364Z",
+        "intervalMinutes": 360,
+        "automaticUpdates": true,
+        "import": null,
+        "counts": {
+          "routes": 80,
+          "stops": 1667,
+          "trips": 16701,
+          "stop_times": 401527
+        }
+      },
+      {
+        "networkId": "bibus",
+        "name": "Bibus",
+        "logoUrl": null,
+        "enabled": true,
+        "availability": "available",
+        "coverage": "current",
+        "serviceStart": "2026-10-06",
+        "serviceEnd": "2026-12-20",
+        "timezone": "Europe/Paris",
+        "lastCheckedAt": "2026-10-06T16:30:01.494Z",
+        "lastPublishedAt": "2026-10-06T16:30:01.093Z",
+        "lastAttemptAt": "2026-10-06T16:29:55.202Z",
+        "lastCheckStatus": "succeeded",
+        "nextRunAt": null,
+        "intervalMinutes": 360,
+        "automaticUpdates": false,
+        "import": null,
+        "counts": {
+          "routes": 71,
+          "stops": 1076,
+          "trips": 7665,
+          "stop_times": 154087
+        }
+      }
+    ]
+  },
+  "oldPinned": {
+    "networkId": "TBM",
+    "version": "87740a6c3794739c891658dfb512d831dba1be1f8ea2e1aa5079354e6b2f18c4",
+    "tripId": "b_268435495_6",
+    "stops": 47
+  },
+  "completedAt": "2026-10-06T16:42:36.290Z",
+  "limitation": "Contrôle fonctionnel séquentiel en lecture seule, sans import ni API admin. Ce contrôle ne mesure pas la capacité simultanée."
+}

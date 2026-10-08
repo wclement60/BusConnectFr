@@ -1,0 +1,54 @@
+{
+  "checkedAt": "2026-10-07T16:56:03.766725+00:00",
+  "note": "Variants use distinct response-cache keys. OS file cache was not flushed, so these are not cold-disk guarantees. Production is read only.",
+  "results": [
+    {
+      "label": "bus35-ios-two-changes",
+      "from": "07:34:58",
+      "status": 200,
+      "milliseconds": 867,
+      "count": 20,
+      "code": null
+    },
+    {
+      "label": "bus35-ios-two-changes",
+      "from": "07:35:00",
+      "status": 200,
+      "milliseconds": 769,
+      "count": 20,
+      "code": null
+    },
+    {
+      "label": "rerA-ios-two-changes",
+      "from": "07:32:51",
+      "status": 200,
+      "milliseconds": 1495,
+      "count": 20,
+      "code": null
+    },
+    {
+      "label": "rerA-ios-two-changes",
+      "from": "07:32:53",
+      "status": 200,
+      "milliseconds": 1450,
+      "count": 20,
+      "code": null
+    },
+    {
+      "label": "regional-trainH-to-rerA",
+      "from": "07:29:59",
+      "status": 200,
+      "milliseconds": 918,
+      "count": 20,
+      "code": null
+    },
+    {
+      "label": "regional-trainH-to-rerA",
+      "from": "07:30:01",
+      "status": 200,
+      "milliseconds": 1093,
+      "count": 20,
+      "code": null
+    }
+  ]
+}

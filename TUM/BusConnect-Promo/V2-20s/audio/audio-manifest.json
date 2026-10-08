@@ -1,0 +1,89 @@
+{
+  "duration": 20.0,
+  "sample_rate": 48000,
+  "channels": 2,
+  "voice_source": "fr-FR-DeniseNeural",
+  "synthetic_voice": true,
+  "music_source": "Original procedural music, no samples",
+  "voice_stats": {
+    "input_i": "-15.99",
+    "input_tp": "-2.38",
+    "input_lra": "5.80",
+    "input_thresh": "-26.74",
+    "output_i": "-15.76",
+    "output_tp": "-2.00",
+    "output_lra": "4.00",
+    "output_thresh": "-26.44",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.24"
+  },
+  "final_stats": {
+    "input_i": "-15.22",
+    "input_tp": "-1.50",
+    "input_lra": "2.80",
+    "input_thresh": "-25.86",
+    "output_i": "-15.64",
+    "output_tp": "-1.50",
+    "output_lra": "2.90",
+    "output_thresh": "-26.11",
+    "normalization_type": "dynamic",
+    "target_offset": "0.14"
+  },
+  "segments": [
+    {
+      "id": "01-intro",
+      "start": 0.42,
+      "deadline": 3.2,
+      "rate": "+12%",
+      "text": "Avec Bus Connect, vos trajets deviennent plus simples.",
+      "duration": 2.6213,
+      "end": 3.0413,
+      "time_stretch": 1,
+      "path": "/Users/weibel/Downloads/TUM/TUM/BusConnect-Promo/V2-20s/audio/01-intro.wav"
+    },
+    {
+      "id": "02-departs",
+      "start": 3.64,
+      "deadline": 6.2,
+      "rate": "+5%",
+      "text": "Consultez les prochains passages.",
+      "duration": 1.7423,
+      "end": 5.3823,
+      "time_stretch": 1,
+      "path": "/Users/weibel/Downloads/TUM/TUM/BusConnect-Promo/V2-20s/audio/02-departs.wav"
+    },
+    {
+      "id": "03-carte",
+      "start": 6.95,
+      "deadline": 10.0,
+      "rate": "+5%",
+      "text": "Repérez votre bus sur la carte.",
+      "duration": 1.9461,
+      "end": 8.8961,
+      "time_stretch": 1,
+      "path": "/Users/weibel/Downloads/TUM/TUM/BusConnect-Promo/V2-20s/audio/03-carte.wav"
+    },
+    {
+      "id": "04-favoris-trafic",
+      "start": 10.5,
+      "deadline": 14.7,
+      "rate": "+7%",
+      "text": "Retrouvez vos arrêts favoris et les infos trafic.",
+      "duration": 2.539,
+      "end": 13.039,
+      "time_stretch": 1,
+      "path": "/Users/weibel/Downloads/TUM/TUM/BusConnect-Promo/V2-20s/audio/04-favoris-trafic.wav"
+    },
+    {
+      "id": "05-signature",
+      "start": 15.6,
+      "deadline": 19.2,
+      "rate": "+2%",
+      "text": "Bus Connect. Moins chercher. Mieux bouger.",
+      "duration": 3.6122,
+      "end": 19.2122,
+      "time_stretch": 1.1342,
+      "path": "/Users/weibel/Downloads/TUM/TUM/BusConnect-Promo/V2-20s/audio/05-signature.wav"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "scope": "IDFM bus agencies by agency_name and refreshed Explorer cards",
+  "app_store_published": false,
+  "server_deployment_required": false,
+  "build": "BUILD SUCCEEDED, signed Debug iOS Simulator",
+  "tests": {
+    "bus_agency_grouping_and_previews": 179,
+    "vps_catalogue": 80,
+    "adapter_timezones": [
+      "Europe/Paris",
+      "America/Los_Angeles"
+    ],
+    "config_checks": 12
+  },
+  "data": "Version-pinned /agencies catalogue, cached for IDFM only; exact agency and line identifiers retained",
+  "design": [
+    "Shared original header",
+    "Tinted mode cards with first three line badges",
+    "Full-width bus agency names, sorted alphabetically",
+    "Destinations and favorites retained"
+  ],
+  "modified_files": [
+    "Features/Lines/LinesView.swift",
+    "Core/Models/Models.swift",
+    "Core/GTFS/GTFSPrototypeClient.swift",
+    "Core/GTFS/GTFSAppDataService.swift"
+  ],
+  "simulator_installed": true,
+  "ui_verified": [
+    "Original green header and subtitle retained",
+    "Six tinted Explorer mode cards with preview badges",
+    "61 bus agencies alphabetically named: ADP, Aérobus, Argenteuil - Boucles de Seine, Bièvre…",
+    "Aérobus opens exactly two named bus routes with destination labels",
+    "Favorites retained, final screen left on Explorer"
+  ]
+}

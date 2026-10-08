@@ -1,0 +1,51 @@
+{
+  "dateParis": "2026-10-06",
+  "website": {
+    "deploymentId": "dpl_6g6LffazCU27KKBvvQaAVzQ82iWW",
+    "url": "https://www.busconnect.fr/admin/gtfs-auto-update",
+    "state": "READY"
+  },
+  "backend": {
+    "deploymentId": "dpl_F97X7KZLkNUJiHzMAkM6o8F4meTD",
+    "url": "https://busconnect-gtfs.vercel.app",
+    "state": "READY"
+  },
+  "checks": {
+    "backendTests": 103,
+    "websiteTargetedTests": 25,
+    "websiteTypecheck": "passed",
+    "websiteTargetedLint": "passed",
+    "productionBuilds": "passed",
+    "productionUI": "TBM existing failed job shows duration1min15s; no reimport/activation performed"
+  },
+  "scope": {
+    "changedBackendFiles": 3,
+    "changedWebsiteRuntimeFiles": 2,
+    "otherBaselineSourceFilesUnchanged": true,
+    "scheduleConfigurationChanged": false,
+    "productionImportTriggered": false,
+    "snapshotLimitRaised": false
+  },
+  "sourceHashes": [
+    {
+      "path": "/Users/weibel/Downloads/TUM/TUM/Server/gtfs-data-service/src/cloud-admin.mjs",
+      "sha256": "a73fd5e69bac1af44cd39d3b8fec5a74c4dcb8dca2cd46e04601ea3b38984f42"
+    },
+    {
+      "path": "/Users/weibel/Downloads/TUM/TUM/Server/gtfs-data-service/src/importer.mjs",
+      "sha256": "fbcc75c9d60842ca680079f42d0a57083f4b6f5b70fa71690b7791ad1a7d1130"
+    },
+    {
+      "path": "/Users/weibel/Downloads/TUM/TUM/Server/gtfs-data-service/src/download.mjs",
+      "sha256": "327b18eefbc8f12bcd6fc479571706506ebfa304338d2e22ba1b7a769fc48d71"
+    },
+    {
+      "path": "/Volumes/KINGSTON/Bus Connect FR/src/components/admin/GtfsServiceAdminPanel.tsx",
+      "sha256": "6f3e9f51a5b2a0efea047cd02e51e7551bedbf5776a7a22fc359933ded6bbd28"
+    },
+    {
+      "path": "/Volumes/KINGSTON/Bus Connect FR/src/lib/admin/gtfsServiceContract.ts",
+      "sha256": "f06cd2ad84e965deed12805238f7ee7ca1fe9689d66ed02a9e198c180d1d1055"
+    }
+  ]
+}

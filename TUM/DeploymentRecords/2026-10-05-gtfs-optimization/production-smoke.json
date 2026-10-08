@@ -1,0 +1,64 @@
+{
+  "baseURL": "https://busconnect-gtfs.vercel.app",
+  "status": "PASS",
+  "networkId": "STAR",
+  "version": "97fe4326f14f9a3b2a25bf228763461eaacdfc79b5edbc01a8e95f5839f8f43f",
+  "routeId": "7-0001",
+  "tripId": "00000029245",
+  "serviceDate": "2026-09-30",
+  "batchStopCount": 41,
+  "associationCount": 113,
+  "boundsStopCount": 1802,
+  "searchResults": 17,
+  "requests": [
+    {
+      "endpoint": "/v1/networks",
+      "responseBytes": 557,
+      "elapsedSeconds": 0.566
+    },
+    {
+      "endpoint": "/v1/networks/STAR/routes",
+      "responseBytes": 43561,
+      "elapsedSeconds": 3.075
+    },
+    {
+      "endpoint": "/v1/networks/STAR/trips",
+      "responseBytes": 72570,
+      "elapsedSeconds": 0.133
+    },
+    {
+      "endpoint": "/v1/networks/STAR/trip",
+      "responseBytes": 15259,
+      "elapsedSeconds": 0.235
+    },
+    {
+      "endpoint": "/v1/networks/STAR/stop-routes-batch",
+      "responseBytes": 32794,
+      "elapsedSeconds": 0.291
+    },
+    {
+      "endpoint": "/v1/networks/STAR/stop-routes",
+      "responseBytes": 1516,
+      "elapsedSeconds": 0.242
+    },
+    {
+      "endpoint": "/v1/networks/STAR/stop-bounds",
+      "responseBytes": 290,
+      "elapsedSeconds": 0.119
+    },
+    {
+      "endpoint": "/v1/networks/STAR/stop-search",
+      "responseBytes": 4991,
+      "elapsedSeconds": 0.137
+    },
+    {
+      "endpoint": "/v1/networks/STAR/stop-routes-batch",
+      "responseBytes": 32794,
+      "elapsedSeconds": 0.092
+    }
+  ],
+  "limitations": [
+    "Read-only functional smoke, not a concurrent-user or billing benchmark",
+    "Cache identity is checked; this does not prove requests reached different Vercel instances"
+  ]
+}

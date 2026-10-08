@@ -1,0 +1,2086 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		BCIDFMALERTAPP /* IDFMTrafficService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCIDFMALERTREF /* IDFMTrafficService.swift */; };
+		BCIDFMPOS01APP /* IDFMPublishedGTFSPositions.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCIDFMPOS01REF /* IDFMPublishedGTFSPositions.swift */; };
+		BCIDFMPUB01APP /* IDFMPublishedGTFSRealtime.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCIDFMPUB01REF /* IDFMPublishedGTFSRealtime.swift */; };
+		BCIDFMPUB01WGT /* IDFMPublishedGTFSRealtime.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCIDFMPUB01REF /* IDFMPublishedGTFSRealtime.swift */; };
+		BCGTFS001WGT /* IDFMGTFSService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCGTFS001REF /* IDFMGTFSService.swift */; };
+		BCGTFSAPP03BUILD /* GTFSNetworkRegistry.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCGTFSAPP03REF; };
+		BCGTFSWGT01BUILD /* GTFSPrototypeClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCGTFSAPP01REF; };
+		BCGTFSWGT02BUILD /* GTFSAppDataService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCGTFSAPP02REF; };
+		BCGTFSWGT03BUILD /* GTFSNetworkRegistry.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCGTFSAPP03REF; };
+
+		BCGTFSAPP02BUILD /* GTFSAppDataService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCGTFSAPP02REF /* GTFSAppDataService.swift */; };
+		BCGTFSAPP01BUILD /* GTFSPrototypeClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCGTFSAPP01REF /* GTFSPrototypeClient.swift */; };
+		BCGTFS002APP /* IDFMGTFSNativeSchedule.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCGTFS002REF /* IDFMGTFSNativeSchedule.swift */; };
+		BCGTFS001APP /* IDFMGTFSService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCGTFS001REF /* IDFMGTFSService.swift */; };
+		BCTRNS003APP /* IDFMTransitJourneyResolver.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCTRNS003REF /* IDFMTransitJourneyResolver.swift */; };
+		BCTRNS002APP /* IDFMRealtimeService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCTRNS002REF /* IDFMRealtimeService.swift */; };
+		BCTRNS001APP /* IDFMTransitService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCTRNS001REF /* IDFMTransitService.swift */; };
+		BCIDFMV02BLD /* IDFMEstimatedVehicleJourney.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCIDFMV02REF /* IDFMEstimatedVehicleJourney.swift */; };
+		BCIDFMTL01BLD /* IDFMTimelineVehicleProgress.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCIDFMTL01REF /* IDFMTimelineVehicleProgress.swift */; };
+		BCIDFMV01BLD /* IDFMVehicleProgress.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCIDFMV01REF /* IDFMVehicleProgress.swift */; };
+		BCPRIM002APP /* FavoriteTripIDFMRealtimeService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCPRIM002REF /* FavoriteTripIDFMRealtimeService.swift */; };
+		BCPRIM001APP /* IDFMPrimService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCPRIM001REF /* IDFMPrimService.swift */; };
+		BCPRIM001WGT /* IDFMPrimService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCPRIM001REF /* IDFMPrimService.swift */; };
+		BCIDFMSEEDAPP /* idfm-lines.json in Resources */ = {isa = PBXBuildFile; fileRef = BCIDFMSEEDREF /* idfm-lines.json */; };
+		BCIDFMSEEDWGT /* idfm-lines.json in Resources */ = {isa = PBXBuildFile; fileRef = BCIDFMSEEDREF /* idfm-lines.json */; };
+		BCIDFM002BUILD /* IDFMTransportSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCIDFM001REF /* IDFMTransportSource.swift */; };
+		BCIDFM001BUILD /* IDFMTransportSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCIDFM001REF /* IDFMTransportSource.swift */; };
+		8438139220A9D4C100859740 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8438139120A9D4C100859740 /* AppDelegate.swift */; };
+		8438139920A9D4C100859740 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8438139820A9D4C100859740 /* Assets.xcassets */; };
+		8438139C20A9D4C100859740 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 8438139A20A9D4C100859740 /* LaunchScreen.storyboard */; };
+		846CC1A620B16C2000CEA605 /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 846CC1A520B16C2000CEA605 /* NotificationService.swift */; };
+		846CC1AA20B16C2000CEA605 /* OneSignalNotificationServiceExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 846CC1A320B16C2000CEA605 /* OneSignalNotificationServiceExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		94D4A5D1DA17BF689FB479F9 /* Pods_TUM.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E788442F62EE326A658C61B6 /* Pods_TUM.framework */; };
+		BC000003000000000000A001 /* TUMApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000002000000000000A001 /* TUMApp.swift */; };
+		BCWAI001BLD01 /* TUMWidgetAppIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCWAI001REF01 /* TUMWidgetAppIntents.swift */; };
+		BC000003000000000000B001 /* Config.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000002000000000000B001 /* Config.swift */; };
+		BC000003000000000000B002 /* AuthStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000002000000000000B002 /* AuthStore.swift */; };
+		BC000003000000000000B003 /* FavoritesStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000002000000000000B003 /* FavoritesStore.swift */; };
+		BC000003000000000000B004 /* SupabaseService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000002000000000000B004 /* SupabaseService.swift */; };
+		BC000003000000000000B005 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000002000000000000B005 /* Models.swift */; };
+		BC000003000000000000B006 /* KeychainHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000002000000000000B006 /* KeychainHelper.swift */; };
+		BC000003000000000000B007 /* FrenchDepartments.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000002000000000000B007 /* FrenchDepartments.swift */; };
+		BC000003000000000000B008 /* RgpdConsentStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000002000000000000B008 /* RgpdConsentStore.swift */; };
+		BC000003000000000000B009 /* AppReviewStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000002000000000000B009 /* AppReviewStore.swift */; };
+		BC000003000000000000B00A /* AppUpdateStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000002000000000000B00A /* AppUpdateStore.swift */; };
+		BC000003000000000000B00B /* BiometricAuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000002000000000000B00B /* BiometricAuthService.swift */; };
+		BC000003000000000000B00C /* RememberedAccountStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000002000000000000B00C /* RememberedAccountStore.swift */; };
+		BC000003000000000000C001 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000002000000000000C001 /* MainTabView.swift */; };
+		BC000003000000000000C002 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000002000000000000C002 /* HomeView.swift */; };
+		BC000003000000000000C003 /* HomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000002000000000000C003 /* HomeViewModel.swift */; };
+		BC000003000000000000C004 /* LinesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000002000000000000C004 /* LinesView.swift */; };
+		BC000003000000000000C005 /* StopsListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000002000000000000C005 /* StopsListView.swift */; };
+		BC000003000000000000C006 /* TimetableView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000002000000000000C006 /* TimetableView.swift */; };
+		BCSHAPE001BLD /* TripShapeMatcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCSHAPE001REF /* TripShapeMatcher.swift */; };
+		BC000003000000000000C007 /* AlertsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000002000000000000C007 /* AlertsView.swift */; };
+		BC000003000000000000C008 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000002000000000000C008 /* ProfileView.swift */; };
+		BC000003000000000000C009 /* AuthView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000002000000000000C009 /* AuthView.swift */; };
+		BC000003000000000000C00A /* DirectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000002000000000000C00A /* DirectionView.swift */; };
+		BC000003000000000000C00B /* RouteMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000002000000000000C00B /* RouteMapView.swift */; };
+		BC000003000000000000C00C /* SplashView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000002000000000000C00C /* SplashView.swift */; };
+		BC000003000000000000C00D /* StopScheduleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000002000000000000C00D /* StopScheduleView.swift */; };
+		BC000003000000000000C00E /* SupportTicketsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000002000000000000C00E /* SupportTicketsView.swift */; };
+		BC000003000000000000C00F /* TicketDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000002000000000000C00F /* TicketDetailView.swift */; };
+		BC000003000000000000C010 /* RegisterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000002000000000000C010 /* RegisterView.swift */; };
+		BC000003000000000000C011 /* PrivacyPolicyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000002000000000000C011 /* PrivacyPolicyView.swift */; };
+		BC000003000000000000C012 /* HomeOnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000002000000000000C012 /* HomeOnboardingView.swift */; };
+		BC000003000000000000D001 /* NotificationRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000002000000000000D001 /* NotificationRouter.swift */; };
+		BC000003000000000000D002 /* TripCancellationNotifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000002000000000000D002 /* TripCancellationNotifier.swift */; };
+		BC000003000000000000D003 /* SupabaseRealtimeClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000002000000000000D003 /* SupabaseRealtimeClient.swift */; };
+		BC000003000000000000D004 /* DeviceTokenService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000002000000000000D004 /* DeviceTokenService.swift */; };
+		BC000003000000000000D005 /* InAppNotificationStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000002000000000000D005 /* InAppNotificationStore.swift */; };
+		BC000003000000000000D006 /* NotificationInboxView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000002000000000000D006 /* NotificationInboxView.swift */; };
+		BC000003000000000000D00A /* MissedPushCatchUp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000002000000000000D00A /* MissedPushCatchUp.swift */; };
+		BC000003000000000000E001 /* BusLineTag.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000002000000000000E001 /* BusLineTag.swift */; };
+		BC000003000000000000E002 /* LegalInfoViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000002000000000000E002 /* LegalInfoViews.swift */; };
+		BC000003000000000000E003 /* EditableProfileAvatar.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000002000000000000E003 /* EditableProfileAvatar.swift */; };
+		BC000003000000000000E004 /* RGPDBannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000002000000000000E004 /* RGPDBannerView.swift */; };
+		BC000003000000000000E005 /* AuthErrorToast.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000002000000000000E005 /* AuthErrorToast.swift */; };
+		BC000003000000000000E006 /* AdaptiveMarqueeText.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000002000000000000E006 /* AdaptiveMarqueeText.swift */; };
+		BC000004000000000000F001 /* Logos in Resources */ = {isa = PBXBuildFile; fileRef = BC000002000000000000F001 /* Logos */; };
+		BCAD001BUILD /* AdBannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCAD001REF /* AdBannerView.swift */; };
+		BCAD002BUILD /* AppOpenAdManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCAD002REF /* AppOpenAdManager.swift */; };
+		BCAD004BUILD /* InterstitialAdManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCAD004REF /* InterstitialAdManager.swift */; };
+		BCAD005BUILD /* AdConsentManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCAD005REF /* AdConsentManager.swift */; };
+		BCADM001BUILD /* AdminPermissionsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCADM001REF /* AdminPermissionsStore.swift */; };
+		BCADM002BUILD /* AdminMenu.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCADM002REF /* AdminMenu.swift */; };
+		BCADM003BUILD /* AdminHomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCADM003REF /* AdminHomeView.swift */; };
+		BCADM005BUILD /* AdminPinViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCADM005REF /* AdminPinViews.swift */; };
+		BCADM006BUILD /* AdminOperatorsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCADM006REF /* AdminOperatorsView.swift */; };
+		BCADM007BUILD /* AdminGtfsCalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCADM007REF /* AdminGtfsCalendarView.swift */; };
+		BCADM008BUILD /* AdminUserReportsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCADM008REF /* AdminUserReportsView.swift */; };
+		BCADM009BUILD /* AdminMembersView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCADM009REF /* AdminMembersView.swift */; };
+		BCADM010BUILD /* AdminDashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCADM010REF /* AdminDashboardView.swift */; };
+		BCADM011BUILD /* InfoImageGeneratorCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCADM011REF /* InfoImageGeneratorCore.swift */; };
+		BCADM012BUILD /* AdminInfoImageGeneratorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCADM012REF /* AdminInfoImageGeneratorView.swift */; };
+		BCADM013BUILD /* InfoImageIconPaths.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCADM013REF /* InfoImageIconPaths.swift */; };
+		BCADM014BUILD /* AdminVehiclesCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCADM014REF /* AdminVehiclesCore.swift */; };
+		BCADM015BUILD /* AdminVehiclesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCADM015REF /* AdminVehiclesView.swift */; };
+		BCADM016BUILD /* AdminVehicleMonitoringCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCADM016REF /* AdminVehicleMonitoringCore.swift */; };
+		BCADM017BUILD /* AdminVehicleMonitoringView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCADM017REF /* AdminVehicleMonitoringView.swift */; };
+		BCADM018BUILD /* AdminVehicleTripDetailsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCADM018REF /* AdminVehicleTripDetailsView.swift */; };
+		BCADM019BUILD /* AdminTripRouteBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCADM019REF /* AdminTripRouteBuilder.swift */; };
+		BCADM020BUILD /* AdminDailyMonitoringView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCADM020REF /* AdminDailyMonitoringView.swift */; };
+		BCADM021BUILD /* AdminMonitoringStatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCADM021REF /* AdminMonitoringStatsView.swift */; };
+		BCADM022BUILD /* AdminSupportTicketsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCADM022REF /* AdminSupportTicketsView.swift */; };
+		BCADM023BUILD /* AdminLinesManagementCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCADM023REF /* AdminLinesManagementCore.swift */; };
+		BCADM024BUILD /* AdminLinesManagementView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCADM024REF /* AdminLinesManagementView.swift */; };
+		BCADM025BUILD /* AdminGtfsAutoUpdateCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCADM025REF /* AdminGtfsAutoUpdateCore.swift */; };
+		BCADM026BUILD /* AdminGtfsAutoUpdateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCADM026REF /* AdminGtfsAutoUpdateView.swift */; };
+		BCADM027BUILD /* AdminPriorityAlertsCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCADM027REF /* AdminPriorityAlertsCore.swift */; };
+		BCADM028BUILD /* AdminPriorityAlertsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCADM028REF /* AdminPriorityAlertsView.swift */; };
+		BCADM029BUILD /* AdminNetworkBannerAlertsCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCADM029REF /* AdminNetworkBannerAlertsCore.swift */; };
+		BCADM030BUILD /* AdminNetworkBannerAlertsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCADM030REF /* AdminNetworkBannerAlertsView.swift */; };
+		BCADM031BUILD /* AdminConditionalAlertsCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCADM031REF /* AdminConditionalAlertsCore.swift */; };
+		BCADM032BUILD /* AdminConditionalAlertsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCADM032REF /* AdminConditionalAlertsView.swift */; };
+		BCADM033BUILD /* AdminKidnappingAlertsCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCADM033REF /* AdminKidnappingAlertsCore.swift */; };
+		BCADM034BUILD /* AdminKidnappingAlertsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCADM034REF /* AdminKidnappingAlertsView.swift */; };
+		BCADM035BUILD /* AdminPermissionsCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCADM035REF /* AdminPermissionsCore.swift */; };
+		BCADM036BUILD /* AdminPermissionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCADM036REF /* AdminPermissionsView.swift */; };
+		BCADM037BUILD /* TimetableAdminBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCADM037REF /* TimetableAdminBar.swift */; };
+		BCADM038BUILD /* TripAdminCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCADM038REF /* TripAdminCore.swift */; };
+		BCADM039BUILD /* AdminMouvementSocialCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCADM039REF /* AdminMouvementSocialCore.swift */; };
+		BCADM040BUILD /* AdminMouvementSocialView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCADM040REF /* AdminMouvementSocialView.swift */; };
+		BCADM041BUILD /* AdminMouvementSocialEventsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCADM041REF /* AdminMouvementSocialEventsView.swift */; };
+		BCADM042BUILD /* AdminTripsCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCADM042REF /* AdminTripsCore.swift */; };
+		BCADM043BUILD /* AdminTripCancellationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCADM043REF /* AdminTripCancellationView.swift */; };
+		BCADM044BUILD /* AdminStopSuppressionCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCADM044REF /* AdminStopSuppressionCore.swift */; };
+		BCADM045BUILD /* AdminStopSuppressionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCADM045REF /* AdminStopSuppressionView.swift */; };
+		BCADM046BUILD /* AdminExceptionalTripsCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCADM046REF /* AdminExceptionalTripsCore.swift */; };
+		BCADM047BUILD /* AdminExceptionalTerminusView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCADM047REF /* AdminExceptionalTerminusView.swift */; };
+		BCADM048BUILD /* AdminExceptionalDepartureView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCADM048REF /* AdminExceptionalDepartureView.swift */; };
+		BCADM049BUILD /* AdminStopCitiesCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCADM049REF /* AdminStopCitiesCore.swift */; };
+		BCADM050BUILD /* AdminStopCitiesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCADM050REF /* AdminStopCitiesView.swift */; };
+		BCADM051BUILD /* AdminSpecialScheduleCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCADM051REF /* AdminSpecialScheduleCore.swift */; };
+		BCADM052BUILD /* AdminSpecialScheduleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCADM052REF /* AdminSpecialScheduleView.swift */; };
+		BCADM053BUILD /* AdminSurveyCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCADM053REF /* AdminSurveyCore.swift */; };
+		BCADM054BUILD /* AdminSurveyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCADM054REF /* AdminSurveyView.swift */; };
+		BCADM055BUILD /* AdminOnlineUsersCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCADM055REF /* AdminOnlineUsersCore.swift */; };
+		BCADM056BUILD /* AdminOnlineUsersView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCADM056REF /* AdminOnlineUsersView.swift */; };
+		BCADM057BUILD /* AdminInfoModalsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCADM057REF /* AdminInfoModalsView.swift */; };
+		BCBLOG001BUILD /* BlogModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCBLOG001REF /* BlogModels.swift */; };
+		BCBLOG002BUILD /* BlogService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCBLOG002REF /* BlogService.swift */; };
+		BCBLOG003BUILD /* BlogHTMLView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCBLOG003REF /* BlogHTMLView.swift */; };
+		BCBLOG004BUILD /* BlogsListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCBLOG004REF /* BlogsListView.swift */; };
+		BCBLOG005BUILD /* BlogPostDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCBLOG005REF /* BlogPostDetailView.swift */; };
+		BCBLOG006BUILD /* BlogShareBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCBLOG006REF /* BlogShareBar.swift */; };
+		BCAUTH001BUILD /* AuthRequiredAlertOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCAUTH001REF /* AuthRequiredAlertOverlay.swift */; };
+		BCBC001BUILD /* BCryptTypes.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCBC001REF /* BCryptTypes.swift */; };
+		BCBC002BUILD /* BCryptError.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCBC002REF /* BCryptError.swift */; };
+		BCBC003BUILD /* Base64.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCBC003REF /* Base64.swift */; };
+		BCBC004BUILD /* Convenience.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCBC004REF /* Convenience.swift */; };
+		BCBC005BUILD /* Export.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCBC005REF /* Export.swift */; };
+		BCBC006BUILD /* Hash.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCBC006REF /* Hash.swift */; };
+		BCBC007BUILD /* Keys.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCBC007REF /* Keys.swift */; };
+		BCBC008BUILD /* Parser.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCBC008REF /* Parser.swift */; };
+		BCBC009BUILD /* Salt.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCBC009REF /* Salt.swift */; };
+		BCBC010BUILD /* Serializer.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCBC010REF /* Serializer.swift */; };
+		BCBRAND001BUILD /* NetworkBrandColor.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCBRAND001REF /* NetworkBrandColor.swift */; };
+		BCBUS001BLD01 /* BusScheduleModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCBUS001REF /* BusScheduleModels.swift */; };
+		BCBUS001BLD02 /* BusScheduleModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCBUS001REF /* BusScheduleModels.swift */; };
+		BCBUS002BLD01 /* BusScheduleService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCBUS002REF /* BusScheduleService.swift */; };
+		BCBUS002BLD02 /* BusScheduleService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCBUS002REF /* BusScheduleService.swift */; };
+		BCBUS003BLD01 /* BusScheduleDiagnostics.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCBUS003REF /* BusScheduleDiagnostics.swift */; };
+		BCBUS003BLD02 /* BusScheduleDiagnostics.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCBUS003REF /* BusScheduleDiagnostics.swift */; };
+		BCBUS004BLD02 /* BusSchedulePilotStatusView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCBUS004REF /* BusSchedulePilotStatusView.swift */; };
+		BCBUS005BLD02 /* StorageNetworkTestView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCBUS005REF /* StorageNetworkTestView.swift */; };
+		BCCIT001BUILD /* CitywayService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCCIT001REF /* CitywayService.swift */; };
+		BCCIT002BUILD /* CitywayTimetablesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCCIT002REF /* CitywayTimetablesView.swift */; };
+		BCCIT003BUILD /* CitywayPDFCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCCIT003REF /* CitywayPDFCache.swift */; };
+		BCCIT004BUILD /* IleviaTimetableService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCCIT004REF /* IleviaTimetableService.swift */; };
+		BCCIT005BUILD /* AmetisTimetableService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCCIT005REF /* AmetisTimetableService.swift */; };
+		BCCIT006BUILD /* CitywaySDHVehicleService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCCIT006REF /* CitywaySDHVehicleService.swift */; };
+		BCCIT007BUILD /* CitywayScheduleMapStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCCIT007REF /* CitywayScheduleMapStore.swift */; };
+		BCCIT008BUILD /* CitywayLineScheduleService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCCIT008REF /* CitywayLineScheduleService.swift */; };
+		BCCIT009BUILD /* GtfsLineScheduleService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCCIT009REF /* GtfsLineScheduleService.swift */; };
+		BCMAPREP001BUILD /* MapLiveReportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCMAPREP001REF /* MapLiveReportService.swift */; };
+		BCMAPREP002BUILD /* MapLiveReportViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCMAPREP002REF /* MapLiveReportViews.swift */; };
+		BCADMGPS001BUILD /* AdminTripLiveGps.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCADMGPS001REF /* AdminTripLiveGps.swift */; };
+		BCGPSACT001BLD01 /* AdminTripLiveGpsActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCGPSACT001REF /* AdminTripLiveGpsActivity.swift */; };
+		BCGPSACT001BLD02 /* AdminTripLiveGpsActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCGPSACT001REF /* AdminTripLiveGpsActivity.swift */; };
+		BCGPSACT002BLD01 /* AdminTripLiveGpsLiveActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCGPSACT002REF /* AdminTripLiveGpsLiveActivity.swift */; };
+		BCLNSCH001BUILD /* LineScheduleMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCLNSCH001REF /* LineScheduleMapView.swift */; };
+		BCLNSCH002BUILD /* LineScheduleDestination.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCLNSCH002REF /* LineScheduleDestination.swift */; };
+		BCCONF001BUILD /* ConfirmAlertOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCCONF001REF /* ConfirmAlertOverlay.swift */; };
+		BCCP001BUILD /* ConnectPlusStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCCP001REF /* ConnectPlusStore.swift */; };
+		BCCP002BUILD /* ConnectPlusMembershipCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCCP002REF /* ConnectPlusMembershipCard.swift */; };
+		BCCP003BUILD /* ConnectPlusView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCCP003REF /* ConnectPlusView.swift */; };
+		BCCP004BUILD /* ConnectPlusPromoModal.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCCP004REF /* ConnectPlusPromoModal.swift */; };
+		BCCP005BUILD /* ConnectPlusSupportersView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCCP005REF /* ConnectPlusSupportersView.swift */; };
+		BCCP006BUILD /* ConnectPlusWeeklyPromoModal.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCCP006REF /* ConnectPlusWeeklyPromoModal.swift */; };
+		BCCP007BUILD /* ConnectPlusSyntheticSupporters.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCCP007REF /* ConnectPlusSyntheticSupporters.swift */; };
+		BCEXC001BLD /* ExceptionalTripAdjustments.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCEXC001REF /* ExceptionalTripAdjustments.swift */; };
+		BCEXC002BLD /* OiseMobDisruptionSkippedStops.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCEXC002REF /* OiseMobDisruptionSkippedStops.swift */; };
+		BCFB001BUILD /* FacebookFollowPromoModal.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCFB001REF /* FacebookFollowPromoModal.swift */; };
+		BCFB002BUILD /* SpecialModalsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCFB002REF /* SpecialModalsStore.swift */; };
+		BCFB003BUILD /* AdminSpecialModalsCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCFB003REF /* AdminSpecialModalsCore.swift */; };
+		BCFB004BUILD /* AdminSpecialModalsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCFB004REF /* AdminSpecialModalsView.swift */; };
+		BCFT001BUILD /* FavoriteTripModal.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCFT001REF /* FavoriteTripModal.swift */; };
+		BCGA001BUILD /* GoogleAnalyticsService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCGA001REF /* GoogleAnalyticsService.swift */; };
+		BCGA002BUILD /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = BCGA002REF /* GoogleService-Info.plist */; };
+		BCIMG001BUILD /* InfoImageTemplates in Resources */ = {isa = PBXBuildFile; fileRef = BCIMG001REF /* InfoImageTemplates */; };
+		BCINF001BUILD /* InfoModalsCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCINF001REF /* InfoModalsCore.swift */; };
+		BCINF003BUILD /* InfoModalOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCINF003REF /* InfoModalOverlay.swift */; };
+		BCITN001BUILD /* ItineraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCITN001REF /* ItineraryView.swift */; };
+		BCITN002BUILD /* ItineraryViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCITN002REF /* ItineraryViewModel.swift */; };
+		BCITN003BUILD /* ItineraryService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCITN003REF /* ItineraryService.swift */; };
+		BCITN004BUILD /* ItineraryMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCITN004REF /* ItineraryMapView.swift */; };
+		BCITN005BUILD /* ItineraryModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCITN005REF /* ItineraryModels.swift */; };
+		BCKEOL001BUILD /* keol-shapes.json in Resources */ = {isa = PBXBuildFile; fileRef = BCKEOL001REF /* keol-shapes.json */; };
+		BCKEOL002BUILD /* ManualNetworkShapes.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCKEOL002REF /* ManualNetworkShapes.swift */; };
+		BCKID001BUILD /* KidnappingAlertBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCKID001REF /* KidnappingAlertBarView.swift */; };
+		BCKID002BUILD /* KidnappingAlertDetailsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCKID002REF /* KidnappingAlertDetailsView.swift */; };
+		BCMAP001BUILD /* InteractivePlanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCMAP001REF /* InteractivePlanView.swift */; };
+		BCMS001BUILD /* MouvementSocialService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCMS001REF /* MouvementSocialService.swift */; };
+		BCMS002BUILD /* MouvementSocialBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCMS002REF /* MouvementSocialBarView.swift */; };
+		BCMS003BUILD /* MouvementSocialView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCMS003REF /* MouvementSocialView.swift */; };
+		BCNA001BUILD /* NaolibRealtimeIcon.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCNA001REF /* NaolibRealtimeIcon.swift */; };
+		BCNAT001BUILD /* NativeAppTrackingStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCNAT001REF /* NativeAppTrackingStore.swift */; };
+		BCNET001BUILD /* NetworkMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCNET001REF /* NetworkMonitor.swift */; };
+		BCNET002BUILD /* NetworkStatusBannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCNET002REF /* NetworkStatusBannerView.swift */; };
+		BCNETMAP002 /* NetworkInteractiveMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCNETMAP001 /* NetworkInteractiveMapView.swift */; };
+		BCNOTIF001BUILD /* RouteFromNotificationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCNOTIF001REF /* RouteFromNotificationView.swift */; };
+		BCNOTIF002BUILD /* NotificationPreferencesStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCNOTIF002REF /* NotificationPreferencesStore.swift */; };
+		BCPDF001BUILD /* CachedPDFViewer.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCPDF001REF /* CachedPDFViewer.swift */; };
+		BCSAFARI001BUILD /* SafariSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCSAFARI001REF /* SafariSheet.swift */; };
+		BCTRAIN001BLD /* TrainModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCTRAIN001REF /* TrainModels.swift */; };
+		BCTRAIN002BLD /* TrainDataService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCTRAIN002REF /* TrainDataService.swift */; };
+		BCTRAIN003BLD /* TrainSchedulesService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCTRAIN003REF /* TrainSchedulesService.swift */; };
+		BCTRAIN004BLD /* TrainComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCTRAIN004REF /* TrainComponents.swift */; };
+		BCTRAIN005BLD /* TrainItineraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCTRAIN005REF /* TrainItineraryView.swift */; };
+		BCTRAIN006BLD /* TrainRows.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCTRAIN006REF /* TrainRows.swift */; };
+		BCTRAIN007BLD /* TrainLineDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCTRAIN007REF /* TrainLineDetailView.swift */; };
+		BCTRAIN008BLD /* TrainRealtimeService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCTRAIN008REF /* TrainRealtimeService.swift */; };
+		BCTRAIN009BLD /* GtfsRtDecoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCTRAIN009REF /* GtfsRtDecoder.swift */; };
+		BCTRAIN010BLD /* SiriParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCTRAIN010REF /* SiriParser.swift */; };
+		BCUR001BUILD /* UserReportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCUR001REF /* UserReportService.swift */; };
+		BCUR002BUILD /* UserReportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCUR002REF /* UserReportView.swift */; };
+		BCWGT001BLD01 /* TUMWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = BCWGT001APPEX /* TUMWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		BCWGT002BLD01 /* TUMWidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCWGT002REF01 /* TUMWidgetBundle.swift */; };
+		BCWGT003BLD01 /* FavoriteStopWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCWGT003REF01 /* FavoriteStopWidget.swift */; };
+		BCWGT004BLD01 /* FavoriteStopIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCWGT004REF01 /* FavoriteStopIntent.swift */; };
+		BCWGT004BLD02 /* FavoriteStopIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCWGT004REF01 /* FavoriteStopIntent.swift */; };
+		BCWGT005BLD01 /* FavoriteStopWidgetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCWGT005REF01 /* FavoriteStopWidgetView.swift */; };
+		BCWGT008BLD01 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BCWGT008REF01 /* Assets.xcassets */; };
+		BCWGT009BLD01 /* Logos in Resources */ = {isa = PBXBuildFile; fileRef = BC000002000000000000F001 /* Logos */; };
+		BCWGT010BLD01 /* AppGroupConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCWGT010REF01 /* AppGroupConstants.swift */; };
+		BCWGT010BLD02 /* AppGroupConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCWGT010REF01 /* AppGroupConstants.swift */; };
+		BCWGT024BLD01 /* WidgetAccessGate.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCWGT024REF01 /* WidgetAccessGate.swift */; };
+		BCWGT024BLD02 /* WidgetAccessGate.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCWGT024REF01 /* WidgetAccessGate.swift */; };
+		BCWGT011BLD01 /* SharedFavoritesStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCWGT011REF01 /* SharedFavoritesStorage.swift */; };
+		BCWGT011BLD02 /* SharedFavoritesStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCWGT011REF01 /* SharedFavoritesStorage.swift */; };
+		BCWLG001BLD01 /* WidgetLogger.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCWLG001REF01 /* WidgetLogger.swift */; };
+		BCWLG001BLD02 /* WidgetLogger.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCWLG001REF01 /* WidgetLogger.swift */; };
+		BCWGT012BLD01 /* WidgetScheduleFetcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCWGT012REF01 /* WidgetScheduleFetcher.swift */; };
+		BCWGT013BLD01 /* FavoriteStop.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCWGT013REF01 /* FavoriteStop.swift */; };
+		BCWGT013BLD02 /* FavoriteStop.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCWGT013REF01 /* FavoriteStop.swift */; };
+		BCWGT014BLD01 /* Config.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000002000000000000B001 /* Config.swift */; };
+		BCWGT016BLD01 /* SupabaseService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000002000000000000B004 /* SupabaseService.swift */; };
+		BCWGT017BLD01 /* KeychainHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000002000000000000B006 /* KeychainHelper.swift */; };
+		BCWGT018BLD01 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000002000000000000B005 /* Models.swift */; };
+		BCWGT020BLD01 /* WidgetLogoResolver.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCWGT020REF01 /* WidgetLogoResolver.swift */; };
+		BCWGT021BLD01 /* ManualStopSuppressionLookup.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCWGT021REF01 /* ManualStopSuppressionLookup.swift */; };
+		BCWGT022BLD01 /* SharedSuppressionCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCWGT022REF01 /* SharedSuppressionCache.swift */; };
+		BCWGT022BLD02 /* SharedSuppressionCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCWGT022REF01 /* SharedSuppressionCache.swift */; };
+		BCWGT023BLD01 /* ManualNetworkShapes.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCKEOL002REF /* ManualNetworkShapes.swift */; };
+		BCWN001BUILD /* WhatsNewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCWN001REF /* WhatsNewView.swift */; };
+		BCWN002BUILD /* WhatsNewStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCWN002REF /* WhatsNewStore.swift */; };
+		CCE2BF3CD1301FCA945D3262 /* Pods_OneSignalNotificationServiceExtension.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = AEC39A8D69405D595D17975F /* Pods_OneSignalNotificationServiceExtension.framework */; };
+		2B530E0288CE0F8FA447701B /* ContestModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8F57BD26C57BF190316630D /* ContestModels.swift */; };
+		CE6BD2D5343C658AC3074B9A /* ContestRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A53D66D066741A5D4B39A1B /* ContestRouter.swift */; };
+		69B031EBB900B9C9EAB6B9A9 /* ContestService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC9DE05A0288469CD59C4D75 /* ContestService.swift */; };
+		D33210EBE7B20CB5EF6F602C /* ContestStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E55DB41549E37F13D886983 /* ContestStore.swift */; };
+		04728364318441BBC35BBF21 /* ContestHomeBanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5C89266AEB922DC75B05BE0 /* ContestHomeBanner.swift */; };
+		8B5D7C97A6B92464DECAD583 /* ContestsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E8F8B134B302760E73C1A8E /* ContestsView.swift */; };
+		3F4D4CAA17B534F91BD14D88 /* FavoriteTripCatalogService.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA9BC45FBD57CFB26F95A062 /* FavoriteTripCatalogService.swift */; };
+		F517943A67A5A289E6044D75 /* FavoriteTripCreationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B56CBC81E676A26B72985F94 /* FavoriteTripCreationService.swift */; };
+		4F5971C7B76E4374B1F6C456 /* AddFavoriteTripView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41EF10F84A12870F07ABC9EE /* AddFavoriteTripView.swift */; };
+		2419B3FE2C854731879E0E51 /* FavoriteTripCreationPersistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6CB396E814464D1F94C2F338 /* FavoriteTripCreationPersistence.swift */; };
+		1FF8BE863A8F4485AF6B1C01 /* FavoriteTripRealtimeService.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC5A6B117F2A47B0BCF5D278 /* FavoriteTripRealtimeService.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		846CC1A820B16C2000CEA605 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8438138620A9D4C000859740 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 846CC1A220B16C2000CEA605;
+			remoteInfo = OneSignalNotificationServiceExtension;
+		};
+		BCWGT001PRX01 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8438138620A9D4C000859740 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BCWGT001TGT01;
+			remoteInfo = TUMWidgetExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		846CC1AE20B16C2000CEA605 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				846CC1AA20B16C2000CEA605 /* OneSignalNotificationServiceExtension.appex in Embed Foundation Extensions */,
+				BCWGT001BLD01 /* TUMWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		BCIDFMALERTREF /* IDFMTrafficService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TUM/Core/IDFM/IDFMTrafficService.swift"; sourceTree = SOURCE_ROOT; };
+		BCIDFMPOS01REF /* IDFMPublishedGTFSPositions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TUM/Core/IDFM/IDFMPublishedGTFSPositions.swift"; sourceTree = SOURCE_ROOT; };
+		BCIDFMPUB01REF /* IDFMPublishedGTFSRealtime.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TUM/Core/IDFM/IDFMPublishedGTFSRealtime.swift"; sourceTree = SOURCE_ROOT; };
+		BCGTFSAPP03REF /* GTFSNetworkRegistry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TUM/Core/GTFS/GTFSNetworkRegistry.swift"; sourceTree = SOURCE_ROOT; };
+		BCGTFSAPP02REF /* GTFSAppDataService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TUM/Core/GTFS/GTFSAppDataService.swift"; sourceTree = SOURCE_ROOT; };
+		BCGTFSAPP01REF /* GTFSPrototypeClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TUM/Core/GTFS/GTFSPrototypeClient.swift"; sourceTree = SOURCE_ROOT; };
+		BCGTFS002REF /* IDFMGTFSNativeSchedule.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TUM/Core/IDFM/IDFMGTFSNativeSchedule.swift"; sourceTree = SOURCE_ROOT; };
+		BCGTFS001REF /* IDFMGTFSService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TUM/Core/IDFM/IDFMGTFSService.swift"; sourceTree = SOURCE_ROOT; };
+		BCTRNS003REF /* IDFMTransitJourneyResolver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TUM/Core/IDFM/IDFMTransitJourneyResolver.swift"; sourceTree = SOURCE_ROOT; };
+		BCTRNS002REF /* IDFMRealtimeService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TUM/Core/IDFM/IDFMRealtimeService.swift"; sourceTree = SOURCE_ROOT; };
+		BCTRNS001REF /* IDFMTransitService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TUM/Core/IDFM/IDFMTransitService.swift"; sourceTree = SOURCE_ROOT; };
+		BCIDFMV02REF /* IDFMEstimatedVehicleJourney.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TUM/Core/IDFM/IDFMEstimatedVehicleJourney.swift"; sourceTree = SOURCE_ROOT; };
+		BCIDFMTL01REF /* IDFMTimelineVehicleProgress.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TUM/Core/IDFM/IDFMTimelineVehicleProgress.swift"; sourceTree = SOURCE_ROOT; };
+		BCIDFMV01REF /* IDFMVehicleProgress.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TUM/Core/IDFM/IDFMVehicleProgress.swift"; sourceTree = SOURCE_ROOT; };
+		BCPRIM002REF /* FavoriteTripIDFMRealtimeService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TUM/Core/Favorites/FavoriteTripIDFMRealtimeService.swift"; sourceTree = SOURCE_ROOT; };
+		BCPRIM001REF /* IDFMPrimService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TUM/Core/IDFM/IDFMPrimService.swift"; sourceTree = SOURCE_ROOT; };
+		BCIDFMSEEDREF /* idfm-lines.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "idfm-lines.json"; sourceTree = "<group>"; };
+		BCIDFM001REF /* IDFMTransportSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IDFMTransportSource.swift; sourceTree = "<group>"; };
+		31D247DA23F587D200851183 /* TUM.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = TUM.entitlements; sourceTree = "<group>"; };
+		8438138E20A9D4C000859740 /* TUM.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TUM.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8438139120A9D4C100859740 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		8438139820A9D4C100859740 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		8438139B20A9D4C100859740 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		8438139D20A9D4C100859740 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		846CC1A320B16C2000CEA605 /* OneSignalNotificationServiceExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = OneSignalNotificationServiceExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		846CC1A520B16C2000CEA605 /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		846CC1A720B16C2000CEA605 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		9F378F04FBB9EDF332AED914 /* Pods-OneSignalNotificationServiceExtension.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-OneSignalNotificationServiceExtension.debug.xcconfig"; path = "Target Support Files/Pods-OneSignalNotificationServiceExtension/Pods-OneSignalNotificationServiceExtension.debug.xcconfig"; sourceTree = "<group>"; };
+		AEC39A8D69405D595D17975F /* Pods_OneSignalNotificationServiceExtension.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_OneSignalNotificationServiceExtension.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		B5B5A10E2FFC9EFD82C4CE2F /* Pods-TUM.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-TUM.debug.xcconfig"; path = "Target Support Files/Pods-TUM/Pods-TUM.debug.xcconfig"; sourceTree = "<group>"; };
+		BC000002000000000000A001 /* TUMApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TUMApp.swift; sourceTree = "<group>"; };
+		BCWAI001REF01 /* TUMWidgetAppIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TUMWidgetAppIntents.swift; sourceTree = "<group>"; };
+		BC000002000000000000B001 /* Config.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Config.swift; sourceTree = "<group>"; };
+		BC000002000000000000B002 /* AuthStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthStore.swift; sourceTree = "<group>"; };
+		BC000002000000000000B003 /* FavoritesStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoritesStore.swift; sourceTree = "<group>"; };
+		BC000002000000000000B004 /* SupabaseService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupabaseService.swift; sourceTree = "<group>"; };
+		BC000002000000000000B005 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		BC000002000000000000B006 /* KeychainHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainHelper.swift; sourceTree = "<group>"; };
+		BC000002000000000000B007 /* FrenchDepartments.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FrenchDepartments.swift; sourceTree = "<group>"; };
+		BC000002000000000000B008 /* RgpdConsentStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RgpdConsentStore.swift; sourceTree = "<group>"; };
+		BC000002000000000000B009 /* AppReviewStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppReviewStore.swift; sourceTree = "<group>"; };
+		BC000002000000000000B00A /* AppUpdateStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppUpdateStore.swift; sourceTree = "<group>"; };
+		BC000002000000000000B00B /* BiometricAuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BiometricAuthService.swift; sourceTree = "<group>"; };
+		BC000002000000000000B00C /* RememberedAccountStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RememberedAccountStore.swift; sourceTree = "<group>"; };
+		BC000002000000000000C001 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		BC000002000000000000C002 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		BC000002000000000000C003 /* HomeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewModel.swift; sourceTree = "<group>"; };
+		BC000002000000000000C004 /* LinesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LinesView.swift; sourceTree = "<group>"; };
+		BC000002000000000000C005 /* StopsListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StopsListView.swift; sourceTree = "<group>"; };
+		BC000002000000000000C006 /* TimetableView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimetableView.swift; sourceTree = "<group>"; };
+		BCSHAPE001REF /* TripShapeMatcher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TripShapeMatcher.swift; sourceTree = "<group>"; };
+		BC000002000000000000C007 /* AlertsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlertsView.swift; sourceTree = "<group>"; };
+		BC000002000000000000C008 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		BC000002000000000000C009 /* AuthView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthView.swift; sourceTree = "<group>"; };
+		BC000002000000000000C00A /* DirectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DirectionView.swift; sourceTree = "<group>"; };
+		BC000002000000000000C00B /* RouteMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RouteMapView.swift; sourceTree = "<group>"; };
+		BC000002000000000000C00C /* SplashView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashView.swift; sourceTree = "<group>"; };
+		BC000002000000000000C00D /* StopScheduleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StopScheduleView.swift; sourceTree = "<group>"; };
+		BC000002000000000000C00E /* SupportTicketsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupportTicketsView.swift; sourceTree = "<group>"; };
+		BC000002000000000000C00F /* TicketDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TicketDetailView.swift; sourceTree = "<group>"; };
+		BC000002000000000000C010 /* RegisterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegisterView.swift; sourceTree = "<group>"; };
+		BC000002000000000000C011 /* PrivacyPolicyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivacyPolicyView.swift; sourceTree = "<group>"; };
+		BC000002000000000000C012 /* HomeOnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeOnboardingView.swift; sourceTree = "<group>"; };
+		BC000002000000000000D001 /* NotificationRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationRouter.swift; sourceTree = "<group>"; };
+		BC000002000000000000D002 /* TripCancellationNotifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TripCancellationNotifier.swift; sourceTree = "<group>"; };
+		BC000002000000000000D003 /* SupabaseRealtimeClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupabaseRealtimeClient.swift; sourceTree = "<group>"; };
+		BC000002000000000000D004 /* DeviceTokenService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceTokenService.swift; sourceTree = "<group>"; };
+		BC000002000000000000D005 /* InAppNotificationStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InAppNotificationStore.swift; sourceTree = "<group>"; };
+		BC000002000000000000D006 /* NotificationInboxView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationInboxView.swift; sourceTree = "<group>"; };
+		BC000002000000000000D00A /* MissedPushCatchUp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MissedPushCatchUp.swift; sourceTree = "<group>"; };
+		BC000002000000000000E001 /* BusLineTag.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BusLineTag.swift; sourceTree = "<group>"; };
+		BC000002000000000000E002 /* LegalInfoViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LegalInfoViews.swift; sourceTree = "<group>"; };
+		BC000002000000000000E003 /* EditableProfileAvatar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditableProfileAvatar.swift; sourceTree = "<group>"; };
+		BC000002000000000000E004 /* RGPDBannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RGPDBannerView.swift; sourceTree = "<group>"; };
+		BC000002000000000000E005 /* AuthErrorToast.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthErrorToast.swift; sourceTree = "<group>"; };
+		BC000002000000000000E006 /* AdaptiveMarqueeText.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdaptiveMarqueeText.swift; sourceTree = "<group>"; };
+		BC000002000000000000F001 /* Logos */ = {isa = PBXFileReference; lastKnownFileType = folder; path = Logos; sourceTree = "<group>"; };
+		BCAD001REF /* AdBannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdBannerView.swift; sourceTree = "<group>"; };
+		BCAD002REF /* AppOpenAdManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppOpenAdManager.swift; sourceTree = "<group>"; };
+		BCAD004REF /* InterstitialAdManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InterstitialAdManager.swift; sourceTree = "<group>"; };
+		BCAD005REF /* AdConsentManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdConsentManager.swift; sourceTree = "<group>"; };
+		BCADM001REF /* AdminPermissionsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminPermissionsStore.swift; sourceTree = "<group>"; };
+		BCADM002REF /* AdminMenu.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminMenu.swift; sourceTree = "<group>"; };
+		BCADM003REF /* AdminHomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminHomeView.swift; sourceTree = "<group>"; };
+		BCADM005REF /* AdminPinViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminPinViews.swift; sourceTree = "<group>"; };
+		BCADM006REF /* AdminOperatorsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminOperatorsView.swift; sourceTree = "<group>"; };
+		BCADM007REF /* AdminGtfsCalendarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminGtfsCalendarView.swift; sourceTree = "<group>"; };
+		BCADM008REF /* AdminUserReportsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminUserReportsView.swift; sourceTree = "<group>"; };
+		BCADM009REF /* AdminMembersView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminMembersView.swift; sourceTree = "<group>"; };
+		BCADM010REF /* AdminDashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminDashboardView.swift; sourceTree = "<group>"; };
+		BCADM011REF /* InfoImageGeneratorCore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InfoImageGeneratorCore.swift; sourceTree = "<group>"; };
+		BCADM012REF /* AdminInfoImageGeneratorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminInfoImageGeneratorView.swift; sourceTree = "<group>"; };
+		BCADM013REF /* InfoImageIconPaths.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InfoImageIconPaths.swift; sourceTree = "<group>"; };
+		BCADM014REF /* AdminVehiclesCore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminVehiclesCore.swift; sourceTree = "<group>"; };
+		BCADM015REF /* AdminVehiclesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminVehiclesView.swift; sourceTree = "<group>"; };
+		BCADM016REF /* AdminVehicleMonitoringCore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminVehicleMonitoringCore.swift; sourceTree = "<group>"; };
+		BCADM017REF /* AdminVehicleMonitoringView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminVehicleMonitoringView.swift; sourceTree = "<group>"; };
+		BCADM018REF /* AdminVehicleTripDetailsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminVehicleTripDetailsView.swift; sourceTree = "<group>"; };
+		BCADM019REF /* AdminTripRouteBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminTripRouteBuilder.swift; sourceTree = "<group>"; };
+		BCADM020REF /* AdminDailyMonitoringView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminDailyMonitoringView.swift; sourceTree = "<group>"; };
+		BCADM021REF /* AdminMonitoringStatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminMonitoringStatsView.swift; sourceTree = "<group>"; };
+		BCADM022REF /* AdminSupportTicketsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminSupportTicketsView.swift; sourceTree = "<group>"; };
+		BCADM023REF /* AdminLinesManagementCore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminLinesManagementCore.swift; sourceTree = "<group>"; };
+		BCADM024REF /* AdminLinesManagementView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminLinesManagementView.swift; sourceTree = "<group>"; };
+		BCADM025REF /* AdminGtfsAutoUpdateCore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminGtfsAutoUpdateCore.swift; sourceTree = "<group>"; };
+		BCADM026REF /* AdminGtfsAutoUpdateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminGtfsAutoUpdateView.swift; sourceTree = "<group>"; };
+		BCADM027REF /* AdminPriorityAlertsCore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminPriorityAlertsCore.swift; sourceTree = "<group>"; };
+		BCADM028REF /* AdminPriorityAlertsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminPriorityAlertsView.swift; sourceTree = "<group>"; };
+		BCADM029REF /* AdminNetworkBannerAlertsCore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminNetworkBannerAlertsCore.swift; sourceTree = "<group>"; };
+		BCADM030REF /* AdminNetworkBannerAlertsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminNetworkBannerAlertsView.swift; sourceTree = "<group>"; };
+		BCADM031REF /* AdminConditionalAlertsCore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminConditionalAlertsCore.swift; sourceTree = "<group>"; };
+		BCADM032REF /* AdminConditionalAlertsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminConditionalAlertsView.swift; sourceTree = "<group>"; };
+		BCADM033REF /* AdminKidnappingAlertsCore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminKidnappingAlertsCore.swift; sourceTree = "<group>"; };
+		BCADM034REF /* AdminKidnappingAlertsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminKidnappingAlertsView.swift; sourceTree = "<group>"; };
+		BCADM035REF /* AdminPermissionsCore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminPermissionsCore.swift; sourceTree = "<group>"; };
+		BCADM036REF /* AdminPermissionsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminPermissionsView.swift; sourceTree = "<group>"; };
+		BCADM037REF /* TimetableAdminBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimetableAdminBar.swift; sourceTree = "<group>"; };
+		BCADM038REF /* TripAdminCore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TripAdminCore.swift; sourceTree = "<group>"; };
+		BCADM039REF /* AdminMouvementSocialCore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminMouvementSocialCore.swift; sourceTree = "<group>"; };
+		BCADM040REF /* AdminMouvementSocialView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminMouvementSocialView.swift; sourceTree = "<group>"; };
+		BCADM041REF /* AdminMouvementSocialEventsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminMouvementSocialEventsView.swift; sourceTree = "<group>"; };
+		BCADM042REF /* AdminTripsCore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminTripsCore.swift; sourceTree = "<group>"; };
+		BCADM043REF /* AdminTripCancellationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminTripCancellationView.swift; sourceTree = "<group>"; };
+		BCADM044REF /* AdminStopSuppressionCore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminStopSuppressionCore.swift; sourceTree = "<group>"; };
+		BCADM045REF /* AdminStopSuppressionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminStopSuppressionView.swift; sourceTree = "<group>"; };
+		BCADM046REF /* AdminExceptionalTripsCore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminExceptionalTripsCore.swift; sourceTree = "<group>"; };
+		BCADM047REF /* AdminExceptionalTerminusView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminExceptionalTerminusView.swift; sourceTree = "<group>"; };
+		BCADM048REF /* AdminExceptionalDepartureView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminExceptionalDepartureView.swift; sourceTree = "<group>"; };
+		BCADM049REF /* AdminStopCitiesCore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminStopCitiesCore.swift; sourceTree = "<group>"; };
+		BCADM050REF /* AdminStopCitiesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminStopCitiesView.swift; sourceTree = "<group>"; };
+		BCADM051REF /* AdminSpecialScheduleCore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminSpecialScheduleCore.swift; sourceTree = "<group>"; };
+		BCADM052REF /* AdminSpecialScheduleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminSpecialScheduleView.swift; sourceTree = "<group>"; };
+		BCADM053REF /* AdminSurveyCore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminSurveyCore.swift; sourceTree = "<group>"; };
+		BCADM054REF /* AdminSurveyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminSurveyView.swift; sourceTree = "<group>"; };
+		BCADM055REF /* AdminOnlineUsersCore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminOnlineUsersCore.swift; sourceTree = "<group>"; };
+		BCADM056REF /* AdminOnlineUsersView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminOnlineUsersView.swift; sourceTree = "<group>"; };
+		BCADM057REF /* AdminInfoModalsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminInfoModalsView.swift; sourceTree = "<group>"; };
+		BCBLOG001REF /* BlogModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlogModels.swift; sourceTree = "<group>"; };
+		BCBLOG002REF /* BlogService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlogService.swift; sourceTree = "<group>"; };
+		BCBLOG003REF /* BlogHTMLView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlogHTMLView.swift; sourceTree = "<group>"; };
+		BCBLOG004REF /* BlogsListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlogsListView.swift; sourceTree = "<group>"; };
+		BCBLOG005REF /* BlogPostDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlogPostDetailView.swift; sourceTree = "<group>"; };
+		BCBLOG006REF /* BlogShareBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlogShareBar.swift; sourceTree = "<group>"; };
+		BCAUTH001REF /* AuthRequiredAlertOverlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthRequiredAlertOverlay.swift; sourceTree = "<group>"; };
+		BCBC001REF /* BCryptTypes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BCryptTypes.swift; sourceTree = "<group>"; };
+		BCBC002REF /* BCryptError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BCryptError.swift; sourceTree = "<group>"; };
+		BCBC003REF /* Base64.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Base64.swift; sourceTree = "<group>"; };
+		BCBC004REF /* Convenience.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Convenience.swift; sourceTree = "<group>"; };
+		BCBC005REF /* Export.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Export.swift; sourceTree = "<group>"; };
+		BCBC006REF /* Hash.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Hash.swift; sourceTree = "<group>"; };
+		BCBC007REF /* Keys.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Keys.swift; sourceTree = "<group>"; };
+		BCBC008REF /* Parser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Parser.swift; sourceTree = "<group>"; };
+		BCBC009REF /* Salt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Salt.swift; sourceTree = "<group>"; };
+		BCBC010REF /* Serializer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Serializer.swift; sourceTree = "<group>"; };
+		BCBRAND001REF /* NetworkBrandColor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkBrandColor.swift; sourceTree = "<group>"; };
+		BCBUS001REF /* BusScheduleModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BusScheduleModels.swift; sourceTree = "<group>"; };
+		BCBUS002REF /* BusScheduleService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BusScheduleService.swift; sourceTree = "<group>"; };
+		BCBUS003REF /* BusScheduleDiagnostics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BusScheduleDiagnostics.swift; sourceTree = "<group>"; };
+		BCBUS004REF /* BusSchedulePilotStatusView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BusSchedulePilotStatusView.swift; sourceTree = "<group>"; };
+		BCBUS005REF /* StorageNetworkTestView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StorageNetworkTestView.swift; sourceTree = "<group>"; };
+		BCCIT001REF /* CitywayService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CitywayService.swift; sourceTree = "<group>"; };
+		BCCIT002REF /* CitywayTimetablesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CitywayTimetablesView.swift; sourceTree = "<group>"; };
+		BCCIT003REF /* CitywayPDFCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CitywayPDFCache.swift; sourceTree = "<group>"; };
+		BCCIT004REF /* IleviaTimetableService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IleviaTimetableService.swift; sourceTree = "<group>"; };
+		BCCIT005REF /* AmetisTimetableService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AmetisTimetableService.swift; sourceTree = "<group>"; };
+		BCCIT006REF /* CitywaySDHVehicleService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CitywaySDHVehicleService.swift; sourceTree = "<group>"; };
+		BCCIT007REF /* CitywayScheduleMapStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CitywayScheduleMapStore.swift; sourceTree = "<group>"; };
+		BCCIT008REF /* CitywayLineScheduleService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CitywayLineScheduleService.swift; sourceTree = "<group>"; };
+		BCCIT009REF /* GtfsLineScheduleService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GtfsLineScheduleService.swift; sourceTree = "<group>"; };
+		BCMAPREP001REF /* MapLiveReportService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapLiveReportService.swift; sourceTree = "<group>"; };
+		BCMAPREP002REF /* MapLiveReportViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapLiveReportViews.swift; sourceTree = "<group>"; };
+		BCADMGPS001REF /* AdminTripLiveGps.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminTripLiveGps.swift; sourceTree = "<group>"; };
+		BCGPSACT001REF /* AdminTripLiveGpsActivity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminTripLiveGpsActivity.swift; sourceTree = "<group>"; };
+		BCGPSACT002REF /* AdminTripLiveGpsLiveActivity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminTripLiveGpsLiveActivity.swift; sourceTree = "<group>"; };
+		BCLNSCH001REF /* LineScheduleMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LineScheduleMapView.swift; sourceTree = "<group>"; };
+		BCLNSCH002REF /* LineScheduleDestination.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LineScheduleDestination.swift; sourceTree = "<group>"; };
+		BCCONF001REF /* ConfirmAlertOverlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConfirmAlertOverlay.swift; sourceTree = "<group>"; };
+		BCCP001REF /* ConnectPlusStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectPlusStore.swift; sourceTree = "<group>"; };
+		BCCP002REF /* ConnectPlusMembershipCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectPlusMembershipCard.swift; sourceTree = "<group>"; };
+		BCCP003REF /* ConnectPlusView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectPlusView.swift; sourceTree = "<group>"; };
+		BCCP004REF /* ConnectPlusPromoModal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectPlusPromoModal.swift; sourceTree = "<group>"; };
+		BCCP005REF /* ConnectPlusSupportersView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectPlusSupportersView.swift; sourceTree = "<group>"; };
+		BCCP006REF /* ConnectPlusWeeklyPromoModal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectPlusWeeklyPromoModal.swift; sourceTree = "<group>"; };
+		BCCP007REF /* ConnectPlusSyntheticSupporters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectPlusSyntheticSupporters.swift; sourceTree = "<group>"; };
+		BCEXC001REF /* ExceptionalTripAdjustments.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExceptionalTripAdjustments.swift; sourceTree = "<group>"; };
+		BCEXC002REF /* OiseMobDisruptionSkippedStops.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OiseMobDisruptionSkippedStops.swift; sourceTree = "<group>"; };
+		BCFB001REF /* FacebookFollowPromoModal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FacebookFollowPromoModal.swift; sourceTree = "<group>"; };
+		BCFB002REF /* SpecialModalsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpecialModalsStore.swift; sourceTree = "<group>"; };
+		BCFB003REF /* AdminSpecialModalsCore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminSpecialModalsCore.swift; sourceTree = "<group>"; };
+		BCFB004REF /* AdminSpecialModalsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminSpecialModalsView.swift; sourceTree = "<group>"; };
+		BCFT001REF /* FavoriteTripModal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoriteTripModal.swift; sourceTree = "<group>"; };
+		BCGA001REF /* GoogleAnalyticsService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoogleAnalyticsService.swift; sourceTree = "<group>"; };
+		BCGA002REF /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		BCIMG001REF /* InfoImageTemplates */ = {isa = PBXFileReference; lastKnownFileType = folder; path = InfoImageTemplates; sourceTree = "<group>"; };
+		BCINF001REF /* InfoModalsCore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InfoModalsCore.swift; sourceTree = "<group>"; };
+		BCINF003REF /* InfoModalOverlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InfoModalOverlay.swift; sourceTree = "<group>"; };
+		BCITN001REF /* ItineraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItineraryView.swift; sourceTree = "<group>"; };
+		BCITN002REF /* ItineraryViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItineraryViewModel.swift; sourceTree = "<group>"; };
+		BCITN003REF /* ItineraryService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItineraryService.swift; sourceTree = "<group>"; };
+		BCITN004REF /* ItineraryMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItineraryMapView.swift; sourceTree = "<group>"; };
+		BCITN005REF /* ItineraryModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItineraryModels.swift; sourceTree = "<group>"; };
+		BCKEOL001REF /* keol-shapes.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "keol-shapes.json"; sourceTree = "<group>"; };
+		BCKEOL002REF /* ManualNetworkShapes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ManualNetworkShapes.swift; sourceTree = "<group>"; };
+		BCKID001REF /* KidnappingAlertBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KidnappingAlertBarView.swift; sourceTree = "<group>"; };
+		BCKID002REF /* KidnappingAlertDetailsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KidnappingAlertDetailsView.swift; sourceTree = "<group>"; };
+		BCMAP001REF /* InteractivePlanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InteractivePlanView.swift; sourceTree = "<group>"; };
+		BCMS001REF /* MouvementSocialService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MouvementSocialService.swift; sourceTree = "<group>"; };
+		BCMS002REF /* MouvementSocialBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MouvementSocialBarView.swift; sourceTree = "<group>"; };
+		BCMS003REF /* MouvementSocialView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MouvementSocialView.swift; sourceTree = "<group>"; };
+		BCNA001REF /* NaolibRealtimeIcon.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NaolibRealtimeIcon.swift; sourceTree = "<group>"; };
+		BCNAT001REF /* NativeAppTrackingStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NativeAppTrackingStore.swift; sourceTree = "<group>"; };
+		BCNET001REF /* NetworkMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkMonitor.swift; sourceTree = "<group>"; };
+		BCNET002REF /* NetworkStatusBannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkStatusBannerView.swift; sourceTree = "<group>"; };
+		BCNETMAP001 /* NetworkInteractiveMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkInteractiveMapView.swift; sourceTree = "<group>"; };
+		BCNOTIF001REF /* RouteFromNotificationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RouteFromNotificationView.swift; sourceTree = "<group>"; };
+		BCNOTIF002REF /* NotificationPreferencesStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationPreferencesStore.swift; sourceTree = "<group>"; };
+		BCPDF001REF /* CachedPDFViewer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CachedPDFViewer.swift; sourceTree = "<group>"; };
+		BCSAFARI001REF /* SafariSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafariSheet.swift; sourceTree = "<group>"; };
+		BCTRAIN001REF /* TrainModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainModels.swift; sourceTree = "<group>"; };
+		BCTRAIN002REF /* TrainDataService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainDataService.swift; sourceTree = "<group>"; };
+		BCTRAIN003REF /* TrainSchedulesService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainSchedulesService.swift; sourceTree = "<group>"; };
+		BCTRAIN004REF /* TrainComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainComponents.swift; sourceTree = "<group>"; };
+		BCTRAIN005REF /* TrainItineraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainItineraryView.swift; sourceTree = "<group>"; };
+		BCTRAIN006REF /* TrainRows.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainRows.swift; sourceTree = "<group>"; };
+		BCTRAIN007REF /* TrainLineDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainLineDetailView.swift; sourceTree = "<group>"; };
+		BCTRAIN008REF /* TrainRealtimeService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainRealtimeService.swift; sourceTree = "<group>"; };
+		BCTRAIN009REF /* GtfsRtDecoder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GtfsRtDecoder.swift; sourceTree = "<group>"; };
+		BCTRAIN010REF /* SiriParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SiriParser.swift; sourceTree = "<group>"; };
+		BCUR001REF /* UserReportService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserReportService.swift; sourceTree = "<group>"; };
+		BCUR002REF /* UserReportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserReportView.swift; sourceTree = "<group>"; };
+		BCWGT001APPEX /* TUMWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = TUMWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		BCWGT002REF01 /* TUMWidgetBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TUMWidgetBundle.swift; sourceTree = "<group>"; };
+		BCWGT003REF01 /* FavoriteStopWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoriteStopWidget.swift; sourceTree = "<group>"; };
+		BCWGT004REF01 /* FavoriteStopIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoriteStopIntent.swift; sourceTree = "<group>"; };
+		BCWGT005REF01 /* FavoriteStopWidgetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoriteStopWidgetView.swift; sourceTree = "<group>"; };
+		BCWGT006REF01 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		BCWGT007REF01 /* TUMWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = TUMWidget.entitlements; sourceTree = "<group>"; };
+		BCWGT008REF01 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		BCWGT010REF01 /* AppGroupConstants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppGroupConstants.swift; sourceTree = "<group>"; };
+		BCWGT024REF01 /* WidgetAccessGate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetAccessGate.swift; sourceTree = "<group>"; };
+		BCWGT011REF01 /* SharedFavoritesStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedFavoritesStorage.swift; sourceTree = "<group>"; };
+		BCWLG001REF01 /* WidgetLogger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetLogger.swift; sourceTree = "<group>"; };
+		BCWGT012REF01 /* WidgetScheduleFetcher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetScheduleFetcher.swift; sourceTree = "<group>"; };
+		BCWGT013REF01 /* FavoriteStop.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoriteStop.swift; sourceTree = "<group>"; };
+		BCWGT020REF01 /* WidgetLogoResolver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetLogoResolver.swift; sourceTree = "<group>"; };
+		BCWGT021REF01 /* ManualStopSuppressionLookup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ManualStopSuppressionLookup.swift; sourceTree = "<group>"; };
+		BCWGT022REF01 /* SharedSuppressionCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedSuppressionCache.swift; sourceTree = "<group>"; };
+		BCWN001REF /* WhatsNewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WhatsNewView.swift; sourceTree = "<group>"; };
+		BCWN002REF /* WhatsNewStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WhatsNewStore.swift; sourceTree = "<group>"; };
+		E54BB3DFCD80D492775444EA /* Pods-OneSignalNotificationServiceExtension.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-OneSignalNotificationServiceExtension.release.xcconfig"; path = "Target Support Files/Pods-OneSignalNotificationServiceExtension/Pods-OneSignalNotificationServiceExtension.release.xcconfig"; sourceTree = "<group>"; };
+		E788442F62EE326A658C61B6 /* Pods_TUM.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_TUM.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		EA2712E14DC43A3799AE251B /* Pods-TUM.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-TUM.release.xcconfig"; path = "Target Support Files/Pods-TUM/Pods-TUM.release.xcconfig"; sourceTree = "<group>"; };
+		EB4D394C2C85EBB6001B8BB7 /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/LaunchScreen.strings; sourceTree = "<group>"; };
+		A8F57BD26C57BF190316630D /* ContestModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContestModels.swift; sourceTree = "<group>"; };
+		2A53D66D066741A5D4B39A1B /* ContestRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContestRouter.swift; sourceTree = "<group>"; };
+		AC9DE05A0288469CD59C4D75 /* ContestService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContestService.swift; sourceTree = "<group>"; };
+		5E55DB41549E37F13D886983 /* ContestStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContestStore.swift; sourceTree = "<group>"; };
+		F5C89266AEB922DC75B05BE0 /* ContestHomeBanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContestHomeBanner.swift; sourceTree = "<group>"; };
+		5E8F8B134B302760E73C1A8E /* ContestsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContestsView.swift; sourceTree = "<group>"; };
+		DA9BC45FBD57CFB26F95A062 /* FavoriteTripCatalogService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoriteTripCatalogService.swift; sourceTree = "<group>"; };
+		B56CBC81E676A26B72985F94 /* FavoriteTripCreationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoriteTripCreationService.swift; sourceTree = "<group>"; };
+		41EF10F84A12870F07ABC9EE /* AddFavoriteTripView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddFavoriteTripView.swift; sourceTree = "<group>"; };
+		6CB396E814464D1F94C2F338 /* FavoriteTripCreationPersistence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoriteTripCreationPersistence.swift; sourceTree = "<group>"; };
+		DC5A6B117F2A47B0BCF5D278 /* FavoriteTripRealtimeService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoriteTripRealtimeService.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		8438138B20A9D4C000859740 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				94D4A5D1DA17BF689FB479F9 /* Pods_TUM.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		846CC1A020B16C2000CEA605 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CCE2BF3CD1301FCA945D3262 /* Pods_OneSignalNotificationServiceExtension.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BCWGT001FRM01 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		59F38DCA7758BEDD0276E16D /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				9F378F04FBB9EDF332AED914 /* Pods-OneSignalNotificationServiceExtension.debug.xcconfig */,
+				E54BB3DFCD80D492775444EA /* Pods-OneSignalNotificationServiceExtension.release.xcconfig */,
+				B5B5A10E2FFC9EFD82C4CE2F /* Pods-TUM.debug.xcconfig */,
+				EA2712E14DC43A3799AE251B /* Pods-TUM.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		8438138520A9D4C000859740 = {
+			isa = PBXGroup;
+			children = (
+				8438139020A9D4C000859740 /* TUM */,
+				846CC1A420B16C2000CEA605 /* OneSignalNotificationServiceExtension */,
+				BCWGT001GRP01 /* TUMWidget */,
+				BCWGT010GRP01 /* TUMShared */,
+				8438138F20A9D4C000859740 /* Products */,
+				59F38DCA7758BEDD0276E16D /* Pods */,
+				AB4BF004D22105D6758BFA02 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		8438138F20A9D4C000859740 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8438138E20A9D4C000859740 /* TUM.app */,
+				846CC1A320B16C2000CEA605 /* OneSignalNotificationServiceExtension.appex */,
+				BCWGT001APPEX /* TUMWidgetExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8438139020A9D4C000859740 /* TUM */ = {
+			isa = PBXGroup;
+			children = (
+				31D247DA23F587D200851183 /* TUM.entitlements */,
+				8438139120A9D4C100859740 /* AppDelegate.swift */,
+				8438139820A9D4C100859740 /* Assets.xcassets */,
+				BC000002000000000000F001 /* Logos */,
+				BCKEOL003GRP /* Data */,
+				BCIMG001REF /* InfoImageTemplates */,
+				8438139A20A9D4C100859740 /* LaunchScreen.storyboard */,
+				8438139D20A9D4C100859740 /* Info.plist */,
+				BCGA002REF /* GoogleService-Info.plist */,
+				BC000001000000000000A001 /* App */,
+				BC000001000000000000B001 /* Core */,
+				BC000001000000000000C001 /* Features */,
+				BC000001000000000000D001 /* Notifications */,
+				BC000001000000000000E001 /* Components */,
+			);
+			path = TUM;
+			sourceTree = "<group>";
+		};
+		846CC1A420B16C2000CEA605 /* OneSignalNotificationServiceExtension */ = {
+			isa = PBXGroup;
+			children = (
+				846CC1A520B16C2000CEA605 /* NotificationService.swift */,
+				846CC1A720B16C2000CEA605 /* Info.plist */,
+			);
+			path = OneSignalNotificationServiceExtension;
+			sourceTree = "<group>";
+		};
+		AB4BF004D22105D6758BFA02 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				AEC39A8D69405D595D17975F /* Pods_OneSignalNotificationServiceExtension.framework */,
+				E788442F62EE326A658C61B6 /* Pods_TUM.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		BC000001000000000000A001 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				BC000002000000000000A001 /* TUMApp.swift */,
+				BCWAI001REF01 /* TUMWidgetAppIntents.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		BC000001000000000000B001 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				EEE592BE9C5C86C18AACA4CF /* Favorites */,
+				2E7E53CE609CBF3316CB6F14 /* Contests */,
+				BC000002000000000000B001 /* Config.swift */,
+				BCGTFSAPP03REF /* GTFSNetworkRegistry.swift */,
+				BCGTFSAPP02REF /* GTFSAppDataService.swift */,
+				BCGTFSAPP01REF /* GTFSPrototypeClient.swift */,
+				BC000002000000000000B006 /* KeychainHelper.swift */,
+				BC000002000000000000B00B /* BiometricAuthService.swift */,
+				BC000002000000000000B00C /* RememberedAccountStore.swift */,
+				BCBRAND001REF /* NetworkBrandColor.swift */,
+				BC000002000000000000B002 /* AuthStore.swift */,
+				BCNAT001REF /* NativeAppTrackingStore.swift */,
+				BC000002000000000000B007 /* FrenchDepartments.swift */,
+				BC000002000000000000B008 /* RgpdConsentStore.swift */,
+				BC000002000000000000B009 /* AppReviewStore.swift */,
+				BCWN002REF /* WhatsNewStore.swift */,
+				BCFB001REF /* FacebookFollowPromoModal.swift */,
+				BCFB002REF /* SpecialModalsStore.swift */,
+				BC000002000000000000B00A /* AppUpdateStore.swift */,
+				BCNET001REF /* NetworkMonitor.swift */,
+				BCADM001REF /* AdminPermissionsStore.swift */,
+				BC000001000000000000B004 /* BCrypt */,
+				BC000002000000000000B003 /* FavoritesStore.swift */,
+				BC000001000000000000B002 /* Supabase */,
+				BC000001000000000000B003 /* Models */,
+				BCAD003GRP /* AdMob */,
+				BCCP001GRP /* ConnectPlus */,
+				BCGA001GRP /* Analytics */,
+				BCCIT001GRP /* Cityway */,
+				BCTRAINCOREGRP /* Trains */,
+				BCKEOL004GRP /* Maps */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		BC000001000000000000B002 /* Supabase */ = {
+			isa = PBXGroup;
+			children = (
+				BC000002000000000000B004 /* SupabaseService.swift */,
+			);
+			path = Supabase;
+			sourceTree = "<group>";
+		};
+		BC000001000000000000B003 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				BC000002000000000000B005 /* Models.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		BC000001000000000000B004 /* BCrypt */ = {
+			isa = PBXGroup;
+			children = (
+				BCBC001REF /* BCryptTypes.swift */,
+				BCBC002REF /* BCryptError.swift */,
+				BCBC003REF /* Base64.swift */,
+				BCBC004REF /* Convenience.swift */,
+				BCBC005REF /* Export.swift */,
+				BCBC006REF /* Hash.swift */,
+				BCBC007REF /* Keys.swift */,
+				BCBC008REF /* Parser.swift */,
+				BCBC009REF /* Salt.swift */,
+				BCBC010REF /* Serializer.swift */,
+			);
+			path = BCrypt;
+			sourceTree = "<group>";
+		};
+		BC000001000000000000C001 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				837E60FE0ECD746838DF185C /* Favorites */,
+				5CBF3B9A87FB404B67D383D7 /* Contests */,
+				BC000002000000000000C001 /* MainTabView.swift */,
+				BC000001000000000000C002 /* Home */,
+				BC000001000000000000C003 /* Lines */,
+				BC000001000000000000C004 /* Timetable */,
+				BC000001000000000000C005 /* Alerts */,
+				BC000001000000000000C006 /* Profile */,
+				BC000001000000000000C007 /* Auth */,
+				BC000001000000000000C008 /* Splash */,
+				BC000001000000000000C009 /* Support */,
+				BC000001000000000000C00A /* Admin */,
+				BC000001000000000000C00B /* Map */,
+				BCITN001GRP /* Itinerary */,
+				BC000001000000000000C00C /* MouvementSocial */,
+				BCBLOGGRP /* Blog */,
+				BCTRAINFEATGRP /* Trains */,
+				BCINF001GRP /* InfoModals */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		BCBLOGGRP /* Blog */ = {
+			isa = PBXGroup;
+			children = (
+				BCBLOG001REF /* BlogModels.swift */,
+				BCBLOG002REF /* BlogService.swift */,
+				BCBLOG003REF /* BlogHTMLView.swift */,
+				BCBLOG004REF /* BlogsListView.swift */,
+				BCBLOG005REF /* BlogPostDetailView.swift */,
+				BCBLOG006REF /* BlogShareBar.swift */,
+			);
+			path = Blog;
+			sourceTree = "<group>";
+		};
+		BC000001000000000000C002 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				BC000002000000000000C002 /* HomeView.swift */,
+				BC000002000000000000C003 /* HomeViewModel.swift */,
+				BC000002000000000000C012 /* HomeOnboardingView.swift */,
+				BCWN001REF /* WhatsNewView.swift */,
+				BCNOTIF001REF /* RouteFromNotificationView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		BC000001000000000000C003 /* Lines */ = {
+			isa = PBXGroup;
+			children = (
+				BC000002000000000000C004 /* LinesView.swift */,
+				BCINF003REF /* InfoModalOverlay.swift */,
+				BC000002000000000000C005 /* StopsListView.swift */,
+				BC000002000000000000C00A /* DirectionView.swift */,
+				BCLNSCH001REF /* LineScheduleMapView.swift */,
+				BCLNSCH002REF /* LineScheduleDestination.swift */,
+				BCADMGPS001REF /* AdminTripLiveGps.swift */,
+				BCMAPREPGRP /* MapLiveReport */,
+				BCNETMAP001 /* NetworkInteractiveMapView.swift */,
+				BCCIT002REF /* CitywayTimetablesView.swift */,
+			);
+			path = Lines;
+			sourceTree = "<group>";
+		};
+		BCMAPREPGRP /* MapLiveReport */ = {
+			isa = PBXGroup;
+			children = (
+				BCMAPREP001REF /* MapLiveReportService.swift */,
+				BCMAPREP002REF /* MapLiveReportViews.swift */,
+			);
+			path = MapLiveReport;
+			sourceTree = "<group>";
+		};
+		BC000001000000000000C004 /* Timetable */ = {
+			isa = PBXGroup;
+			children = (
+				BC000002000000000000C006 /* TimetableView.swift */,
+				BCSHAPE001REF /* TripShapeMatcher.swift */,
+				BCEXC001REF /* ExceptionalTripAdjustments.swift */,
+				BCEXC002REF /* OiseMobDisruptionSkippedStops.swift */,
+				BC000002000000000000C00B /* RouteMapView.swift */,
+				BC000002000000000000C00D /* StopScheduleView.swift */,
+				BCADM037REF /* TimetableAdminBar.swift */,
+				BCFT001REF /* FavoriteTripModal.swift */,
+				BCADM038REF /* TripAdminCore.swift */,
+				BCUR001GRP /* UserReport */,
+			);
+			path = Timetable;
+			sourceTree = "<group>";
+		};
+		BC000001000000000000C005 /* Alerts */ = {
+			isa = PBXGroup;
+			children = (
+				BC000002000000000000C007 /* AlertsView.swift */,
+				BCKID002REF /* KidnappingAlertDetailsView.swift */,
+			);
+			path = Alerts;
+			sourceTree = "<group>";
+		};
+		BC000001000000000000C006 /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				BC000002000000000000C008 /* ProfileView.swift */,
+				BCBUS004REF /* BusSchedulePilotStatusView.swift */,
+				BCBUS005REF /* StorageNetworkTestView.swift */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+		BC000001000000000000C007 /* Auth */ = {
+			isa = PBXGroup;
+			children = (
+				BC000002000000000000C009 /* AuthView.swift */,
+				BC000002000000000000C010 /* RegisterView.swift */,
+				BC000002000000000000C011 /* PrivacyPolicyView.swift */,
+			);
+			path = Auth;
+			sourceTree = "<group>";
+		};
+		BC000001000000000000C008 /* Splash */ = {
+			isa = PBXGroup;
+			children = (
+				BC000002000000000000C00C /* SplashView.swift */,
+			);
+			path = Splash;
+			sourceTree = "<group>";
+		};
+		BC000001000000000000C009 /* Support */ = {
+			isa = PBXGroup;
+			children = (
+				BC000002000000000000C00E /* SupportTicketsView.swift */,
+				BC000002000000000000C00F /* TicketDetailView.swift */,
+			);
+			path = Support;
+			sourceTree = "<group>";
+		};
+		BC000001000000000000C00A /* Admin */ = {
+			isa = PBXGroup;
+			children = (
+				BCADM002REF /* AdminMenu.swift */,
+				BCADM003REF /* AdminHomeView.swift */,
+				BCADM005REF /* AdminPinViews.swift */,
+				BCADM006REF /* AdminOperatorsView.swift */,
+				BCADM007REF /* AdminGtfsCalendarView.swift */,
+				BCADM008REF /* AdminUserReportsView.swift */,
+				BCADM009REF /* AdminMembersView.swift */,
+				BCADM010REF /* AdminDashboardView.swift */,
+				BCADM011REF /* InfoImageGeneratorCore.swift */,
+				BCADM012REF /* AdminInfoImageGeneratorView.swift */,
+				BCADM013REF /* InfoImageIconPaths.swift */,
+				BCADM014REF /* AdminVehiclesCore.swift */,
+				BCADM015REF /* AdminVehiclesView.swift */,
+				BCADM016REF /* AdminVehicleMonitoringCore.swift */,
+				BCADM017REF /* AdminVehicleMonitoringView.swift */,
+				BCADM018REF /* AdminVehicleTripDetailsView.swift */,
+				BCADM019REF /* AdminTripRouteBuilder.swift */,
+				BCADM020REF /* AdminDailyMonitoringView.swift */,
+				BCADM021REF /* AdminMonitoringStatsView.swift */,
+				BCADM022REF /* AdminSupportTicketsView.swift */,
+				BCADM023REF /* AdminLinesManagementCore.swift */,
+				BCADM024REF /* AdminLinesManagementView.swift */,
+				BCADM025REF /* AdminGtfsAutoUpdateCore.swift */,
+				BCADM026REF /* AdminGtfsAutoUpdateView.swift */,
+				BCADM027REF /* AdminPriorityAlertsCore.swift */,
+				BCADM028REF /* AdminPriorityAlertsView.swift */,
+				BCADM029REF /* AdminNetworkBannerAlertsCore.swift */,
+				BCADM030REF /* AdminNetworkBannerAlertsView.swift */,
+				BCADM031REF /* AdminConditionalAlertsCore.swift */,
+				BCADM032REF /* AdminConditionalAlertsView.swift */,
+				BCADM057REF /* AdminInfoModalsView.swift */,
+				BCFB003REF /* AdminSpecialModalsCore.swift */,
+				BCFB004REF /* AdminSpecialModalsView.swift */,
+				BCADM033REF /* AdminKidnappingAlertsCore.swift */,
+				BCADM034REF /* AdminKidnappingAlertsView.swift */,
+				BCADM035REF /* AdminPermissionsCore.swift */,
+				BCADM036REF /* AdminPermissionsView.swift */,
+				BCADM039REF /* AdminMouvementSocialCore.swift */,
+				BCADM040REF /* AdminMouvementSocialView.swift */,
+				BCADM041REF /* AdminMouvementSocialEventsView.swift */,
+				BCADM042REF /* AdminTripsCore.swift */,
+				BCADM043REF /* AdminTripCancellationView.swift */,
+				BCADM044REF /* AdminStopSuppressionCore.swift */,
+				BCADM045REF /* AdminStopSuppressionView.swift */,
+				BCADM046REF /* AdminExceptionalTripsCore.swift */,
+				BCADM047REF /* AdminExceptionalTerminusView.swift */,
+				BCADM048REF /* AdminExceptionalDepartureView.swift */,
+				BCADM049REF /* AdminStopCitiesCore.swift */,
+				BCADM050REF /* AdminStopCitiesView.swift */,
+				BCADM051REF /* AdminSpecialScheduleCore.swift */,
+				BCADM052REF /* AdminSpecialScheduleView.swift */,
+				BCADM053REF /* AdminSurveyCore.swift */,
+				BCADM054REF /* AdminSurveyView.swift */,
+				BCADM055REF /* AdminOnlineUsersCore.swift */,
+				BCADM056REF /* AdminOnlineUsersView.swift */,
+			);
+			path = Admin;
+			sourceTree = "<group>";
+		};
+		BC000001000000000000C00B /* Map */ = {
+			isa = PBXGroup;
+			children = (
+				BCMAP001REF /* InteractivePlanView.swift */,
+			);
+			path = Map;
+			sourceTree = "<group>";
+		};
+		BC000001000000000000C00C /* MouvementSocial */ = {
+			isa = PBXGroup;
+			children = (
+				BCMS001REF /* MouvementSocialService.swift */,
+				BCMS002REF /* MouvementSocialBarView.swift */,
+				BCMS003REF /* MouvementSocialView.swift */,
+			);
+			path = MouvementSocial;
+			sourceTree = "<group>";
+		};
+		BC000001000000000000D001 /* Notifications */ = {
+			isa = PBXGroup;
+			children = (
+				BC000002000000000000D001 /* NotificationRouter.swift */,
+				BC000002000000000000D002 /* TripCancellationNotifier.swift */,
+				BC000002000000000000D003 /* SupabaseRealtimeClient.swift */,
+				BC000002000000000000D004 /* DeviceTokenService.swift */,
+				BC000002000000000000D005 /* InAppNotificationStore.swift */,
+				BC000002000000000000D006 /* NotificationInboxView.swift */,
+				BC000002000000000000D00A /* MissedPushCatchUp.swift */,
+				BCNOTIF002REF /* NotificationPreferencesStore.swift */,
+			);
+			path = Notifications;
+			sourceTree = "<group>";
+		};
+		BC000001000000000000E001 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				BC000002000000000000E001 /* BusLineTag.swift */,
+				BC000002000000000000E006 /* AdaptiveMarqueeText.swift */,
+				BC000002000000000000E002 /* LegalInfoViews.swift */,
+				BC000002000000000000E003 /* EditableProfileAvatar.swift */,
+				BC000002000000000000E004 /* RGPDBannerView.swift */,
+				BC000002000000000000E005 /* AuthErrorToast.swift */,
+				BCAUTH001REF /* AuthRequiredAlertOverlay.swift */,
+				BCCONF001REF /* ConfirmAlertOverlay.swift */,
+				BCNA001REF /* NaolibRealtimeIcon.swift */,
+				BCAD001REF /* AdBannerView.swift */,
+				BCNET002REF /* NetworkStatusBannerView.swift */,
+				BCKID001REF /* KidnappingAlertBarView.swift */,
+				BCSAFARI001REF /* SafariSheet.swift */,
+				BCPDF001REF /* CachedPDFViewer.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		BCAD003GRP /* AdMob */ = {
+			isa = PBXGroup;
+			children = (
+				BCAD005REF /* AdConsentManager.swift */,
+				BCAD002REF /* AppOpenAdManager.swift */,
+				BCAD004REF /* InterstitialAdManager.swift */,
+			);
+			path = AdMob;
+			sourceTree = "<group>";
+		};
+		BCCIT001GRP /* Cityway */ = {
+			isa = PBXGroup;
+			children = (
+				BCCIT001REF /* CitywayService.swift */,
+				BCIDFM001REF /* IDFMTransportSource.swift */,
+				BCPRIM002REF /* FavoriteTripIDFMRealtimeService.swift */,
+				BCTRNS001REF /* IDFMTransitService.swift */,
+				BCTRNS002REF /* IDFMRealtimeService.swift */,
+				BCTRNS003REF /* IDFMTransitJourneyResolver.swift */,
+				BCGTFS001REF /* IDFMGTFSService.swift */,
+				BCIDFMALERTREF /* IDFMTrafficService.swift */,
+				BCIDFMPUB01REF /* IDFMPublishedGTFSRealtime.swift */,
+				BCIDFMPOS01REF /* IDFMPublishedGTFSPositions.swift */,
+				BCGTFS002REF /* IDFMGTFSNativeSchedule.swift */,
+				BCPRIM001REF /* IDFMPrimService.swift */,
+				BCIDFMV02REF /* IDFMEstimatedVehicleJourney.swift */,
+		BCIDFMTL01REF /* IDFMTimelineVehicleProgress.swift */,
+				BCIDFMV01REF /* IDFMVehicleProgress.swift */,
+				BCCIT003REF /* CitywayPDFCache.swift */,
+				BCCIT004REF /* IleviaTimetableService.swift */,
+				BCCIT005REF /* AmetisTimetableService.swift */,
+				BCCIT006REF /* CitywaySDHVehicleService.swift */,
+				BCCIT007REF /* CitywayScheduleMapStore.swift */,
+				BCCIT008REF /* CitywayLineScheduleService.swift */,
+				BCCIT009REF /* GtfsLineScheduleService.swift */,
+			);
+			path = Cityway;
+			sourceTree = "<group>";
+		};
+		BCCP001GRP /* ConnectPlus */ = {
+			isa = PBXGroup;
+			children = (
+				BCCP001REF /* ConnectPlusStore.swift */,
+				BCCP002REF /* ConnectPlusMembershipCard.swift */,
+				BCCP003REF /* ConnectPlusView.swift */,
+				BCCP004REF /* ConnectPlusPromoModal.swift */,
+				BCCP005REF /* ConnectPlusSupportersView.swift */,
+				BCCP006REF /* ConnectPlusWeeklyPromoModal.swift */,
+				BCCP007REF /* ConnectPlusSyntheticSupporters.swift */,
+			);
+			path = ConnectPlus;
+			sourceTree = "<group>";
+		};
+		BCGA001GRP /* Analytics */ = {
+			isa = PBXGroup;
+			children = (
+				BCGA001REF /* GoogleAnalyticsService.swift */,
+			);
+			path = Analytics;
+			sourceTree = "<group>";
+		};
+		BCINF001GRP /* InfoModals */ = {
+			isa = PBXGroup;
+			children = (
+				BCINF001REF /* InfoModalsCore.swift */,
+			);
+			path = InfoModals;
+			sourceTree = "<group>";
+		};
+		BCITN001GRP /* Itinerary */ = {
+			isa = PBXGroup;
+			children = (
+				BCITN001REF /* ItineraryView.swift */,
+				BCITN002REF /* ItineraryViewModel.swift */,
+				BCITN003REF /* ItineraryService.swift */,
+				BCITN004REF /* ItineraryMapView.swift */,
+				BCITN005REF /* ItineraryModels.swift */,
+			);
+			path = Itinerary;
+			sourceTree = "<group>";
+		};
+		BCKEOL003GRP /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				BCKEOL001REF /* keol-shapes.json */,
+				BCIDFMSEEDREF /* idfm-lines.json */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		BCKEOL004GRP /* Maps */ = {
+			isa = PBXGroup;
+			children = (
+				BCKEOL002REF /* ManualNetworkShapes.swift */,
+			);
+			path = Maps;
+			sourceTree = "<group>";
+		};
+		BCTRAINCOREGRP /* Trains */ = {
+			isa = PBXGroup;
+			children = (
+				BCTRAIN001REF /* TrainModels.swift */,
+				BCTRAIN002REF /* TrainDataService.swift */,
+				BCTRAIN003REF /* TrainSchedulesService.swift */,
+				BCTRAIN008REF /* TrainRealtimeService.swift */,
+				BCTRAIN009REF /* GtfsRtDecoder.swift */,
+				BCTRAIN010REF /* SiriParser.swift */,
+			);
+			path = Trains;
+			sourceTree = "<group>";
+		};
+		BCTRAINFEATGRP /* Trains */ = {
+			isa = PBXGroup;
+			children = (
+				BCTRAIN004REF /* TrainComponents.swift */,
+				BCTRAIN005REF /* TrainItineraryView.swift */,
+				BCTRAIN006REF /* TrainRows.swift */,
+				BCTRAIN007REF /* TrainLineDetailView.swift */,
+			);
+			path = Trains;
+			sourceTree = "<group>";
+		};
+		BCUR001GRP /* UserReport */ = {
+			isa = PBXGroup;
+			children = (
+				BCUR001REF /* UserReportService.swift */,
+				BCUR002REF /* UserReportView.swift */,
+			);
+			path = UserReport;
+			sourceTree = "<group>";
+		};
+		BCWGT001GRP01 /* TUMWidget */ = {
+			isa = PBXGroup;
+			children = (
+				BCWGT008REF01 /* Assets.xcassets */,
+				BCWGT002REF01 /* TUMWidgetBundle.swift */,
+				BCWGT003REF01 /* FavoriteStopWidget.swift */,
+				BCGPSACT002REF /* AdminTripLiveGpsLiveActivity.swift */,
+				BCWGT005REF01 /* FavoriteStopWidgetView.swift */,
+				BCWGT006REF01 /* Info.plist */,
+				BCWGT007REF01 /* TUMWidget.entitlements */,
+			);
+			path = TUMWidget;
+			sourceTree = "<group>";
+		};
+		BCWGT010GRP01 /* TUMShared */ = {
+			isa = PBXGroup;
+			children = (
+				BCWGT010REF01 /* AppGroupConstants.swift */,
+				BCGPSACT001REF /* AdminTripLiveGpsActivity.swift */,
+				BCWGT024REF01 /* WidgetAccessGate.swift */,
+				BCWGT011REF01 /* SharedFavoritesStorage.swift */,
+				BCWLG001REF01 /* WidgetLogger.swift */,
+				BCWGT012REF01 /* WidgetScheduleFetcher.swift */,
+				BCBUS001REF /* BusScheduleModels.swift */,
+				BCBUS002REF /* BusScheduleService.swift */,
+				BCBUS003REF /* BusScheduleDiagnostics.swift */,
+				BCWGT021REF01 /* ManualStopSuppressionLookup.swift */,
+				BCWGT022REF01 /* SharedSuppressionCache.swift */,
+				BCWGT013REF01 /* FavoriteStop.swift */,
+				BCWGT004REF01 /* FavoriteStopIntent.swift */,
+				BCWGT020REF01 /* WidgetLogoResolver.swift */,
+			);
+			path = TUMShared;
+			sourceTree = "<group>";
+		};
+		2E7E53CE609CBF3316CB6F14 /* Contests */ = {
+			isa = PBXGroup;
+			children = (
+				A8F57BD26C57BF190316630D /* ContestModels.swift */,
+				2A53D66D066741A5D4B39A1B /* ContestRouter.swift */,
+				AC9DE05A0288469CD59C4D75 /* ContestService.swift */,
+				5E55DB41549E37F13D886983 /* ContestStore.swift */,
+			);
+			path = Contests;
+			sourceTree = "<group>";
+		};
+		5CBF3B9A87FB404B67D383D7 /* Contests */ = {
+			isa = PBXGroup;
+			children = (
+				F5C89266AEB922DC75B05BE0 /* ContestHomeBanner.swift */,
+				5E8F8B134B302760E73C1A8E /* ContestsView.swift */,
+			);
+			path = Contests;
+			sourceTree = "<group>";
+		};
+		EEE592BE9C5C86C18AACA4CF /* Favorites */ = {
+			isa = PBXGroup;
+			children = (
+				DC5A6B117F2A47B0BCF5D278 /* FavoriteTripRealtimeService.swift */,
+				6CB396E814464D1F94C2F338 /* FavoriteTripCreationPersistence.swift */,
+				DA9BC45FBD57CFB26F95A062 /* FavoriteTripCatalogService.swift */,
+				B56CBC81E676A26B72985F94 /* FavoriteTripCreationService.swift */,
+			);
+			path = Favorites;
+			sourceTree = "<group>";
+		};
+		837E60FE0ECD746838DF185C /* Favorites */ = {
+			isa = PBXGroup;
+			children = (
+				41EF10F84A12870F07ABC9EE /* AddFavoriteTripView.swift */,
+			);
+			path = Favorites;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8438138D20A9D4C000859740 /* TUM */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 843813A020A9D4C100859740 /* Build configuration list for PBXNativeTarget "TUM" */;
+			buildPhases = (
+				B918B35F1428759E095BF231 /* [CP] Check Pods Manifest.lock */,
+				8438138A20A9D4C000859740 /* Sources */,
+				8438138B20A9D4C000859740 /* Frameworks */,
+				8438138C20A9D4C000859740 /* Resources */,
+				846CC1AE20B16C2000CEA605 /* Embed Foundation Extensions */,
+				BD87643E5118F91BE6E158F4 /* [CP] Embed Pods Frameworks */,
+				E91735744B3914841D905132 /* [CP] Copy Pods Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				846CC1A920B16C2000CEA605 /* PBXTargetDependency */,
+				BCWGT001DEP01 /* PBXTargetDependency */,
+			);
+			name = TUM;
+			productName = SampleWebview;
+			productReference = 8438138E20A9D4C000859740 /* TUM.app */;
+			productType = "com.apple.product-type.application";
+		};
+		846CC1A220B16C2000CEA605 /* OneSignalNotificationServiceExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 846CC1AB20B16C2000CEA605 /* Build configuration list for PBXNativeTarget "OneSignalNotificationServiceExtension" */;
+			buildPhases = (
+				2D0711A054AB071769035A9C /* [CP] Check Pods Manifest.lock */,
+				846CC19F20B16C2000CEA605 /* Sources */,
+				846CC1A020B16C2000CEA605 /* Frameworks */,
+				846CC1A120B16C2000CEA605 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = OneSignalNotificationServiceExtension;
+			productName = OneSignalNotificationServiceExtension;
+			productReference = 846CC1A320B16C2000CEA605 /* OneSignalNotificationServiceExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		BCWGT001TGT01 /* TUMWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BCWGT001BCL01 /* Build configuration list for PBXNativeTarget "TUMWidgetExtension" */;
+			buildPhases = (
+				BCWGT001SRC01 /* Sources */,
+				BCWGT001FRM01 /* Frameworks */,
+				BCWGT001RES01 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TUMWidgetExtension;
+			productName = TUMWidgetExtension;
+			productReference = BCWGT001APPEX /* TUMWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		8438138620A9D4C000859740 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastSwiftUpdateCheck = 0900;
+				LastUpgradeCheck = 2620;
+				ORGANIZATIONNAME = Admin;
+				TargetAttributes = {
+					8438138D20A9D4C000859740 = {
+						CreatedOnToolsVersion = 9.0.1;
+					};
+					846CC1A220B16C2000CEA605 = {
+						CreatedOnToolsVersion = 9.0.1;
+					};
+					BCWGT001TGT01 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = 8438138920A9D4C000859740 /* Build configuration list for PBXProject "TUM" */;
+			compatibilityVersion = "Xcode 9.3";
+			developmentRegion = fr;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				fr,
+			);
+			mainGroup = 8438138520A9D4C000859740;
+			productRefGroup = 8438138F20A9D4C000859740 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8438138D20A9D4C000859740 /* TUM */,
+				846CC1A220B16C2000CEA605 /* OneSignalNotificationServiceExtension */,
+				BCWGT001TGT01 /* TUMWidgetExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8438138C20A9D4C000859740 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8438139C20A9D4C100859740 /* LaunchScreen.storyboard in Resources */,
+				8438139920A9D4C100859740 /* Assets.xcassets in Resources */,
+				BC000004000000000000F001 /* Logos in Resources */,
+				BCKEOL001BUILD /* keol-shapes.json in Resources */,
+				BCIDFMSEEDAPP /* idfm-lines.json in Resources */,
+				BCIMG001BUILD /* InfoImageTemplates in Resources */,
+				BCGA002BUILD /* GoogleService-Info.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		846CC1A120B16C2000CEA605 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BCWGT001RES01 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BCWGT008BLD01 /* Assets.xcassets in Resources */,
+				BCWGT009BLD01 /* Logos in Resources */,
+				BCIDFMSEEDWGT /* idfm-lines.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		2D0711A054AB071769035A9C /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-OneSignalNotificationServiceExtension-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		B918B35F1428759E095BF231 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-TUM-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		BD87643E5118F91BE6E158F4 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-TUM/Pods-TUM-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-TUM/Pods-TUM-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-TUM/Pods-TUM-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		E91735744B3914841D905132 /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-TUM/Pods-TUM-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-TUM/Pods-TUM-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-TUM/Pods-TUM-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8438138A20A9D4C000859740 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8B5D7C97A6B92464DECAD583 /* ContestsView.swift in Sources */,
+				04728364318441BBC35BBF21 /* ContestHomeBanner.swift in Sources */,
+				D33210EBE7B20CB5EF6F602C /* ContestStore.swift in Sources */,
+				69B031EBB900B9C9EAB6B9A9 /* ContestService.swift in Sources */,
+				CE6BD2D5343C658AC3074B9A /* ContestRouter.swift in Sources */,
+				2B530E0288CE0F8FA447701B /* ContestModels.swift in Sources */,
+				8438139220A9D4C100859740 /* AppDelegate.swift in Sources */,
+				BC000003000000000000A001 /* TUMApp.swift in Sources */,
+				BCWAI001BLD01 /* TUMWidgetAppIntents.swift in Sources */,
+				BCWGT004BLD02 /* FavoriteStopIntent.swift in Sources */,
+				BC000003000000000000B001 /* Config.swift in Sources */,
+				BCGTFSAPP03BUILD /* GTFSNetworkRegistry.swift in Sources */,
+				BCGTFSAPP02BUILD /* GTFSAppDataService.swift in Sources */,
+				BCGTFSAPP01BUILD /* GTFSPrototypeClient.swift in Sources */,
+				BC000003000000000000B006 /* KeychainHelper.swift in Sources */,
+				BC000003000000000000B00B /* BiometricAuthService.swift in Sources */,
+				BC000003000000000000B00C /* RememberedAccountStore.swift in Sources */,
+				BCBRAND001BUILD /* NetworkBrandColor.swift in Sources */,
+				BC000003000000000000B002 /* AuthStore.swift in Sources */,
+				BCNAT001BUILD /* NativeAppTrackingStore.swift in Sources */,
+				BCCIT001BUILD /* CitywayService.swift in Sources */,
+				BCIDFM001BUILD /* IDFMTransportSource.swift in Sources */,
+				BCPRIM002APP /* FavoriteTripIDFMRealtimeService.swift in Sources */,
+				BCTRNS001APP /* IDFMTransitService.swift in Sources */,
+				BCTRNS002APP /* IDFMRealtimeService.swift in Sources */,
+				BCTRNS003APP /* IDFMTransitJourneyResolver.swift in Sources */,
+				BCGTFS001APP /* IDFMGTFSService.swift in Sources */,
+				BCIDFMALERTAPP /* IDFMTrafficService.swift in Sources */,
+				BCIDFMPUB01APP /* IDFMPublishedGTFSRealtime.swift in Sources */,
+				BCIDFMPOS01APP /* IDFMPublishedGTFSPositions.swift in Sources */,
+				BCGTFS002APP /* IDFMGTFSNativeSchedule.swift in Sources */,
+				BCPRIM001APP /* IDFMPrimService.swift in Sources */,
+				BCIDFMV02BLD /* IDFMEstimatedVehicleJourney.swift in Sources */,
+		BCIDFMTL01BLD /* IDFMTimelineVehicleProgress.swift in Sources */,
+				BCIDFMV01BLD /* IDFMVehicleProgress.swift in Sources */,
+				BCCIT002BUILD /* CitywayTimetablesView.swift in Sources */,
+				BCCIT003BUILD /* CitywayPDFCache.swift in Sources */,
+				BCCIT004BUILD /* IleviaTimetableService.swift in Sources */,
+				BCCIT005BUILD /* AmetisTimetableService.swift in Sources */,
+				BCCIT006BUILD /* CitywaySDHVehicleService.swift in Sources */,
+				BCCIT007BUILD /* CitywayScheduleMapStore.swift in Sources */,
+				BCCIT008BUILD /* CitywayLineScheduleService.swift in Sources */,
+				BCCIT009BUILD /* GtfsLineScheduleService.swift in Sources */,
+				BCLNSCH001BUILD /* LineScheduleMapView.swift in Sources */,
+				BCLNSCH002BUILD /* LineScheduleDestination.swift in Sources */,
+				BCMAPREP001BUILD /* MapLiveReportService.swift in Sources */,
+				BCMAPREP002BUILD /* MapLiveReportViews.swift in Sources */,
+				BCADMGPS001BUILD /* AdminTripLiveGps.swift in Sources */,
+				BCGPSACT001BLD02 /* AdminTripLiveGpsActivity.swift in Sources */,
+				BCSAFARI001BUILD /* SafariSheet.swift in Sources */,
+				BCPDF001BUILD /* CachedPDFViewer.swift in Sources */,
+				BCGA001BUILD /* GoogleAnalyticsService.swift in Sources */,
+				BC000003000000000000B007 /* FrenchDepartments.swift in Sources */,
+				BC000003000000000000B008 /* RgpdConsentStore.swift in Sources */,
+				BC000003000000000000B009 /* AppReviewStore.swift in Sources */,
+				BCWN002BUILD /* WhatsNewStore.swift in Sources */,
+				BCFB001BUILD /* FacebookFollowPromoModal.swift in Sources */,
+				BCFB002BUILD /* SpecialModalsStore.swift in Sources */,
+				BCFB003BUILD /* AdminSpecialModalsCore.swift in Sources */,
+				BCFB004BUILD /* AdminSpecialModalsView.swift in Sources */,
+				BC000003000000000000B00A /* AppUpdateStore.swift in Sources */,
+				BCNET001BUILD /* NetworkMonitor.swift in Sources */,
+				BCADM001BUILD /* AdminPermissionsStore.swift in Sources */,
+				BCBC001BUILD /* BCryptTypes.swift in Sources */,
+				BCBC002BUILD /* BCryptError.swift in Sources */,
+				BCBC003BUILD /* Base64.swift in Sources */,
+				BCBC004BUILD /* Convenience.swift in Sources */,
+				BCBC005BUILD /* Export.swift in Sources */,
+				BCBC006BUILD /* Hash.swift in Sources */,
+				BCBC007BUILD /* Keys.swift in Sources */,
+				BCBC008BUILD /* Parser.swift in Sources */,
+				BCBC009BUILD /* Salt.swift in Sources */,
+				BCBC010BUILD /* Serializer.swift in Sources */,
+				BC000003000000000000B003 /* FavoritesStore.swift in Sources */,
+				BCADM002BUILD /* AdminMenu.swift in Sources */,
+				BCADM003BUILD /* AdminHomeView.swift in Sources */,
+				BCADM005BUILD /* AdminPinViews.swift in Sources */,
+				BCADM006BUILD /* AdminOperatorsView.swift in Sources */,
+				BCADM007BUILD /* AdminGtfsCalendarView.swift in Sources */,
+				BCADM008BUILD /* AdminUserReportsView.swift in Sources */,
+				BCADM009BUILD /* AdminMembersView.swift in Sources */,
+				BCADM010BUILD /* AdminDashboardView.swift in Sources */,
+				BCADM011BUILD /* InfoImageGeneratorCore.swift in Sources */,
+				BCADM012BUILD /* AdminInfoImageGeneratorView.swift in Sources */,
+				BCADM013BUILD /* InfoImageIconPaths.swift in Sources */,
+				BCADM014BUILD /* AdminVehiclesCore.swift in Sources */,
+				BCADM015BUILD /* AdminVehiclesView.swift in Sources */,
+				BCADM016BUILD /* AdminVehicleMonitoringCore.swift in Sources */,
+				BCADM017BUILD /* AdminVehicleMonitoringView.swift in Sources */,
+				BCADM018BUILD /* AdminVehicleTripDetailsView.swift in Sources */,
+				BCADM019BUILD /* AdminTripRouteBuilder.swift in Sources */,
+				BCADM020BUILD /* AdminDailyMonitoringView.swift in Sources */,
+				BCADM021BUILD /* AdminMonitoringStatsView.swift in Sources */,
+				BCADM022BUILD /* AdminSupportTicketsView.swift in Sources */,
+				BCADM023BUILD /* AdminLinesManagementCore.swift in Sources */,
+				BCADM024BUILD /* AdminLinesManagementView.swift in Sources */,
+				BCADM025BUILD /* AdminGtfsAutoUpdateCore.swift in Sources */,
+				BCADM026BUILD /* AdminGtfsAutoUpdateView.swift in Sources */,
+				BCADM027BUILD /* AdminPriorityAlertsCore.swift in Sources */,
+				BCADM028BUILD /* AdminPriorityAlertsView.swift in Sources */,
+				BCADM029BUILD /* AdminNetworkBannerAlertsCore.swift in Sources */,
+				BCADM030BUILD /* AdminNetworkBannerAlertsView.swift in Sources */,
+				BCADM031BUILD /* AdminConditionalAlertsCore.swift in Sources */,
+				BCADM032BUILD /* AdminConditionalAlertsView.swift in Sources */,
+				BCADM057BUILD /* AdminInfoModalsView.swift in Sources */,
+				BCBLOG001BUILD /* BlogModels.swift in Sources */,
+				BCBLOG002BUILD /* BlogService.swift in Sources */,
+				BCBLOG003BUILD /* BlogHTMLView.swift in Sources */,
+				BCBLOG004BUILD /* BlogsListView.swift in Sources */,
+				BCBLOG005BUILD /* BlogPostDetailView.swift in Sources */,
+				BCBLOG006BUILD /* BlogShareBar.swift in Sources */,
+				BCINF001BUILD /* InfoModalsCore.swift in Sources */,
+				BCADM033BUILD /* AdminKidnappingAlertsCore.swift in Sources */,
+				BCADM034BUILD /* AdminKidnappingAlertsView.swift in Sources */,
+				BCADM035BUILD /* AdminPermissionsCore.swift in Sources */,
+				BCADM036BUILD /* AdminPermissionsView.swift in Sources */,
+				BCADM039BUILD /* AdminMouvementSocialCore.swift in Sources */,
+				BCADM040BUILD /* AdminMouvementSocialView.swift in Sources */,
+				BCADM041BUILD /* AdminMouvementSocialEventsView.swift in Sources */,
+				BCMS001BUILD /* MouvementSocialService.swift in Sources */,
+				BCMS002BUILD /* MouvementSocialBarView.swift in Sources */,
+				BCMS003BUILD /* MouvementSocialView.swift in Sources */,
+				BCADM042BUILD /* AdminTripsCore.swift in Sources */,
+				BCADM043BUILD /* AdminTripCancellationView.swift in Sources */,
+				BCADM044BUILD /* AdminStopSuppressionCore.swift in Sources */,
+				BCADM045BUILD /* AdminStopSuppressionView.swift in Sources */,
+				BCADM046BUILD /* AdminExceptionalTripsCore.swift in Sources */,
+				BCADM047BUILD /* AdminExceptionalTerminusView.swift in Sources */,
+				BCADM048BUILD /* AdminExceptionalDepartureView.swift in Sources */,
+				BCADM049BUILD /* AdminStopCitiesCore.swift in Sources */,
+				BCADM050BUILD /* AdminStopCitiesView.swift in Sources */,
+				BCADM051BUILD /* AdminSpecialScheduleCore.swift in Sources */,
+				BCADM052BUILD /* AdminSpecialScheduleView.swift in Sources */,
+				BCADM053BUILD /* AdminSurveyCore.swift in Sources */,
+				BCADM054BUILD /* AdminSurveyView.swift in Sources */,
+				BCADM055BUILD /* AdminOnlineUsersCore.swift in Sources */,
+				BCADM056BUILD /* AdminOnlineUsersView.swift in Sources */,
+				BC000003000000000000B004 /* SupabaseService.swift in Sources */,
+				BCKEOL002BUILD /* ManualNetworkShapes.swift in Sources */,
+				BC000003000000000000B005 /* Models.swift in Sources */,
+				BC000003000000000000C001 /* MainTabView.swift in Sources */,
+				BC000003000000000000C002 /* HomeView.swift in Sources */,
+				BC000003000000000000C003 /* HomeViewModel.swift in Sources */,
+				BC000003000000000000C012 /* HomeOnboardingView.swift in Sources */,
+				BCWN001BUILD /* WhatsNewView.swift in Sources */,
+				BCNOTIF001BUILD /* RouteFromNotificationView.swift in Sources */,
+				BC000003000000000000C004 /* LinesView.swift in Sources */,
+				BCINF003BUILD /* InfoModalOverlay.swift in Sources */,
+				BC000003000000000000C005 /* StopsListView.swift in Sources */,
+				BC000003000000000000C00A /* DirectionView.swift in Sources */,
+				BCNETMAP002 /* NetworkInteractiveMapView.swift in Sources */,
+				BCMAP001BUILD /* InteractivePlanView.swift in Sources */,
+				BCITN001BUILD /* ItineraryView.swift in Sources */,
+				BCITN002BUILD /* ItineraryViewModel.swift in Sources */,
+				BCITN003BUILD /* ItineraryService.swift in Sources */,
+				BCITN004BUILD /* ItineraryMapView.swift in Sources */,
+				BCITN005BUILD /* ItineraryModels.swift in Sources */,
+				BC000003000000000000C006 /* TimetableView.swift in Sources */,
+				BCSHAPE001BLD /* TripShapeMatcher.swift in Sources */,
+				BCEXC001BLD /* ExceptionalTripAdjustments.swift in Sources */,
+				BCEXC002BLD /* OiseMobDisruptionSkippedStops.swift in Sources */,
+				BC000003000000000000C00B /* RouteMapView.swift in Sources */,
+				BC000003000000000000C00D /* StopScheduleView.swift in Sources */,
+				BCTRAIN001BLD /* TrainModels.swift in Sources */,
+				BCTRAIN002BLD /* TrainDataService.swift in Sources */,
+				BCTRAIN003BLD /* TrainSchedulesService.swift in Sources */,
+				BCTRAIN004BLD /* TrainComponents.swift in Sources */,
+				BCTRAIN005BLD /* TrainItineraryView.swift in Sources */,
+				BCTRAIN006BLD /* TrainRows.swift in Sources */,
+				BCTRAIN007BLD /* TrainLineDetailView.swift in Sources */,
+				BCTRAIN008BLD /* TrainRealtimeService.swift in Sources */,
+				BCTRAIN009BLD /* GtfsRtDecoder.swift in Sources */,
+				BCTRAIN010BLD /* SiriParser.swift in Sources */,
+				BCBUS001BLD02 /* BusScheduleModels.swift in Sources */,
+				BCBUS002BLD02 /* BusScheduleService.swift in Sources */,
+				BCBUS003BLD02 /* BusScheduleDiagnostics.swift in Sources */,
+				BCBUS004BLD02 /* BusSchedulePilotStatusView.swift in Sources */,
+				BCBUS005BLD02 /* StorageNetworkTestView.swift in Sources */,
+				BCADM037BUILD /* TimetableAdminBar.swift in Sources */,
+				BCFT001BUILD /* FavoriteTripModal.swift in Sources */,
+				3F4D4CAA17B534F91BD14D88 /* FavoriteTripCatalogService.swift in Sources */,
+				F517943A67A5A289E6044D75 /* FavoriteTripCreationService.swift in Sources */,
+				1FF8BE863A8F4485AF6B1C01 /* FavoriteTripRealtimeService.swift in Sources */,
+				2419B3FE2C854731879E0E51 /* FavoriteTripCreationPersistence.swift in Sources */,
+				4F5971C7B76E4374B1F6C456 /* AddFavoriteTripView.swift in Sources */,
+				BCADM038BUILD /* TripAdminCore.swift in Sources */,
+				BCCP001BUILD /* ConnectPlusStore.swift in Sources */,
+				BCCP002BUILD /* ConnectPlusMembershipCard.swift in Sources */,
+				BCCP003BUILD /* ConnectPlusView.swift in Sources */,
+				BCCP004BUILD /* ConnectPlusPromoModal.swift in Sources */,
+				BCCP005BUILD /* ConnectPlusSupportersView.swift in Sources */,
+				BCCP006BUILD /* ConnectPlusWeeklyPromoModal.swift in Sources */,
+				BCCP007BUILD /* ConnectPlusSyntheticSupporters.swift in Sources */,
+				BCAD002BUILD /* AppOpenAdManager.swift in Sources */,
+				BCAD004BUILD /* InterstitialAdManager.swift in Sources */,
+				BCAD005BUILD /* AdConsentManager.swift in Sources */,
+				BCUR001BUILD /* UserReportService.swift in Sources */,
+				BCUR002BUILD /* UserReportView.swift in Sources */,
+				BC000003000000000000C007 /* AlertsView.swift in Sources */,
+				BCKID002BUILD /* KidnappingAlertDetailsView.swift in Sources */,
+				BCKID001BUILD /* KidnappingAlertBarView.swift in Sources */,
+				BC000003000000000000C008 /* ProfileView.swift in Sources */,
+				BC000003000000000000C009 /* AuthView.swift in Sources */,
+				BC000003000000000000C010 /* RegisterView.swift in Sources */,
+				BC000003000000000000C011 /* PrivacyPolicyView.swift in Sources */,
+				BC000003000000000000C00C /* SplashView.swift in Sources */,
+				BC000003000000000000D001 /* NotificationRouter.swift in Sources */,
+				BC000003000000000000D002 /* TripCancellationNotifier.swift in Sources */,
+				BC000003000000000000D003 /* SupabaseRealtimeClient.swift in Sources */,
+				BC000003000000000000D004 /* DeviceTokenService.swift in Sources */,
+				BC000003000000000000D005 /* InAppNotificationStore.swift in Sources */,
+				BC000003000000000000D006 /* NotificationInboxView.swift in Sources */,
+				BC000003000000000000D00A /* MissedPushCatchUp.swift in Sources */,
+				BCNOTIF002BUILD /* NotificationPreferencesStore.swift in Sources */,
+				BC000003000000000000E001 /* BusLineTag.swift in Sources */,
+				BC000003000000000000E006 /* AdaptiveMarqueeText.swift in Sources */,
+				BC000003000000000000E002 /* LegalInfoViews.swift in Sources */,
+				BC000003000000000000E003 /* EditableProfileAvatar.swift in Sources */,
+				BC000003000000000000E004 /* RGPDBannerView.swift in Sources */,
+				BC000003000000000000E005 /* AuthErrorToast.swift in Sources */,
+				BCAUTH001BUILD /* AuthRequiredAlertOverlay.swift in Sources */,
+				BCCONF001BUILD /* ConfirmAlertOverlay.swift in Sources */,
+				BCNA001BUILD /* NaolibRealtimeIcon.swift in Sources */,
+				BCAD001BUILD /* AdBannerView.swift in Sources */,
+				BCNET002BUILD /* NetworkStatusBannerView.swift in Sources */,
+				BC000003000000000000C00E /* SupportTicketsView.swift in Sources */,
+				BC000003000000000000C00F /* TicketDetailView.swift in Sources */,
+				BCWGT010BLD02 /* AppGroupConstants.swift in Sources */,
+				BCWGT024BLD02 /* WidgetAccessGate.swift in Sources */,
+				BCWGT011BLD02 /* SharedFavoritesStorage.swift in Sources */,
+				BCWLG001BLD02 /* WidgetLogger.swift in Sources */,
+				BCWGT022BLD02 /* SharedSuppressionCache.swift in Sources */,
+				BCWGT013BLD02 /* FavoriteStop.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		846CC19F20B16C2000CEA605 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				846CC1A620B16C2000CEA605 /* NotificationService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BCWGT001SRC01 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BCGTFSWGT01BUILD /* GTFSPrototypeClient.swift in Sources */,
+				BCGTFSWGT02BUILD /* GTFSAppDataService.swift in Sources */,
+				BCGTFSWGT03BUILD /* GTFSNetworkRegistry.swift in Sources */,
+				BCWGT002BLD01 /* TUMWidgetBundle.swift in Sources */,
+				BCWGT003BLD01 /* FavoriteStopWidget.swift in Sources */,
+				BCGPSACT002BLD01 /* AdminTripLiveGpsLiveActivity.swift in Sources */,
+				BCGPSACT001BLD01 /* AdminTripLiveGpsActivity.swift in Sources */,
+				BCWGT004BLD01 /* FavoriteStopIntent.swift in Sources */,
+				BCWGT005BLD01 /* FavoriteStopWidgetView.swift in Sources */,
+				BCWGT010BLD01 /* AppGroupConstants.swift in Sources */,
+				BCWGT024BLD01 /* WidgetAccessGate.swift in Sources */,
+				BCWGT011BLD01 /* SharedFavoritesStorage.swift in Sources */,
+				BCWLG001BLD01 /* WidgetLogger.swift in Sources */,
+				BCWGT012BLD01 /* WidgetScheduleFetcher.swift in Sources */,
+				BCBUS001BLD01 /* BusScheduleModels.swift in Sources */,
+				BCBUS002BLD01 /* BusScheduleService.swift in Sources */,
+				BCBUS003BLD01 /* BusScheduleDiagnostics.swift in Sources */,
+				BCWGT021BLD01 /* ManualStopSuppressionLookup.swift in Sources */,
+				BCWGT022BLD01 /* SharedSuppressionCache.swift in Sources */,
+				BCWGT013BLD01 /* FavoriteStop.swift in Sources */,
+				BCWGT020BLD01 /* WidgetLogoResolver.swift in Sources */,
+				BCWGT014BLD01 /* Config.swift in Sources */,
+				BCWGT016BLD01 /* SupabaseService.swift in Sources */,
+				BCIDFM002BUILD /* IDFMTransportSource.swift in Sources */,
+				BCPRIM001WGT /* IDFMPrimService.swift in Sources */,
+				BCGTFS001WGT /* IDFMGTFSService.swift in Sources */,
+				BCIDFMPUB01WGT /* IDFMPublishedGTFSRealtime.swift in Sources */,
+				BCWGT023BLD01 /* ManualNetworkShapes.swift in Sources */,
+				BCWGT017BLD01 /* KeychainHelper.swift in Sources */,
+				BCWGT018BLD01 /* Models.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		846CC1A920B16C2000CEA605 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 846CC1A220B16C2000CEA605 /* OneSignalNotificationServiceExtension */;
+			targetProxy = 846CC1A820B16C2000CEA605 /* PBXContainerItemProxy */;
+		};
+		BCWGT001DEP01 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BCWGT001TGT01 /* TUMWidgetExtension */;
+			targetProxy = BCWGT001PRX01 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		8438139A20A9D4C100859740 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				8438139B20A9D4C100859740 /* Base */,
+				EB4D394C2C85EBB6001B8BB7 /* fr */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		8438139E20A9D4C100859740 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = R9K8HSB749;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		8438139F20A9D4C100859740 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = R9K8HSB749;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		843813A120A9D4C100859740 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = B5B5A10E2FFC9EFD82C4CE2F /* Pods-TUM.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = TUM/TUM.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 51;
+				ENABLE_BITCODE = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "$(SRCROOT)/TUM/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Bus Connect";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.navigation";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 5.11;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bustum.app;
+				PRODUCT_NAME = TUM;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		843813A220A9D4C100859740 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = EA2712E14DC43A3799AE251B /* Pods-TUM.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = TUM/TUM.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 51;
+				ENABLE_BITCODE = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "$(SRCROOT)/TUM/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Bus Connect";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.navigation";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 5.11;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bustum.app;
+				PRODUCT_NAME = TUM;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		846CC1AC20B16C2000CEA605 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 9F378F04FBB9EDF332AED914 /* Pods-OneSignalNotificationServiceExtension.debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 51;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = OneSignalNotificationServiceExtension/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 5.11;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bustum.app.OneSignalNotificationServiceExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		846CC1AD20B16C2000CEA605 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E54BB3DFCD80D492775444EA /* Pods-OneSignalNotificationServiceExtension.release.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 51;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = OneSignalNotificationServiceExtension/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 5.11;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bustum.app.OneSignalNotificationServiceExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		BCWGT001DBG01 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = TUMWidget/TUMWidget.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 51;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = TUMWidget/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 5.11;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bustum.app.TUMWidgetExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) WIDGET_EXTENSION";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		BCWGT001REL01 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = TUMWidget/TUMWidget.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 51;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = TUMWidget/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 5.11;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bustum.app.TUMWidgetExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) WIDGET_EXTENSION";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		8438138920A9D4C000859740 /* Build configuration list for PBXProject "TUM" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8438139E20A9D4C100859740 /* Debug */,
+				8438139F20A9D4C100859740 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		843813A020A9D4C100859740 /* Build configuration list for PBXNativeTarget "TUM" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				843813A120A9D4C100859740 /* Debug */,
+				843813A220A9D4C100859740 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		846CC1AB20B16C2000CEA605 /* Build configuration list for PBXNativeTarget "OneSignalNotificationServiceExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				846CC1AC20B16C2000CEA605 /* Debug */,
+				846CC1AD20B16C2000CEA605 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BCWGT001BCL01 /* Build configuration list for PBXNativeTarget "TUMWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BCWGT001DBG01 /* Debug */,
+				BCWGT001REL01 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 8438138620A9D4C000859740 /* Project object */;
+}

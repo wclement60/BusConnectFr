@@ -1,0 +1,22 @@
+[
+  {
+    "id": "KOI239043",
+    "nextIndex": 9,
+    "stop": "Brichebay",
+    "passed": 9,
+    "status": "ready",
+    "metersToNext": 0,
+    "diagramPosition": 9,
+    "progress": 54.82357100201569
+  },
+  {
+    "id": "TAC306",
+    "nextIndex": 24,
+    "stop": "Mercières",
+    "passed": 24,
+    "status": "ready",
+    "metersToNext": 477.7649644653102,
+    "diagramPosition": 23.3716039909663,
+    "progress": 85.92664794092425
+  }
+]

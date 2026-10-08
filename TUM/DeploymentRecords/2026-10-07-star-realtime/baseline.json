@@ -1,0 +1,14 @@
+{
+  "deployment": "dpl_55kyrX7ZoiWZWpdVpbGXEmmJGH94",
+  "files": {
+    "src/app/api/plan-interactif/vehicle-stops/route.ts": "56219a177cb226a34a40c57181aa43f62e6e44d35f5c739009f4e1ba20a593d0",
+    "src/components/interactive-map/VehicleTimeline.tsx": "e30b3fd436a7db3ef1a7631667d5bf29c4ec1acfe104c85dd268a374be73b57f",
+    "src/lib/interactiveMap/types.ts": "c8ac1330f47de248437b2443a9741cfa6d21f9e88396688239106696ba92ae33",
+    "src/lib/interactiveMap/liveUpdates.ts": "392ca022f5431cbe417a196440ec735a013cb24b91b4363cffa771d1472dc0f4",
+    "src/lib/interactiveMap/journeyPresentation.ts": "9b25345a0770e7691738e5f797021fe40e7bd33ac34dca7450a8e1c3c1874bd1",
+    "src/lib/interactiveMap/catalog.ts": "2e4922725ea9716b85c87c016f38829c281b9bc0381e8fd49d33a68e9b2c783b",
+    "src/lib/interactiveMap/timeline.ts": "c09a05fc16ca8635fae23b538a986448434afde38fdadd41a2d725dbd2e4f68b",
+    "src/lib/interactiveMap/publicData.ts": "f033efc039a4719724a4b940fa0cacb2580b8aa5b231d21cc6ada7ad1f2e1673",
+    "src/lib/interactiveMap/gtfsTripUpdates.ts": null
+  }
+}

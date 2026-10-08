@@ -1,0 +1,351 @@
+{
+  "deployment": "dpl_55kyrX7ZoiWZWpdVpbGXEmmJGH94",
+  "baseline": "dpl_7qn3p3rFLaGxPsDsHmPHS3zmhb2D",
+  "changes": [
+    {
+      "path": "src/app/api/plan-interactif/vehicle-journey/route.ts",
+      "sha1": "578b8de5b274747479a55fbb6c67c3c9fb6b5f01",
+      "baselineSha1": "73c5d292431465f4f43e8e994390456960f8bd6c"
+    },
+    {
+      "path": "src/components/LineDetailView.tsx",
+      "sha1": "a77585844921aa915d17d13f4d3faec9ac192ec1",
+      "baselineSha1": "b10c13ded946edfd0482c3333694f42a55ab4eb2"
+    },
+    {
+      "path": "src/components/TripRouteMap.tsx",
+      "sha1": "3ae145c8b9929730f65dedf8d8f2bdfa3db7d6a4",
+      "baselineSha1": "4e0dc636d286dcfcb6f39315fbf3d1ebda89367d"
+    },
+    {
+      "path": "src/components/TripTimelineView.tsx",
+      "sha1": "70c3968c8a728ef2f97b509e11208cdf63a7403f",
+      "baselineSha1": "cdf613707f744d9c76f62a9742cb00ea3137ccf2"
+    },
+    {
+      "path": "src/components/interactive-map/InteractivePlan.tsx",
+      "sha1": "ce4f6f9894461a5f1ae933a4774f1ecc3d75daef",
+      "baselineSha1": "f858a49d0a6c6c65003cc7fca95f7076a6d592fa"
+    },
+    {
+      "path": "src/components/interactive-map/VehicleTimeline.tsx",
+      "sha1": "76ac4c6d94dd95e09a14864b0231cca3a93cec26",
+      "baselineSha1": "227a7657115e530d56d539f5912b9fa4585f0e68"
+    },
+    {
+      "path": "src/components/support/SupportTickets.tsx",
+      "sha1": "ae3f12584fe37a0ab48d1a2d720d267a59982f9e",
+      "baselineSha1": "20af2d915424e82c78058ad76433c34f670f6ea1"
+    },
+    {
+      "path": "src/hooks/useVehicleJourney.ts",
+      "sha1": "981c87dd1a459754bc937e78bf4030335c2c7c43",
+      "baselineSha1": "9f91a1b257a7a75139f18ae765394b36bbb2fa58"
+    },
+    {
+      "path": "src/lib/cityLines.ts",
+      "sha1": "af5e95662e8f542a854a2a3bc390f3d21a63b60f",
+      "baselineSha1": "693d14cf08cdeeabc6397922e611cdf8147c6f9a"
+    },
+    {
+      "path": "src/lib/cityRoutes.ts",
+      "sha1": "fb2a96b8ac77839533fc39fc95b2328bc55d2969",
+      "baselineSha1": "3868c753e90ea0f229c36f4f84de89d13a486a51"
+    },
+    {
+      "path": "src/lib/departures.ts",
+      "sha1": "7c610e2566bed74c71ab2d22111a11a7ee393a1d",
+      "baselineSha1": "fa7d748563a04359a5cce26e6863ef19c19c589b"
+    },
+    {
+      "path": "src/lib/favorites.ts",
+      "sha1": "2749ee21946d6021265af40cdf5f0cd6642bd2b0",
+      "baselineSha1": "b0fe1378a9db3419f9c7e01bccfbc38774a276ce"
+    },
+    {
+      "path": "src/lib/gtfs/catalog.ts",
+      "sha1": "d6d404d9233b6cf34ee0e2dbe0a6f0d8b2c65939",
+      "baselineSha1": null
+    },
+    {
+      "path": "src/lib/gtfs/disruptions.ts",
+      "sha1": "6be9958a817252a2acaecbadaf55aea091b71e4c",
+      "baselineSha1": null
+    },
+    {
+      "path": "src/lib/gtfs/public.ts",
+      "sha1": "5f3cdf5c5f20d63c95a2b952d64c0ad6598c2e20",
+      "baselineSha1": null
+    },
+    {
+      "path": "src/lib/interactiveMap/catalog.ts",
+      "sha1": "43f14ca002aeb4a9f30a92eba3af8cc9a31228f1",
+      "baselineSha1": "6da6187f813fc8d410c60acdecd654674199895f"
+    },
+    {
+      "path": "src/lib/interactiveMap/geometry.ts",
+      "sha1": "dea4237dfa359a6b90927d7325e98adc0021f4ef",
+      "baselineSha1": "bfd0cd49c741fde9689ebef671383242645f923d"
+    },
+    {
+      "path": "src/lib/interactiveMap/journey.ts",
+      "sha1": "9afee0857848187c3ba308dcfa6046a4164f037b",
+      "baselineSha1": "165a7bad93a7e36cb2540c57b5a088e8632ba133"
+    },
+    {
+      "path": "src/lib/interactiveMap/journeyLoader.ts",
+      "sha1": "7a7caf0d07dab7d7e2f0ad8215c2c93b01c6017f",
+      "baselineSha1": "a82c22af7fe873f556533d109ac4cd46d29a6422"
+    },
+    {
+      "path": "src/lib/interactiveMap/journeyPresentation.ts",
+      "sha1": "eb98e08ba8b07d2bc45921d1dee8e9f11b18e9ab",
+      "baselineSha1": "9a4690333e553d14ff630e309e465490b4baf328"
+    },
+    {
+      "path": "src/lib/interactiveMap/journeyStopDetails.ts",
+      "sha1": "677f2829e8383e310a67ebc25fd76ca76a0997d2",
+      "baselineSha1": "a8d771759c3df6ae8d9c3e5e04442fc639bda12e"
+    },
+    {
+      "path": "src/lib/interactiveMap/lines.ts",
+      "sha1": "eb589e8b13065076fd87151474d245a213ccc15b",
+      "baselineSha1": "d08b191ffdd0a25e8c55456bfa4dd70456f44af7"
+    },
+    {
+      "path": "src/lib/interactiveMap/networkGeometry.ts",
+      "sha1": "bd2f1d1dc14452b8094c4bc00fb802886b0c889e",
+      "baselineSha1": "b282e34bbda2da494918e9dbb4881ea40b82342a"
+    },
+    {
+      "path": "src/lib/interactiveMap/publicData.ts",
+      "sha1": "4d4d90b41a49c7748da911e51cd70a1717d0c800",
+      "baselineSha1": null
+    },
+    {
+      "path": "src/lib/interactiveMap/realtime.ts",
+      "sha1": "7b2da9c640872ca8b8f0a88cd410c2397b5974c4",
+      "baselineSha1": "bde8afaabeed924382322038fc0b570453f5bc2d"
+    },
+    {
+      "path": "src/lib/interactiveMap/timelinePresentation.ts",
+      "sha1": "97796a1c7d7450879d0cc10cee86ab689966d111",
+      "baselineSha1": "a5764534477479c9089a1d082259a8bc0548547b"
+    },
+    {
+      "path": "src/lib/interactiveMap/types.ts",
+      "sha1": "16e69763cc1e9bd1f275b447044c263db75e834d",
+      "baselineSha1": "6529c4d737f9344e5a2115a1b78088d6197fe48b"
+    },
+    {
+      "path": "src/lib/itineraires/nearbyStops.ts",
+      "sha1": "3dc5fceb0427a4c418d7ceb00ccdcbd8338def7d",
+      "baselineSha1": "708a52e927bebcdff5d369d01fa8374a00ad47d1"
+    },
+    {
+      "path": "src/lib/itineraires/placeSearch.ts",
+      "sha1": "3a355778f569c0e7cefd32dcf4cd705fa3051d0d",
+      "baselineSha1": "4362698028aa8925e8f0ec1979e0458695bb5b48"
+    },
+    {
+      "path": "src/lib/itineraires/preferredJourney.ts",
+      "sha1": "b4f452ea1661f9adab52ba919da830ae61b9f797",
+      "baselineSha1": "fea3b471e2b454fb1500dab1d13cfe701b57b3be"
+    },
+    {
+      "path": "src/lib/journeyNextDepartures.ts",
+      "sha1": "61eddc1c6c327423817efcb7004900c70b6e5dff",
+      "baselineSha1": "f1243179b810779ca0a1194cc2cdf09d3a307b64"
+    },
+    {
+      "path": "src/lib/journeyPlanner.ts",
+      "sha1": "9aa552ef5b3e0841b6b6bd8113404c0a61fb0bf6",
+      "baselineSha1": "de1e18773501d2d01ef4208611b4798a3161a088"
+    },
+    {
+      "path": "src/lib/journeyPlannerTypes.ts",
+      "sha1": "6c5e9d46d21d748ea34d200bc1f0d0e0135e5547",
+      "baselineSha1": "cfcce01309e67cf7f19c5d8463af2d9fff654bf4"
+    },
+    {
+      "path": "src/lib/journeyPublished.ts",
+      "sha1": "a5bcde669711fdfceae553dfe0d69211783b923c",
+      "baselineSha1": null
+    },
+    {
+      "path": "src/lib/journeyShapes.ts",
+      "sha1": "4dfff4f8468a07f0b17ba0fcfdf5454f8d2f929c",
+      "baselineSha1": "a9ed0289be16058edd2692ce70f2c8cec12a31a7"
+    },
+    {
+      "path": "src/lib/liveTrafficServer.ts",
+      "sha1": "e1067f823d1056ae44514c21bd3e4a2f2ef3e4c5",
+      "baselineSha1": "da074874ff34a4e9a3689dd513597b67576e782f"
+    },
+    {
+      "path": "src/lib/rentree/busConnections.ts",
+      "sha1": "d9b35f3e4668a4d240de9d5dd11a1c824a48272d",
+      "baselineSha1": "679accc434a4856c9cd4867ceaf05357f213b9cf"
+    },
+    {
+      "path": "src/lib/rentree/citywayTrips.ts",
+      "sha1": "ddc2224b1920819829014b2e78b9b23d45974be4",
+      "baselineSha1": "123d8af04b0ce212473dc88baf415ff404bd26e3"
+    },
+    {
+      "path": "src/lib/rentree/feederToStation.ts",
+      "sha1": "bcfb25d1507eedf53eec5d5e5e99e892087b79b5",
+      "baselineSha1": "08fbb27cda89d50fe61d17a484941412e4122803"
+    },
+    {
+      "path": "src/lib/rentree/nearbyLines.ts",
+      "sha1": "e8d8e23fcd052a11039224acd9abf34f8602178a",
+      "baselineSha1": "0a2698163b4c5d70f70401037f85ea4a74fd5d94"
+    },
+    {
+      "path": "src/lib/rentree/published.ts",
+      "sha1": "e6f2295e7a5ec4007fe1ef07f2204490f15ef831",
+      "baselineSha1": null
+    },
+    {
+      "path": "tests/city-line-catalog.test.cjs",
+      "sha1": "1b4fc872be345946b86b4303c63d35a95bcf788b",
+      "baselineSha1": "4032171848a15bede6702fd654f4ededd372ba1b"
+    },
+    {
+      "path": "tests/fixtures/star-undated-map-trip.json",
+      "sha1": "87e34f5d2dc2e412f0d59ebc992833422df37167",
+      "baselineSha1": null
+    },
+    {
+      "path": "tests/gtfs-public-catalog-favorites.test.cjs",
+      "sha1": "e05ec88d6de8199d7282926023bd9f730f74cbed",
+      "baselineSha1": null
+    },
+    {
+      "path": "tests/gtfs-public-departures.test.cjs",
+      "sha1": "3e875ca07916ab9c933c627040889034e9768927",
+      "baselineSha1": null
+    },
+    {
+      "path": "tests/gtfs-public-disruptions.test.cjs",
+      "sha1": "31eb6e345bc1ce2db4115f6237204c1678870875",
+      "baselineSha1": null
+    },
+    {
+      "path": "tests/gtfs-public.test.cjs",
+      "sha1": "958b8ef5cb969719cb3468ac9ff155bb6b9596ed",
+      "baselineSha1": null
+    },
+    {
+      "path": "tests/interactive-map-catalog.test.cjs",
+      "sha1": "7ca8067244db842cf4d90bf53527289fe238417b",
+      "baselineSha1": "e042a8f6ceeb1e1e650ebf8df5fa698eed2adb6f"
+    },
+    {
+      "path": "tests/interactive-map-continuous-client.test.cjs",
+      "sha1": "b6b430ed2ec6e34041a00fb18f692b8b36e605c2",
+      "baselineSha1": "13b605775d647209a5fa092b56471dd55f5e7158"
+    },
+    {
+      "path": "tests/interactive-map-geometry.test.cjs",
+      "sha1": "2e3f59c0b1e03f9d610314915483c5830f907f97",
+      "baselineSha1": "1374b4cb086f1b105644427115885e04284bca14"
+    },
+    {
+      "path": "tests/interactive-map-journey-client.test.cjs",
+      "sha1": "3564795f3ae0c13c0fd4586c451fd383455785a9",
+      "baselineSha1": "0e39abba4d680212aeec8d9154ba3066739878de"
+    },
+    {
+      "path": "tests/interactive-map-journey-loader.test.cjs",
+      "sha1": "c2bdaa0cf5fb128ec83fbc17e2ed444a54f33d89",
+      "baselineSha1": "4ac715c471c32b6510b0573b523c38e153e800e6"
+    },
+    {
+      "path": "tests/interactive-map-journey-presentation.test.cjs",
+      "sha1": "bf0701aa0414bb429fe2cc7e3f6c16dc17b36acb",
+      "baselineSha1": "f5bd35963662f2895db4229035372012977b18f7"
+    },
+    {
+      "path": "tests/interactive-map-journey-stop-details.test.cjs",
+      "sha1": "c00219d0aff89b171b68732b54abfcd58506e3cb",
+      "baselineSha1": "362988771635619c762a3e73a93a32665051b582"
+    },
+    {
+      "path": "tests/interactive-map-journey.test.cjs",
+      "sha1": "82815b0f95f9653fc8b5a3bbc207048c6279ac36",
+      "baselineSha1": "5a6c98dd539fd2dba3f0d4d6d91e391e32d67312"
+    },
+    {
+      "path": "tests/interactive-map-lines.test.cjs",
+      "sha1": "e232952669f47870d8e7ec99d926853ebdd0de56",
+      "baselineSha1": "9e663313e07776550e430c7ba4d773ce65e7d3c1"
+    },
+    {
+      "path": "tests/interactive-map-network-geometry.test.cjs",
+      "sha1": "ca272a38f2943827bb8b03368e4a2fb848a54e5e",
+      "baselineSha1": "db7d366c44ceb7f040d00df8b6d5e335bc1b8049"
+    },
+    {
+      "path": "tests/interactive-map-public-gtfs.test.cjs",
+      "sha1": "673bd1fee469697394eb54f353141433df243b6f",
+      "baselineSha1": null
+    },
+    {
+      "path": "tests/interactive-map-realtime.test.cjs",
+      "sha1": "80aa974876a8341e5d72004f51d553a71dd74266",
+      "baselineSha1": "a76439c35acb46093ed34809248692f59f23d53e"
+    },
+    {
+      "path": "tests/interactive-map-tic-platforms.test.cjs",
+      "sha1": "b13b8176b6fe33ad57a9b074da20dba3eec179af",
+      "baselineSha1": "3267c5662ea19e302f471ad54332da7e69c28ce0"
+    },
+    {
+      "path": "tests/interactive-map-timeline-presentation.test.cjs",
+      "sha1": "54fd509809a0943dde01b1e011b85e9c27ccde68",
+      "baselineSha1": "05d3454f1e53f2acfa0a84bbaaa215a56da56f27"
+    },
+    {
+      "path": "tests/journey-nearby.test.cjs",
+      "sha1": "bbc5e9dbd0fb66b499aa269e3163f6e4c8c07650",
+      "baselineSha1": "764394706f1817cb282f47904e3fc0b5d0d13cb8"
+    },
+    {
+      "path": "tests/journey-places.test.cjs",
+      "sha1": "4c2c0eff5340d252d16bbdd0a7b6b32e00fd0d17",
+      "baselineSha1": "302f3163958cdecfa54761773260ab359392b4a5"
+    },
+    {
+      "path": "tests/journey-preferred-provider.test.cjs",
+      "sha1": "c2af022ea7af1891b89f51350a403d9534e4439b",
+      "baselineSha1": "129e2ada0fc90797389a919bf4188391b1273a86"
+    },
+    {
+      "path": "tests/journey-published.test.cjs",
+      "sha1": "c9405e868c975104ba0719f1553b39a4143b1f58",
+      "baselineSha1": null
+    },
+    {
+      "path": "tests/journey-shapes.test.cjs",
+      "sha1": "d7003c022089128f7c88287d87ab0bd63e298384",
+      "baselineSha1": "4c0c4c16a4e3f74460c7fa6fa3edf36705efc382"
+    },
+    {
+      "path": "tests/line-detail-crawlability.test.cjs",
+      "sha1": "09048289e817f732149a9b61fad521284690ecea",
+      "baselineSha1": "ddfc25b1d9d7cab05fdb03a5eb2591bb8b7a9263"
+    },
+    {
+      "path": "tests/neo-itinerary.test.cjs",
+      "sha1": "f28e05481d14da41025655248deee076eb4f6047",
+      "baselineSha1": "a3787fdff2644997a1430537c09ceded7b05136f"
+    },
+    {
+      "path": "tests/neo-published-gtfs.test.cjs",
+      "sha1": "3d8a41f8d1b8b90487814ad8e98ce1b9f63b04d5",
+      "baselineSha1": null
+    }
+  ]
+}

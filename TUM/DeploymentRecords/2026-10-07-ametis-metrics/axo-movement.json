@@ -1,0 +1,8 @@
+{
+  "vehicle": "RCR69",
+  "line": "A",
+  "network": "AXO",
+  "before": 80.63401298476201,
+  "after": 81.6072436682101,
+  "unit": "percent of estimated road distance"
+}

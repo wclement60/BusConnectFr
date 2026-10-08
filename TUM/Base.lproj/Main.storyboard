@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+    <device id="retina5_5" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="TUM" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="736"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <wkWebView multipleTouchEnabled="YES" contentMode="scaleToFill" allowsBackForwardNavigationGestures="YES" translatesAutoresizingMaskIntoConstraints="NO" id="2fa-ZN-fyp">
+                                <rect key="frame" x="0.0" y="20" width="414" height="716"/>
+                                <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <wkWebViewConfiguration key="configuration" suppressesIncrementalRendering="YES">
+                                    <audiovisualMediaTypes key="mediaTypesRequiringUserActionForPlayback" audio="YES" video="YES"/>
+                                    <wkPreferences key="preferences" javaScriptCanOpenWindowsAutomatically="YES"/>
+                                </wkWebViewConfiguration>
+                            </wkWebView>
+                            <button opaque="NO" clipsSubviews="YES" contentMode="scaleAspectFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="jCF-Ps-hr0">
+                                <rect key="frame" x="0.0" y="20" width="414" height="716"/>
+                                <state key="normal" image="nonet">
+                                    <color key="titleColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                </state>
+                                <connections>
+                                    <action selector="tapreload:" destination="BYZ-38-t0r" eventType="touchUpInside" id="KLv-Cp-WWP"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="2fa-ZN-fyp" firstAttribute="bottom" secondItem="6Tk-OE-BBY" secondAttribute="bottom" id="5qC-H2-j3J"/>
+                            <constraint firstItem="2fa-ZN-fyp" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" id="B8I-79-MQq"/>
+                            <constraint firstItem="jCF-Ps-hr0" firstAttribute="trailing" secondItem="6Tk-OE-BBY" secondAttribute="trailing" id="ELg-hh-4sI"/>
+                            <constraint firstItem="2fa-ZN-fyp" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" id="G8f-eN-OKO"/>
+                            <constraint firstItem="2fa-ZN-fyp" firstAttribute="trailing" secondItem="6Tk-OE-BBY" secondAttribute="trailing" id="OUp-PC-SKU"/>
+                            <constraint firstItem="jCF-Ps-hr0" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" id="Ovc-cW-6DC"/>
+                            <constraint firstItem="jCF-Ps-hr0" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" id="aQW-8R-fe6"/>
+                            <constraint firstItem="jCF-Ps-hr0" firstAttribute="bottom" secondItem="6Tk-OE-BBY" secondAttribute="bottom" id="aXL-67-Dwf"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="nonet" destination="jCF-Ps-hr0" id="36O-j3-R59"/>
+                        <outlet property="webview" destination="2fa-ZN-fyp" id="2BN-tk-dlf"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="113.04347826086958" y="117.39130434782609"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="nonet" width="1242" height="2436"/>
+    </resources>
+</document>

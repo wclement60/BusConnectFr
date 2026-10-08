@@ -1,0 +1,189 @@
+{
+  "Siri": {
+    "ServiceDelivery": {
+      "ResponseTimestamp": "2026-09-27T02:48:33.180Z",
+      "ProducerRef": "IVTR_HET",
+      "ResponseMessageIdentifier": "IVTR_HET:ResponseMessage:76230ecf-d724-4ae6-9891-a44941fe602d:LOC:",
+      "EstimatedTimetableDelivery": [
+        {
+          "ResponseTimestamp": "2026-09-27T02:48:33.253Z",
+          "Version": "2.0",
+          "Status": "true",
+          "EstimatedJourneyVersionFrame": [
+            {
+              "EstimatedVehicleJourney": [
+                {
+                  "RecordedAtTime": "2026-09-27T02:32:13.271Z",
+                  "LineRef": {
+                    "value": "STIF:Line::C01413:"
+                  },
+                  "DirectionRef": {
+                    "value": "Retour"
+                  },
+                  "DatedVehicleJourneyRef": {
+                    "value": "MeC_Bus_PC:VehicleJourney::20260926.43.R.C01413:LOC"
+                  },
+                  "VehicleMode": [
+                    "BUS"
+                  ],
+                  "VehicleFeatureRef": [],
+                  "RouteRef": {},
+                  "PublishedLineName": [
+                    {
+                      "value": "N01"
+                    }
+                  ],
+                  "DirectionName": [
+                    {
+                      "value": "Circulaire intérieure"
+                    }
+                  ],
+                  "OriginRef": {},
+                  "OriginName": [],
+                  "DestinationRef": {
+                    "value": "STIF:StopPoint:Q:479504:"
+                  },
+                  "DestinationName": [
+                    {
+                      "value": "Gare de l'Est"
+                    }
+                  ],
+                  "DestinationShortName": [
+                    {
+                      "value": "Circulaire Int"
+                    }
+                  ],
+                  "OperatorRef": {
+                    "value": "MeC_Bus_PC:Operator::100:"
+                  },
+                  "ProductCategoryRef": {},
+                  "JourneyNote": [],
+                  "EstimatedCalls": {
+                    "EstimatedCall": [
+                      {
+                        "StopPointRef": {
+                          "value": "STIF:StopPoint:Q:28394:"
+                        },
+                        "ExpectedDepartureTime": "2026-09-27T02:46:39.000Z",
+                        "DestinationDisplay": [
+                          {
+                            "value": "Circulaire Int"
+                          }
+                        ],
+                        "DepartureStatus": "ON_TIME"
+                      },
+                      {
+                        "StopPointRef": {
+                          "value": "STIF:StopPoint:Q:37137:"
+                        },
+                        "ExpectedDepartureTime": "2026-09-27T02:41:06.000Z",
+                        "DestinationDisplay": [
+                          {
+                            "value": "Circulaire Int"
+                          }
+                        ],
+                        "DepartureStatus": "ON_TIME"
+                      }
+                    ]
+                  },
+                  "VehicleJourneyName": []
+                },
+                {
+                  "RecordedAtTime": "2026-09-27T02:48:13.141Z",
+                  "LineRef": {
+                    "value": "STIF:Line::C01413:"
+                  },
+                  "DirectionRef": {
+                    "value": "Retour"
+                  },
+                  "DatedVehicleJourneyRef": {
+                    "value": "MeC_Bus_PC:VehicleJourney::20260926.32.R.C01413:LOC"
+                  },
+                  "VehicleMode": [
+                    "BUS"
+                  ],
+                  "VehicleFeatureRef": [],
+                  "RouteRef": {},
+                  "PublishedLineName": [
+                    {
+                      "value": "N01"
+                    }
+                  ],
+                  "DirectionName": [
+                    {
+                      "value": "Circulaire intérieure"
+                    }
+                  ],
+                  "OriginRef": {},
+                  "OriginName": [],
+                  "DestinationRef": {
+                    "value": "STIF:StopPoint:Q:479504:"
+                  },
+                  "DestinationName": [
+                    {
+                      "value": "Gare de l'Est"
+                    }
+                  ],
+                  "DestinationShortName": [
+                    {
+                      "value": "Circulaire Int"
+                    }
+                  ],
+                  "OperatorRef": {
+                    "value": "MeC_Bus_PC:Operator::100:"
+                  },
+                  "ProductCategoryRef": {},
+                  "JourneyNote": [],
+                  "EstimatedCalls": {
+                    "EstimatedCall": [
+                      {
+                        "StopPointRef": {
+                          "value": "STIF:StopPoint:Q:8434:"
+                        },
+                        "ExpectedDepartureTime": "2026-09-27T02:49:13.000Z",
+                        "DestinationDisplay": [
+                          {
+                            "value": "Circulaire Int"
+                          }
+                        ],
+                        "ArrivalProximityText": {
+                          "value": "à l'approche"
+                        },
+                        "DepartureStatus": "ON_TIME"
+                      },
+                      {
+                        "StopPointRef": {
+                          "value": "STIF:StopPoint:Q:28393:"
+                        },
+                        "ExpectedDepartureTime": "2026-09-27T02:37:28.000Z",
+                        "DestinationDisplay": [
+                          {
+                            "value": "Barbes"
+                          }
+                        ],
+                        "DepartureStatus": "ON_TIME"
+                      },
+                      {
+                        "StopPointRef": {
+                          "value": "STIF:StopPoint:Q:22645:"
+                        },
+                        "ExpectedDepartureTime": "2026-09-27T02:33:37.000Z",
+                        "DestinationDisplay": [
+                          {
+                            "value": "Circulaire Int"
+                          }
+                        ],
+                        "DepartureStatus": "ON_TIME"
+                      }
+                    ]
+                  },
+                  "VehicleJourneyName": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

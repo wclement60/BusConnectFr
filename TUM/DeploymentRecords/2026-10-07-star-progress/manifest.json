@@ -1,0 +1,18 @@
+[
+  {
+    "path": "src/lib/interactiveMap/journeyPresentation.ts",
+    "sha256": "479d647d6478d00ecadc2b924232963d8a038d49f085fd6163bd4c745b374977"
+  },
+  {
+    "path": "tests/interactive-map-journey-presentation.test.cjs",
+    "sha256": "591b75d3f83420913967e4313467c031d65e381238e609e4f444f02100561fac"
+  },
+  {
+    "path": "tests/interactive-map-journey-distance.test.cjs",
+    "sha256": "108b27f0ad20d2d416331c475b2b72627a87e741053356ecf51922fdff469778"
+  },
+  {
+    "path": "tests/fixtures/star-c1-stop-id-progress.json",
+    "sha256": "f04f74668bc04fa2e8298a3a0277c482ec02463c92a35604f223b34586fbcd31"
+  }
+]

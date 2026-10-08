@@ -1,0 +1,9 @@
+{
+  "scope": "Prevent empty network message before the initial catalogue result",
+  "build": "BUILD SUCCEEDED",
+  "simulator_installed": true,
+  "app_store_published": false,
+  "regression_runner": "Tests/run_idfm_catalogue_presentation_tests.py",
+  "regressions": "PASS: pre-task state, suspended provider, real empty result, failures and retry, cancellation, concurrent generations, late responses, slow favorites",
+  "ui_capture": "Simulator observation available again after clearing old generated cache; user had navigated to a timeline, left untouched"
+}

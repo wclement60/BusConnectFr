@@ -1,0 +1,10 @@
+{
+  "baseDeployment": "dpl_2mCBTtraSgawFf7HDSTjNCow79H8",
+  "files": {
+    "src/components/admin/GtfsServiceAdminPanel.tsx": "0faf28b12744e53931f91d6571cba7e351e284c0f60eca4e3b0042fb7c515729",
+    "src/lib/admin/gtfsServiceServer.ts": "d312d81f56d793a36ccd45f0e3232cc7179588f329af4cc850dfe35b7af0e0d6",
+    "src/lib/admin/gtfsServiceBackendServer.ts": "2f67bed79296d2f035207d6bbe530b4a7db622a8052894bbd8491f048f2bab91",
+    "src/lib/admin/gtfsNetworkCorrectionServer.ts": "b380d5d03316ef6fccef55bac5a49502c91d9f1bdc4be3f5ac80b354d364b416",
+    "src/app/api/admin/gtfs-service/reassign/route.ts": "61ce4c2b415afdbf9d99849c77f8b971e0bd31e5e13e1407247ccff55c5870c6"
+  }
+}

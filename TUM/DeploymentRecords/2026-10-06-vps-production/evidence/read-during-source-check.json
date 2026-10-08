@@ -1,0 +1,65 @@
+{
+  "startedAt": "2026-10-06T15:40:53.309Z",
+  "reads": [
+    {
+      "status": 200,
+      "ms": 27
+    },
+    {
+      "status": 200,
+      "ms": 16
+    },
+    {
+      "status": 200,
+      "ms": 10
+    },
+    {
+      "status": 200,
+      "ms": 15
+    },
+    {
+      "status": 200,
+      "ms": 12
+    }
+  ],
+  "health": [
+    {
+      "status": 200,
+      "ms": 21
+    },
+    {
+      "status": 200,
+      "ms": 12
+    },
+    {
+      "status": 200,
+      "ms": 11
+    },
+    {
+      "status": 200,
+      "ms": 13
+    },
+    {
+      "status": 200,
+      "ms": 10
+    }
+  ],
+  "states": [
+    "running",
+    "running",
+    "running",
+    "running",
+    "succeeded"
+  ],
+  "jobId": "5f476135-1d4d-4309-bf5d-f9392914a259",
+  "job": {
+    "id": "5f476135-1d4d-4309-bf5d-f9392914a259",
+    "status": "succeeded",
+    "unchanged": true,
+    "startedAt": "2026-10-06T15:40:53.412Z",
+    "completedAt": "2026-10-06T15:40:55.357Z"
+  },
+  "nextRunAt": "2026-10-07T15:40:53.403Z",
+  "ok": true,
+  "scope": "Read availability during a real repeated source download/check, unchanged feed; not a full rebuild/load capacity test"
+}

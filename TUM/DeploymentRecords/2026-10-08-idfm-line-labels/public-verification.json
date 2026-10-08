@@ -1,0 +1,87 @@
+{
+  "checkedAt": "2026-10-07T23:15:12Z",
+  "requests": [
+    {
+      "path": "/health",
+      "milliseconds": 40
+    },
+    {
+      "path": "/v1/networks",
+      "milliseconds": 30
+    },
+    {
+      "path": "/v1/networks?idfm_static=1",
+      "milliseconds": 27
+    },
+    {
+      "path": "/v1/networks/IDFM/routes?limit=1000&offset=0",
+      "milliseconds": 15457
+    },
+    {
+      "path": "/v1/networks/IDFM/routes?limit=1000&offset=1000&version=c0d98d36fae57165933c5fd7b82ffa9ddb76eccca5dc00d4995773f64b192dd0",
+      "milliseconds": 2258
+    },
+    {
+      "path": "/v1/networks/IDFM/routes?limit=1000&offset=2000&version=c0d98d36fae57165933c5fd7b82ffa9ddb76eccca5dc00d4995773f64b192dd0",
+      "milliseconds": 542
+    },
+    {
+      "path": "/v1/networks/IDFM/route?route_id=IDFM%3AC01371&version=c0d98d36fae57165933c5fd7b82ffa9ddb76eccca5dc00d4995773f64b192dd0",
+      "milliseconds": 478
+    },
+    {
+      "path": "/v1/networks/IDFM/route?route_id=IDFM%3AC01372&version=c0d98d36fae57165933c5fd7b82ffa9ddb76eccca5dc00d4995773f64b192dd0",
+      "milliseconds": 482
+    },
+    {
+      "path": "/v1/networks/IDFM/route?route_id=IDFM%3AC01742&version=c0d98d36fae57165933c5fd7b82ffa9ddb76eccca5dc00d4995773f64b192dd0",
+      "milliseconds": 769
+    },
+    {
+      "path": "/v1/networks/STAR/routes?limit=1",
+      "milliseconds": 1503
+    },
+    {
+      "path": "/v1/networks/tbm/routes?limit=1",
+      "milliseconds": 3785
+    },
+    {
+      "path": "/status.json",
+      "milliseconds": 34
+    }
+  ],
+  "version": "c0d98d36fae57165933c5fd7b82ffa9ddb76eccca5dc00d4995773f64b192dd0",
+  "routeCount": 2026,
+  "enrichedCount": 1883,
+  "samples": [
+    {
+      "route_id": "IDFM:C01371",
+      "route_short_name": "1",
+      "route_long_name": "1",
+      "route_display_name": "Château de Vincennes ↔ La Défense",
+      "route_type": 1
+    },
+    {
+      "route_id": "IDFM:C01372",
+      "route_short_name": "2",
+      "route_long_name": "2",
+      "route_display_name": "Barbès - Rochechouart / Nation / Porte Dauphine / Père Lachaise",
+      "route_type": 1
+    },
+    {
+      "route_id": "IDFM:C01742",
+      "route_short_name": "A",
+      "route_long_name": "A",
+      "route_display_name": "Boissy-Saint-Léger / Bussy-Saint-Georges / Cergy le Haut / La Défense / La Varenne - Chennevières / Le Vésinet - Le Pecq / Marne-la-Vallée - Chessy / Nanterre - Préfecture / Poissy / Rueil-Malmaison / Saint-Germain-en-Laye / Sartrouville / Torcy",
+      "route_type": 2
+    }
+  ],
+  "nextRunAt": "2026-10-08T16:52:28.071Z",
+  "oldNetworkIds": [
+    "STAR",
+    "tbm",
+    "lemet",
+    "bibus"
+  ],
+  "status": "passed"
+}

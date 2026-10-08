@@ -1,0 +1,25 @@
+{
+  "preparedAt": "2026-10-06T15:50:09.325931+00:00",
+  "deploymentId": "dpl_xoGqBRhkuGnWWzEj36FR2gapA3SG",
+  "projectId": "prj_FSiKmHBqIfvnfrUl2kW9dgCmyXV2",
+  "orgId": "team_gHlPpWM10YcxXzHxDHjtevYC",
+  "sourceDirectory": "/private/tmp/busconnect-agency-deploy-base/source",
+  "reusedStagingDirectory": "/private/tmp/busconnect-gtfs-progress-site-nrso6lzi",
+  "sourceFileCount": 1198,
+  "sourceUidSha1Matches": 1198,
+  "missingFiles": 0,
+  "differentFiles": 0,
+  "fileListEndpoint": "GET /v6/deployments/{id}/files",
+  "fileContentsEndpoint": "GET /v8/deployments/{id}/files/{fileId}",
+  "directContentVerification": [
+    "src/lib/admin/gtfsServiceContract.ts"
+  ],
+  "additionalLocalFile": ".vercel/project.json (project/org/name only)",
+  "dependenciesInstalled": false,
+  "overlaysApplied": false,
+  "productionChanges": false,
+  "documentation": [
+    "https://vercel.com/docs/rest-api/deployments/list-deployment-files",
+    "https://vercel.com/docs/rest-api/deployments/get-deployment-file-contents"
+  ]
+}

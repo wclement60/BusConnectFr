@@ -1,0 +1,8 @@
+{
+  "name": "notify-trip-delay",
+  "slug": "notify-trip-delay",
+  "status": "ACTIVE",
+  "version": 38,
+  "verify_jwt": true,
+  "updated_at": 1789138550153
+}

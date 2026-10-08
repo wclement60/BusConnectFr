@@ -1,0 +1,100 @@
+{
+  "project": "feemilcayxlszizvedii",
+  "functions": [
+    {
+      "name": "notify-trip-cancellation",
+      "versionBefore": 49,
+      "versionAfter": 51,
+      "status": "ACTIVE",
+      "verifyJWT": true,
+      "unauthenticatedStatus": 401
+    },
+    {
+      "name": "notify-trip-delay",
+      "versionBefore": 38,
+      "versionAfter": 40,
+      "status": "ACTIVE",
+      "verifyJWT": true,
+      "unauthenticatedStatus": 401
+    },
+    {
+      "name": "notify-bus-approaching",
+      "versionBefore": 43,
+      "versionAfter": 45,
+      "status": "ACTIVE",
+      "verifyJWT": true,
+      "unauthenticatedStatus": 401
+    },
+    {
+      "name": "notify-line-disruptions",
+      "versionBefore": 47,
+      "versionAfter": 48,
+      "status": "ACTIVE",
+      "verifyJWT": true,
+      "unauthenticatedStatus": 401
+    },
+    {
+      "name": "notify-network-banner-alert",
+      "versionBefore": 45,
+      "versionAfter": 46,
+      "status": "ACTIVE",
+      "verifyJWT": true,
+      "unauthenticatedStatus": 401
+    }
+  ],
+  "cron": {
+    "jobId": 22,
+    "name": "notify-bus-approaching",
+    "schedule": "* * * * *",
+    "active": true,
+    "privateHeaderAdded": true,
+    "commandOtherwiseUnchanged": true,
+    "originalGatewayAuthorizationPreserved": true,
+    "originalTimeoutPreserved": true,
+    "previousCommandSha256": "dfa0c3392d716938c8f429452559866d85ce7f8bb982fe5ea456c1ebf1eb9e5c",
+    "currentCommandSha256": "4b01515e79889de08024a0d197540989801ae91b44cdfdbbd753f365d596b761"
+  },
+  "manualNotificationsDatabase": {
+    "name": "20261005123000_manual_notification_gtfs_v2.sql",
+    "sha256": "f9391e0c161894363b31fe462246a82861272149a27cdf728bf3b23ca1907261",
+    "appliedAt": "2026-10-05T14:10:27.592Z",
+    "grants": [
+      {
+        "proname": "enqueue_manual_notification_campaign_v2",
+        "anon_execute": false,
+        "authenticated_execute": false,
+        "service_execute": true
+      },
+      {
+        "proname": "normalize_manual_notification_audience_v2",
+        "anon_execute": false,
+        "authenticated_execute": false,
+        "service_execute": true
+      },
+      {
+        "proname": "preview_manual_notification_audience_v2",
+        "anon_execute": false,
+        "authenticated_execute": false,
+        "service_execute": true
+      }
+    ],
+    "legacyRPCsPreserved": true,
+    "campaignsOrDeliveriesMutated": false,
+    "manualNotificationInvocations": 0,
+    "tests": 4
+  },
+  "sourceReceipts": [
+    "notifications-prepare.json",
+    "notifications.json",
+    "notifications-additional.json",
+    "manual-notifications-database.json"
+  ],
+  "localNotificationTests": {
+    "primaryWorkers": 49,
+    "additionalWorkers": 26,
+    "manualDatabase": 4
+  },
+  "temporarySecretRemoved": true,
+  "manualNotificationInvocations": 0,
+  "websiteManualNotificationDeployment": "pending root deployment"
+}

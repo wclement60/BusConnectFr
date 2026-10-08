@@ -1,0 +1,26 @@
+{
+  "source": "idfm-gtfs-alerts",
+  "fetchedAt": "2026-10-08T00:28:08.111Z",
+  "expiresAt": "2026-10-08T00:30:08.111Z",
+  "feedTimestamp": "2026-10-08T00:28:07.000Z",
+  "alerts": [
+    {
+      "id": "61b2dfa4-5742-43ea-9c38-fb27660958f0",
+      "title": "Bus N12 : Travaux - Arrêt(s) non desservi(s)",
+      "description": "<p>L'arrêt Avenue Émile Zola de la ligne N12 ne sera pas desservi en direction de Pont de Sèvres. Quand : à partir du mardi 31 mars 2026, jusqu'au samedi 31 octobre 2026. Raison : travaux.</p>",
+      "cause": 10,
+      "effect": 6,
+      "activePeriods": [
+        {
+          "start": "2026-03-31T21:59:00.000Z",
+          "end": "2026-10-31T22:59:00.000Z"
+        }
+      ],
+      "informedEntities": [
+        {
+          "routeId": "IDFM:C01420"
+        }
+      ]
+    }
+  ]
+}

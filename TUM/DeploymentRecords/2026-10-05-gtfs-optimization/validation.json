@@ -1,0 +1,132 @@
+{
+  "validatedAt": "2026-10-05T15:28:49.931542+00:00",
+  "deployment": {
+    "id": "dpl_9CFS5YrRVVW4KXHUUECSdPMs624E",
+    "status": "READY",
+    "alias": "https://busconnect-gtfs.vercel.app",
+    "url": "https://busconnect-gtfs-o2apml4l6-busconnect.vercel.app"
+  },
+  "backendTests": {
+    "passed": 91,
+    "failed": 0,
+    "log": "/private/tmp/gtfs-optimization-server-final-tests.log"
+  },
+  "iosBuild": {
+    "status": "BUILD SUCCEEDED",
+    "normalSimulatorSigning": true,
+    "log": "/private/tmp/gtfs-optimization-ios-final-build.log",
+    "installedSimulator": "BBAFF7A1-6DF0-49CC-BDAC-82D7D0EADF84",
+    "bundleId": "com.bustum.app",
+    "launchedProcess": 66733,
+    "appStoreRelease": false
+  },
+  "iosTests": {
+    "transport": "PASS bounds/batches/search, validation, pagination, cancellation, raw IDs",
+    "concurrency": "PASS 20 simultaneous readers use one HTTP request; independent cancellation and request identity",
+    "adapter": "PASS batching/chunking/versioned caches/search; Paris and Los Angeles",
+    "geographyChecksPerTimezone": 24,
+    "connectionLoaderChecks": 14,
+    "timelineHydrationChecks": 35,
+    "realtimeManualPrecedenceChecksPerTimezone": 15,
+    "stopScheduleChecksPerTimezone": 49,
+    "widgetChecksPerTimezone": 29,
+    "publicationChecksPerTimezone": 14,
+    "screenSourceChecksPerTimezone": 40,
+    "timezones": [
+      "Europe/Paris",
+      "America/Los_Angeles"
+    ]
+  },
+  "productionSmoke": {
+    "baseURL": "https://busconnect-gtfs.vercel.app",
+    "status": "PASS",
+    "networkId": "STAR",
+    "version": "97fe4326f14f9a3b2a25bf228763461eaacdfc79b5edbc01a8e95f5839f8f43f",
+    "routeId": "7-0001",
+    "tripId": "00000029245",
+    "serviceDate": "2026-09-30",
+    "batchStopCount": 41,
+    "associationCount": 113,
+    "boundsStopCount": 1802,
+    "searchResults": 17,
+    "requests": [
+      {
+        "endpoint": "/v1/networks",
+        "responseBytes": 557,
+        "elapsedSeconds": 0.566
+      },
+      {
+        "endpoint": "/v1/networks/STAR/routes",
+        "responseBytes": 43561,
+        "elapsedSeconds": 3.075
+      },
+      {
+        "endpoint": "/v1/networks/STAR/trips",
+        "responseBytes": 72570,
+        "elapsedSeconds": 0.133
+      },
+      {
+        "endpoint": "/v1/networks/STAR/trip",
+        "responseBytes": 15259,
+        "elapsedSeconds": 0.235
+      },
+      {
+        "endpoint": "/v1/networks/STAR/stop-routes-batch",
+        "responseBytes": 32794,
+        "elapsedSeconds": 0.291
+      },
+      {
+        "endpoint": "/v1/networks/STAR/stop-routes",
+        "responseBytes": 1516,
+        "elapsedSeconds": 0.242
+      },
+      {
+        "endpoint": "/v1/networks/STAR/stop-bounds",
+        "responseBytes": 290,
+        "elapsedSeconds": 0.119
+      },
+      {
+        "endpoint": "/v1/networks/STAR/stop-search",
+        "responseBytes": 4991,
+        "elapsedSeconds": 0.137
+      },
+      {
+        "endpoint": "/v1/networks/STAR/stop-routes-batch",
+        "responseBytes": 32794,
+        "elapsedSeconds": 0.092
+      }
+    ],
+    "limitations": [
+      "Read-only functional smoke, not a concurrent-user or billing benchmark",
+      "Cache identity is checked; this does not prove requests reached different Vercel instances"
+    ]
+  },
+  "visualVerification": {
+    "screenshot": "c1-optimized.png",
+    "observed": "STAR favorite and C1 favorite retained; bus 913 timeline shows Chantepie town subtitles, connection badges and realtime indicators"
+  },
+  "scope": "All published GTFS networks; no Supabase account/favorite migration, no Android release, no GTFS import forced",
+  "limitations": [
+    "No 1500-user production load test or fixed monthly billing guarantee",
+    "Runtime Cache cross-instance behavior tested with adapters; production smoke does not prove distinct instance routing",
+    "New import geography metadata does not rewrite existing immutable snapshots",
+    "First uncached SQLite download, source ZIP checks and stored historic versions still consume resources",
+    "iOS code must still be distributed via TestFlight/App Store"
+  ],
+  "sourceSHA256": {
+    "Core/GTFS/GTFSPrototypeClient.swift": "395fc6dffe3bd97d649f04d2dcc0e12ff2a7f482e95dec518a025b0c23017f1d",
+    "Core/GTFS/GTFSAppDataService.swift": "86ff7e39d6d42af94e40f4b857b7c0b6208899b01ec62626799bf811908d6f24",
+    "Core/Supabase/SupabaseService.swift": "5840a4c9dd1de929b1fdbd03e9c67c9e4aa36018de9fb5b3d8e9cb4589baefea",
+    "Features/Lines/LineScheduleMapView.swift": "3a38bfafd1962d2b604f485017fecb5296d0e7953de2246076f61264e026742f",
+    "Features/Map/InteractivePlanView.swift": "3dd44066610901a4141ae5407a5db902b7a7f83ad75d41cd3a45744365faeddb",
+    "Features/Itinerary/ItineraryService.swift": "6acf2822096f43419b969fd0dc104a45bf3512fcbff6a897ccc19b41e4d1420b",
+    "Server/gtfs-data-service/src/api.mjs": "42b294467c1bfc189a081fe6b53d8216b9f9a44e1d5430afcef93fda20a51a6d",
+    "Server/gtfs-data-service/src/immutable-cache.mjs": "0c27015bd0336283bc86cd848e36b24d8668f4b3c7dc9e2d5610805c1dc22b29",
+    "Server/gtfs-data-service/src/cloud-networks.mjs": "88d955e465ac4f12bbedde8df5b4df1e0067cfee392f53514476b3e60d6f2830",
+    "Server/gtfs-data-service/src/cloud-read.mjs": "10d24e49d79b34eb19cb97138e3aa75b70989ce02c612b4b4547289a4544d18f",
+    "Server/gtfs-data-service/src/cloud-store.mjs": "32cb2685f08adc1ea1ae9af45ba0492d3466659a8e79aa797ca2b6cae7f3ad46",
+    "Server/gtfs-data-service/src/network-registry.mjs": "3bba13dfce39f18b5fa881fe140ebc1018616fc936819367b995a493bd3296a7",
+    "Server/gtfs-data-service/src/importer.mjs": "df00257ce0ecdb3dda299e764b6c1ceecfcbb1c2a47338334e97b398637fbe1a",
+    "Server/gtfs-data-service/api/query.mjs": "e0d5e460939eca9ce30945826ad49a7fed0ef86e2ff950dd1f2f452d754bcf45"
+  }
+}

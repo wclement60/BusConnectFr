@@ -1,0 +1,24 @@
+{
+  "date": "2026-10-07",
+  "status": "PASS",
+  "websiteDeployment": "dpl_55kyrX7ZoiWZWpdVpbGXEmmJGH94",
+  "website": "https://www.busconnect.fr",
+  "vpsRelease": "20261007-website-vps",
+  "tests": {
+    "website": 1335,
+    "vps": 241
+  },
+  "publicPages": "PASS: C1, Bordeaux, interactive map, itineraries",
+  "planner": "PASS: 6 STAR itineraries with current VPS sourceVersion",
+  "visualQA": "PASS: public C1 timetable and interactive map; 41 scheduled stops, city labels and live GPS positions",
+  "sourcePolicy": "Published active managed networks use VPS GTFS; SQL fallback only for networks confirmed unmanaged. Manual overlays and accounts remain in Supabase.",
+  "limitations": [
+    "Website and itinerary computation still run on Vercel.",
+    "Realtime depends on provider fields; unique service-day inference restores scheduled times without inventing realtime predictions.",
+    "Functional checks are not a 1500-user load test."
+  ],
+  "screenshots": [
+    "c1-horaires-production.png",
+    "plan-c1-production.png"
+  ]
+}

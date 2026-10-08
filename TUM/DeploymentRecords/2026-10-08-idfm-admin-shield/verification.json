@@ -1,0 +1,44 @@
+{
+  "network": "IDFM",
+  "reproduced": {
+    "legacySource": false,
+    "tripLoaded": true,
+    "adminPermission": false,
+    "serverError": "401 PGRST301 JWT expired",
+    "unsignedSimulatorBuild": true
+  },
+  "finalBuild": {
+    "result": "BUILD SUCCEEDED",
+    "simulatorCodeSigning": true,
+    "appGroupVerified": true
+  },
+  "uiVerified": {
+    "line": "N12",
+    "shieldVisible": true,
+    "adminSheetOpened": true,
+    "tripId": "IDFM:stif:local-264587-C01420-72025",
+    "serviceDate": "2026-10-07",
+    "civilDate": "2026-10-08",
+    "actions": [
+      "Retarder le trajet",
+      "Supprimer le trajet"
+    ],
+    "productionTripStatusChanged": false
+  },
+  "checks": {
+    "adminIdentity": 70,
+    "identityTimezones": [
+      "Europe/Paris",
+      "America/Los_Angeles"
+    ],
+    "permissionStore": 39,
+    "tripCancellation": 52,
+    "adminCatalogue": 24
+  },
+  "changes": [
+    "Authenticated admin_access_snapshot consistent with the website",
+    "Account permissions loaded independently of schedules/favorites",
+    "Stale account responses discarded; admin sheet dismissed if permission lost"
+  ],
+  "deployment": "iOS source and signed simulator build only; no App Store deployment"
+}

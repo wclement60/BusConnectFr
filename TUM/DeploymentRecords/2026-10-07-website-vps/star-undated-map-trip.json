@@ -1,0 +1,411 @@
+{
+  "observedVehicle": {
+    "id": "602",
+    "networkId": "STAR",
+    "routeId": "7-0001",
+    "displayId": "602",
+    "brand": null,
+    "model": null,
+    "line": "C1",
+    "destination": null,
+    "lat": 48.113887786865234,
+    "lon": -1.6931439638137817,
+    "bearing": 33,
+    "recordedAt": "2026-10-07T13:56:47.000Z",
+    "color": "#95C11E",
+    "source": "gtfs-rt",
+    "vehicleType": "bus",
+    "journeyId": "6_MERCREDI-17818827",
+    "directionId": 1,
+    "stopStatus": null,
+    "stopId": "7-1095",
+    "serviceDate": null,
+    "tripStartTime": null,
+    "currentStopSequence": null
+  },
+  "trip": {
+    "trip_id": "6_MERCREDI-17818827",
+    "route_id": "7-0001",
+    "service_id": "expl-6_MERCREDI",
+    "trip_headsign": "Saint-Grégoire",
+    "trip_short_name": null,
+    "direction_id": 1,
+    "block_id": "0111",
+    "shape_id": "0001-B-3028-2844",
+    "wheelchair_accessible": 1,
+    "bikes_allowed": 0
+  },
+  "stopTimes": [
+    {
+      "stop_id": "7-3028",
+      "stop_name": "Rosa Parks",
+      "stop_sequence": 1,
+      "departure_time": "15:20:00",
+      "arrival_time": "15:20:00",
+      "stop_lat": 48.08553,
+      "stop_lon": -1.604044
+    },
+    {
+      "stop_id": "7-3027",
+      "stop_name": "Touche Annette",
+      "stop_sequence": 2,
+      "departure_time": "15:21:16",
+      "arrival_time": "15:21:16",
+      "stop_lat": 48.085774,
+      "stop_lon": -1.608186
+    },
+    {
+      "stop_id": "7-3032",
+      "stop_name": "Gériatrie",
+      "stop_sequence": 3,
+      "departure_time": "15:22:10",
+      "arrival_time": "15:22:10",
+      "stop_lat": 48.085215,
+      "stop_lon": -1.610799
+    },
+    {
+      "stop_id": "7-3002",
+      "stop_name": "Deux Ruisseaux",
+      "stop_sequence": 4,
+      "departure_time": "15:23:00",
+      "arrival_time": "15:23:00",
+      "stop_lat": 48.085759,
+      "stop_lon": -1.614094
+    },
+    {
+      "stop_id": "7-3037",
+      "stop_name": "Chantepie Eglise",
+      "stop_sequence": 5,
+      "departure_time": "15:24:02",
+      "arrival_time": "15:24:02",
+      "stop_lat": 48.087394,
+      "stop_lon": -1.61655
+    },
+    {
+      "stop_id": "7-3006",
+      "stop_name": "Chantepie Mairie",
+      "stop_sequence": 6,
+      "departure_time": "15:24:57",
+      "arrival_time": "15:24:57",
+      "stop_lat": 48.08848,
+      "stop_lon": -1.619233
+    },
+    {
+      "stop_id": "7-3007",
+      "stop_name": "Loges",
+      "stop_sequence": 7,
+      "departure_time": "15:26:35",
+      "arrival_time": "15:26:35",
+      "stop_lat": 48.090463,
+      "stop_lon": -1.624012
+    },
+    {
+      "stop_id": "7-1322",
+      "stop_name": "Sauvaie",
+      "stop_sequence": 8,
+      "departure_time": "15:30:00",
+      "arrival_time": "15:30:00",
+      "stop_lat": 48.094287,
+      "stop_lon": -1.634616
+    },
+    {
+      "stop_id": "7-1323",
+      "stop_name": "CARSAT",
+      "stop_sequence": 9,
+      "departure_time": "15:30:49",
+      "arrival_time": "15:30:49",
+      "stop_lat": 48.095478,
+      "stop_lon": -1.6381
+    },
+    {
+      "stop_id": "7-1324",
+      "stop_name": "Domaine",
+      "stop_sequence": 10,
+      "departure_time": "15:31:57",
+      "arrival_time": "15:31:57",
+      "stop_lat": 48.097687,
+      "stop_lon": -1.642466
+    },
+    {
+      "stop_id": "7-1325",
+      "stop_name": "Landry",
+      "stop_sequence": 11,
+      "departure_time": "15:33:00",
+      "arrival_time": "15:33:00",
+      "stop_lat": 48.099472,
+      "stop_lon": -1.646682
+    },
+    {
+      "stop_id": "7-1470",
+      "stop_name": "Villebois-Mareuil",
+      "stop_sequence": 12,
+      "departure_time": "15:34:00",
+      "arrival_time": "15:34:00",
+      "stop_lat": 48.100844,
+      "stop_lon": -1.651034
+    },
+    {
+      "stop_id": "7-1327",
+      "stop_name": "Raison",
+      "stop_sequence": 13,
+      "departure_time": "15:34:41",
+      "arrival_time": "15:34:41",
+      "stop_lat": 48.1014,
+      "stop_lon": -1.6536
+    },
+    {
+      "stop_id": "7-1212",
+      "stop_name": "Mouézy",
+      "stop_sequence": 14,
+      "departure_time": "15:35:30",
+      "arrival_time": "15:35:30",
+      "stop_lat": 48.10195,
+      "stop_lon": -1.656566
+    },
+    {
+      "stop_id": "7-1213",
+      "stop_name": "Croix Saint-Hélier",
+      "stop_sequence": 15,
+      "departure_time": "15:37:00",
+      "arrival_time": "15:37:00",
+      "stop_lat": 48.102902,
+      "stop_lon": -1.661415
+    },
+    {
+      "stop_id": "7-1057",
+      "stop_name": "Laënnec",
+      "stop_sequence": 16,
+      "departure_time": "15:39:27",
+      "arrival_time": "15:39:27",
+      "stop_lat": 48.104729,
+      "stop_lon": -1.667062
+    },
+    {
+      "stop_id": "7-1056",
+      "stop_name": "Gares",
+      "stop_sequence": 17,
+      "departure_time": "15:41:00",
+      "arrival_time": "15:41:00",
+      "stop_lat": 48.104318,
+      "stop_lon": -1.67222
+    },
+    {
+      "stop_id": "7-1143",
+      "stop_name": "Charles de Gaulle",
+      "stop_sequence": 18,
+      "departure_time": "15:45:55",
+      "arrival_time": "15:45:55",
+      "stop_lat": 48.106104,
+      "stop_lon": -1.677568
+    },
+    {
+      "stop_id": "7-1550",
+      "stop_name": "République",
+      "stop_sequence": 19,
+      "departure_time": "15:49:00",
+      "arrival_time": "15:49:00",
+      "stop_lat": 48.109699,
+      "stop_lon": -1.677942
+    },
+    {
+      "stop_id": "7-1092",
+      "stop_name": "Les Lices",
+      "stop_sequence": 20,
+      "departure_time": "15:53:00",
+      "arrival_time": "15:53:00",
+      "stop_lat": 48.111759,
+      "stop_lon": -1.686216
+    },
+    {
+      "stop_id": "7-1093",
+      "stop_name": "Horizons",
+      "stop_sequence": 21,
+      "departure_time": "15:54:24",
+      "arrival_time": "15:54:24",
+      "stop_lat": 48.111743,
+      "stop_lon": -1.689677
+    },
+    {
+      "stop_id": "7-1094",
+      "stop_name": "Brest Verdun",
+      "stop_sequence": 22,
+      "departure_time": "15:56:07",
+      "arrival_time": "15:56:07",
+      "stop_lat": 48.113228,
+      "stop_lon": -1.693296
+    },
+    {
+      "stop_id": "7-1095",
+      "stop_name": "La Touche",
+      "stop_sequence": 23,
+      "departure_time": "15:58:01",
+      "arrival_time": "15:58:01",
+      "stop_lat": 48.116523,
+      "stop_lon": -1.690735
+    },
+    {
+      "stop_id": "7-1096",
+      "stop_name": "Anatole France",
+      "stop_sequence": 24,
+      "departure_time": "15:59:00",
+      "arrival_time": "15:59:00",
+      "stop_lat": 48.118212,
+      "stop_lon": -1.689241
+    },
+    {
+      "stop_id": "7-1097",
+      "stop_name": "Pierre Legrand",
+      "stop_sequence": 25,
+      "departure_time": "16:01:00",
+      "arrival_time": "16:01:00",
+      "stop_lat": 48.122048,
+      "stop_lon": -1.685863
+    },
+    {
+      "stop_id": "7-1099",
+      "stop_name": "Saint-Martin",
+      "stop_sequence": 26,
+      "departure_time": "16:02:03",
+      "arrival_time": "16:02:03",
+      "stop_lat": 48.123593,
+      "stop_lon": -1.683579
+    },
+    {
+      "stop_id": "7-1100",
+      "stop_name": "Cimetière Nord",
+      "stop_sequence": 27,
+      "departure_time": "16:03:00",
+      "arrival_time": "16:03:00",
+      "stop_lat": 48.124557,
+      "stop_lon": -1.681716
+    },
+    {
+      "stop_id": "7-1041",
+      "stop_name": "Trois Croix",
+      "stop_sequence": 28,
+      "departure_time": "16:05:04",
+      "arrival_time": "16:05:04",
+      "stop_lat": 48.129061,
+      "stop_lon": -1.683692
+    },
+    {
+      "stop_id": "7-1102",
+      "stop_name": "Donelière",
+      "stop_sequence": 29,
+      "departure_time": "16:06:02",
+      "arrival_time": "16:06:02",
+      "stop_lat": 48.131161,
+      "stop_lon": -1.684497
+    },
+    {
+      "stop_id": "7-1371",
+      "stop_name": "Lycée Mendès France",
+      "stop_sequence": 30,
+      "departure_time": "16:07:00",
+      "arrival_time": "16:07:00",
+      "stop_lat": 48.133316,
+      "stop_lon": -1.685114
+    },
+    {
+      "stop_id": "7-2816",
+      "stop_name": "La Plesse",
+      "stop_sequence": 31,
+      "departure_time": "16:08:39",
+      "arrival_time": "16:08:39",
+      "stop_lat": 48.138245,
+      "stop_lon": -1.686342
+    },
+    {
+      "stop_id": "7-2814",
+      "stop_name": "CHP Saint-Grégoire",
+      "stop_sequence": 32,
+      "departure_time": "16:10:18",
+      "arrival_time": "16:10:18",
+      "stop_lat": 48.143142,
+      "stop_lon": -1.686467
+    },
+    {
+      "stop_id": "7-2818",
+      "stop_name": "Haut Trait",
+      "stop_sequence": 33,
+      "departure_time": "16:11:35",
+      "arrival_time": "16:11:35",
+      "stop_lat": 48.146993,
+      "stop_lon": -1.686108
+    },
+    {
+      "stop_id": "7-2819",
+      "stop_name": "Forge",
+      "stop_sequence": 34,
+      "departure_time": "16:13:01",
+      "arrival_time": "16:13:01",
+      "stop_lat": 48.151535,
+      "stop_lon": -1.68583
+    },
+    {
+      "stop_id": "7-2822",
+      "stop_name": "Discalceat",
+      "stop_sequence": 35,
+      "departure_time": "16:14:00",
+      "arrival_time": "16:14:00",
+      "stop_lat": 48.154519,
+      "stop_lon": -1.686637
+    },
+    {
+      "stop_id": "7-2836",
+      "stop_name": "Uttenreuth",
+      "stop_sequence": 36,
+      "departure_time": "16:14:45",
+      "arrival_time": "16:14:45",
+      "stop_lat": 48.157005,
+      "stop_lon": -1.687266
+    },
+    {
+      "stop_id": "7-2824",
+      "stop_name": "Vivier Louis",
+      "stop_sequence": 37,
+      "departure_time": "16:15:46",
+      "arrival_time": "16:15:46",
+      "stop_lat": 48.158876,
+      "stop_lon": -1.685145
+    },
+    {
+      "stop_id": "7-2825",
+      "stop_name": "Camus",
+      "stop_sequence": 38,
+      "departure_time": "16:16:40",
+      "arrival_time": "16:16:40",
+      "stop_lat": 48.159118,
+      "stop_lon": -1.68075
+    },
+    {
+      "stop_id": "7-2846",
+      "stop_name": "Ricoquais",
+      "stop_sequence": 39,
+      "departure_time": "16:17:40",
+      "arrival_time": "16:17:40",
+      "stop_lat": 48.159001,
+      "stop_lon": -1.676326
+    },
+    {
+      "stop_id": "7-2843",
+      "stop_name": "Nobel",
+      "stop_sequence": 40,
+      "departure_time": "16:18:48",
+      "arrival_time": "16:18:48",
+      "stop_lat": 48.158318,
+      "stop_lon": -1.672165
+    },
+    {
+      "stop_id": "7-2844",
+      "stop_name": "Champ Daguet",
+      "stop_sequence": 41,
+      "departure_time": "16:20:00",
+      "arrival_time": "16:20:00",
+      "stop_lat": 48.155334,
+      "stop_lon": -1.67138
+    }
+  ],
+  "frequencies": [],
+  "frequenciesComplete": true
+}

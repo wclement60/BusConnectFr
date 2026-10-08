@@ -1,0 +1,376 @@
+{
+  "alerts": {
+    "source": "idfm-gtfs-alerts",
+    "fetchedAt": "2026-10-08T00:28:08.111Z",
+    "expiresAt": "2026-10-08T00:30:08.111Z",
+    "feedTimestamp": "2026-10-08T00:28:07.000Z"
+  },
+  "alertCount": 956,
+  "n12Alerts": [
+    {
+      "id": "61b2dfa4-5742-43ea-9c38-fb27660958f0",
+      "title": "Bus N12 : Travaux - Arrêt(s) non desservi(s)",
+      "description": "<p>L'arrêt Avenue Émile Zola de la ligne N12 ne sera pas desservi en direction de Pont de Sèvres. Quand : à partir du mardi 31 mars 2026, jusqu'au samedi 31 octobre 2026. Raison : travaux.</p>",
+      "cause": 10,
+      "effect": 6,
+      "activePeriods": [
+        {
+          "start": "2026-03-31T21:59:00.000Z",
+          "end": "2026-10-31T22:59:00.000Z"
+        }
+      ],
+      "informedEntities": [
+        {
+          "routeId": "IDFM:C01420"
+        }
+      ]
+    },
+    {
+      "id": "18f13b9a-b3cf-4a76-8f0b-d82a4b376ff6",
+      "title": "Bus N12 - travaux sur la chaussée : service perturbé du 29/06 au 31/12",
+      "description": "<p>En raison de travaux sur la chaussée le Bus N12 sera perturbé du 29/06 au 31/12. Merci de votre compréhension.</p>",
+      "cause": 3,
+      "effect": 2,
+      "activePeriods": [
+        {
+          "start": "2026-06-29T02:00:00.000Z",
+          "end": "2027-01-01T01:00:00.000Z"
+        }
+      ],
+      "informedEntities": [
+        {
+          "routeId": "IDFM:C01420"
+        }
+      ]
+    },
+    {
+      "id": "b6d1cb10-0862-4d8a-afe5-7ac37f293e39",
+      "title": "Bus 71 : Travaux - Arrêt(s) non desservi(s)",
+      "description": "<p>La ligne 71 est déviée : les arrêts situés entre Ménilmontant - Nanettes et Botzaris - Buttes Chaumont ne sont plus desservis en direction de Porte de la Villette. Reprise estimée : samedi 24 octobre 2026, à partir de 03h00. Raison : travaux.</p>",
+      "cause": 10,
+      "effect": 1,
+      "activePeriods": [
+        {
+          "start": "2026-08-17T02:00:00.000Z",
+          "end": "2026-10-24T01:00:00.000Z"
+        }
+      ],
+      "informedEntities": [
+        {
+          "routeId": "IDFM:C01127",
+          "stopId": "IDFM:37579"
+        },
+        {
+          "routeId": "IDFM:C02246",
+          "stopId": "IDFM:26664"
+        },
+        {
+          "routeId": "IDFM:C02246",
+          "stopId": "IDFM:39462"
+        },
+        {
+          "routeId": "IDFM:C02246",
+          "stopId": "IDFM:39465"
+        },
+        {
+          "routeId": "IDFM:C02246",
+          "stopId": "IDFM:463677"
+        },
+        {
+          "routeId": "IDFM:C02246",
+          "stopId": "IDFM:37579"
+        },
+        {
+          "routeId": "IDFM:C02246",
+          "stopId": "IDFM:463674"
+        },
+        {
+          "routeId": "IDFM:C01397",
+          "stopId": "IDFM:26664"
+        },
+        {
+          "routeId": "IDFM:C01397",
+          "stopId": "IDFM:37579"
+        },
+        {
+          "routeId": "IDFM:C01397",
+          "stopId": "IDFM:39462"
+        },
+        {
+          "routeId": "IDFM:C01397",
+          "stopId": "IDFM:39465"
+        },
+        {
+          "routeId": "IDFM:C01072",
+          "stopId": "IDFM:463677"
+        },
+        {
+          "routeId": "IDFM:C01072",
+          "stopId": "IDFM:39462"
+        },
+        {
+          "routeId": "IDFM:C01072",
+          "stopId": "IDFM:39465"
+        },
+        {
+          "routeId": "IDFM:C01072",
+          "stopId": "IDFM:463674"
+        },
+        {
+          "routeId": "IDFM:C01072",
+          "stopId": "IDFM:26664"
+        },
+        {
+          "routeId": "IDFM:C01072",
+          "stopId": "IDFM:37579"
+        },
+        {
+          "routeId": "IDFM:C02527",
+          "stopId": "IDFM:26664"
+        },
+        {
+          "routeId": "IDFM:C02527",
+          "stopId": "IDFM:39465"
+        },
+        {
+          "routeId": "IDFM:C02527",
+          "stopId": "IDFM:37579"
+        },
+        {
+          "routeId": "IDFM:C01420",
+          "stopId": "IDFM:39465"
+        },
+        {
+          "routeId": "IDFM:C01420",
+          "stopId": "IDFM:37579"
+        },
+        {
+          "routeId": "IDFM:C01420",
+          "stopId": "IDFM:26664"
+        },
+        {
+          "routeId": "IDFM:C01420",
+          "stopId": "IDFM:39462"
+        }
+      ]
+    },
+    {
+      "id": "85e65251-8d94-4167-a421-51f27c5caa3a",
+      "title": "Bus N12 : Travaux - Arrêt(s) non desservi(s)",
+      "description": "<p>L’arrêt Cité - Palais de Justice de la ligne N12 n'est pas desservi en direction de Pont de Sèvres. Reprise estimée : jeudi 31 décembre 2026, à partir de 09h00. Raison : travaux.</p>",
+      "cause": 10,
+      "effect": 6,
+      "activePeriods": [
+        {
+          "start": "2026-09-28T22:00:00.000Z",
+          "end": "2026-12-31T08:00:00.000Z"
+        }
+      ],
+      "informedEntities": [
+        {
+          "routeId": "IDFM:C01420"
+        }
+      ]
+    }
+  ],
+  "n12Realtime": {
+    "source": "idfm-gtfs",
+    "fetchedAt": "2026-10-08T00:28:43.065Z",
+    "expiresAt": "2026-10-08T00:29:43.065Z",
+    "feedTimestamp": "2026-10-08T00:28:00.000Z"
+  },
+  "n12Calls": 264,
+  "n12SkippedStops": [
+    {
+      "id": "gtfs:IDFM:stif:local-264587-C01420-72013|2026-10-07|STIF:StopPoint:Q:491762:|22",
+      "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72013",
+      "lineRef": "STIF:Line::C01420:",
+      "stopRef": "STIF:StopPoint:Q:491762:",
+      "serviceDay": "2026-10-07",
+      "order": 22,
+      "isSkipped": true,
+      "monitored": true
+    },
+    {
+      "id": "gtfs:IDFM:stif:local-264587-C01420-72013|2026-10-07|STIF:StopPoint:Q:26604:|39",
+      "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72013",
+      "lineRef": "STIF:Line::C01420:",
+      "stopRef": "STIF:StopPoint:Q:26604:",
+      "serviceDay": "2026-10-07",
+      "order": 39,
+      "isSkipped": true,
+      "monitored": true
+    },
+    {
+      "id": "gtfs:IDFM:stif:local-264587-C01420-72007|2026-10-08|STIF:StopPoint:Q:491762:|22",
+      "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72007",
+      "lineRef": "STIF:Line::C01420:",
+      "stopRef": "STIF:StopPoint:Q:491762:",
+      "serviceDay": "2026-10-08",
+      "order": 22,
+      "isSkipped": true,
+      "monitored": true
+    },
+    {
+      "id": "gtfs:IDFM:stif:local-264587-C01420-72007|2026-10-08|STIF:StopPoint:Q:26604:|39",
+      "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72007",
+      "lineRef": "STIF:Line::C01420:",
+      "stopRef": "STIF:StopPoint:Q:26604:",
+      "serviceDay": "2026-10-08",
+      "order": 39,
+      "isSkipped": true,
+      "monitored": true
+    },
+    {
+      "id": "gtfs:IDFM:stif:local-264587-C01420-72009|2026-10-08|STIF:StopPoint:Q:491762:|22",
+      "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72009",
+      "lineRef": "STIF:Line::C01420:",
+      "stopRef": "STIF:StopPoint:Q:491762:",
+      "serviceDay": "2026-10-08",
+      "order": 22,
+      "isSkipped": true,
+      "monitored": true
+    },
+    {
+      "id": "gtfs:IDFM:stif:local-264587-C01420-72009|2026-10-08|STIF:StopPoint:Q:26604:|39",
+      "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72009",
+      "lineRef": "STIF:Line::C01420:",
+      "stopRef": "STIF:StopPoint:Q:26604:",
+      "serviceDay": "2026-10-08",
+      "order": 39,
+      "isSkipped": true,
+      "monitored": true
+    },
+    {
+      "id": "gtfs:IDFM:stif:local-264587-C01420-72011|2026-10-08|STIF:StopPoint:Q:491762:|22",
+      "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72011",
+      "lineRef": "STIF:Line::C01420:",
+      "stopRef": "STIF:StopPoint:Q:491762:",
+      "serviceDay": "2026-10-08",
+      "order": 22,
+      "isSkipped": true,
+      "monitored": true
+    },
+    {
+      "id": "gtfs:IDFM:stif:local-264587-C01420-72011|2026-10-08|STIF:StopPoint:Q:26604:|39",
+      "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72011",
+      "lineRef": "STIF:Line::C01420:",
+      "stopRef": "STIF:StopPoint:Q:26604:",
+      "serviceDay": "2026-10-08",
+      "order": 39,
+      "isSkipped": true,
+      "monitored": true
+    },
+    {
+      "id": "gtfs:IDFM:stif:local-264587-C01420-72012|2026-10-08|STIF:StopPoint:Q:491762:|22",
+      "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72012",
+      "lineRef": "STIF:Line::C01420:",
+      "stopRef": "STIF:StopPoint:Q:491762:",
+      "serviceDay": "2026-10-08",
+      "order": 22,
+      "isSkipped": true,
+      "monitored": true
+    },
+    {
+      "id": "gtfs:IDFM:stif:local-264587-C01420-72012|2026-10-08|STIF:StopPoint:Q:26604:|39",
+      "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72012",
+      "lineRef": "STIF:Line::C01420:",
+      "stopRef": "STIF:StopPoint:Q:26604:",
+      "serviceDay": "2026-10-08",
+      "order": 39,
+      "isSkipped": true,
+      "monitored": true
+    },
+    {
+      "id": "gtfs:IDFM:stif:local-264587-C01420-72017|2026-10-08|STIF:StopPoint:Q:491762:|22",
+      "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72017",
+      "lineRef": "STIF:Line::C01420:",
+      "stopRef": "STIF:StopPoint:Q:491762:",
+      "serviceDay": "2026-10-08",
+      "order": 22,
+      "isSkipped": true,
+      "monitored": true
+    },
+    {
+      "id": "gtfs:IDFM:stif:local-264587-C01420-72017|2026-10-08|STIF:StopPoint:Q:26604:|39",
+      "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72017",
+      "lineRef": "STIF:Line::C01420:",
+      "stopRef": "STIF:StopPoint:Q:26604:",
+      "serviceDay": "2026-10-08",
+      "order": 39,
+      "isSkipped": true,
+      "monitored": true
+    },
+    {
+      "id": "gtfs:IDFM:stif:local-264587-C01420-72018|2026-10-08|STIF:StopPoint:Q:491762:|22",
+      "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72018",
+      "lineRef": "STIF:Line::C01420:",
+      "stopRef": "STIF:StopPoint:Q:491762:",
+      "serviceDay": "2026-10-08",
+      "order": 22,
+      "isSkipped": true,
+      "monitored": true
+    },
+    {
+      "id": "gtfs:IDFM:stif:local-264587-C01420-72018|2026-10-08|STIF:StopPoint:Q:26604:|39",
+      "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72018",
+      "lineRef": "STIF:Line::C01420:",
+      "stopRef": "STIF:StopPoint:Q:26604:",
+      "serviceDay": "2026-10-08",
+      "order": 39,
+      "isSkipped": true,
+      "monitored": true
+    },
+    {
+      "id": "gtfs:IDFM:stif:local-264587-C01420-72019|2026-10-08|STIF:StopPoint:Q:491762:|22",
+      "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72019",
+      "lineRef": "STIF:Line::C01420:",
+      "stopRef": "STIF:StopPoint:Q:491762:",
+      "serviceDay": "2026-10-08",
+      "order": 22,
+      "isSkipped": true,
+      "monitored": true
+    },
+    {
+      "id": "gtfs:IDFM:stif:local-264587-C01420-72019|2026-10-08|STIF:StopPoint:Q:26604:|39",
+      "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72019",
+      "lineRef": "STIF:Line::C01420:",
+      "stopRef": "STIF:StopPoint:Q:26604:",
+      "serviceDay": "2026-10-08",
+      "order": 39,
+      "isSkipped": true,
+      "monitored": true
+    },
+    {
+      "id": "gtfs:IDFM:stif:local-264587-C01420-72020|2026-10-08|STIF:StopPoint:Q:491762:|22",
+      "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72020",
+      "lineRef": "STIF:Line::C01420:",
+      "stopRef": "STIF:StopPoint:Q:491762:",
+      "serviceDay": "2026-10-08",
+      "order": 22,
+      "isSkipped": true,
+      "monitored": true
+    },
+    {
+      "id": "gtfs:IDFM:stif:local-264587-C01420-72020|2026-10-08|STIF:StopPoint:Q:26604:|39",
+      "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72020",
+      "lineRef": "STIF:Line::C01420:",
+      "stopRef": "STIF:StopPoint:Q:26604:",
+      "serviceDay": "2026-10-08",
+      "order": 39,
+      "isSkipped": true,
+      "monitored": true
+    },
+    {
+      "id": "gtfs:IDFM:stif:local-264587-C01420-72030|2026-10-08|STIF:StopPoint:Q:26604:|5",
+      "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72030",
+      "lineRef": "STIF:Line::C01420:",
+      "stopRef": "STIF:StopPoint:Q:26604:",
+      "serviceDay": "2026-10-08",
+      "order": 5,
+      "isSkipped": true,
+      "monitored": true
+    }
+  ],
+  "alertsCDNCacheHit": true
+}

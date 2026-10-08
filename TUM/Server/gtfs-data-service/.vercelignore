@@ -1,0 +1,8 @@
+data/
+public/
+node_modules/
+tests/
+.env*
+**/._*
+.DS_Store
+*.log

@@ -1,0 +1,20 @@
+{
+  "name": "bus-connect-idfm-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dedicated PRIM realtime proxy. No database or frontend.",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.cjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^24",
+    "typescript": "5.9.3"
+  },
+  "dependencies": {
+    "gtfs-realtime-bindings": "1.1.1"
+  }
+}

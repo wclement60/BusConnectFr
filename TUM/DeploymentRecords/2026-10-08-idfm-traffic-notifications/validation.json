@@ -1,0 +1,14 @@
+{
+  "checked_at": "2026-10-08T01:26:37.775410+00:00",
+  "javascript_tests": 215,
+  "postgresql_tests": 9,
+  "failed_tests": 0,
+  "scope": "Automatic new IDFM traffic notifications for exact favorite route IDs; no iOS change.",
+  "polling_seconds": 30,
+  "feed_cache_max_seconds": 120,
+  "bootstrap": "Atomic initial snapshot including unmappable alerts, no historical inbox or push.",
+  "deduplication": "Unique user_id/external_disruption_id with INSERT RETURNING; no duplicate push attempt on retry.",
+  "delivery_limit": "Push receipt on a real handset is not tested. Inbox persists if a later provider delivery fails; push is not automatically replayed after durable inbox creation.",
+  "fake_notifications_sent": false,
+  "auth": "Private cron header checked by service-role-only RPC. Existing JWT verification preserved."
+}

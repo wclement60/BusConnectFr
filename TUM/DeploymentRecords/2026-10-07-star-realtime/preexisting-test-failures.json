@@ -1,0 +1,24 @@
+{
+  "globalTests": 2066,
+  "pass": 2052,
+  "fail": 14,
+  "cause": "12 admin and 2 sitemap unit test loaders omit imports already present in the published baseline. No changed runtime file from this correction appears in failing paths.",
+  "files": [
+    {
+      "path": "tests/gtfs-service-admin.test.cjs",
+      "unchangedFromOriginalPublishedBaseline": true
+    },
+    {
+      "path": "tests/transport-canonical.test.cjs",
+      "unchangedFromOriginalPublishedBaseline": true
+    },
+    {
+      "path": "src/app/sitemap.ts",
+      "unchangedFromOriginalPublishedBaseline": true
+    },
+    {
+      "path": "src/lib/admin/gtfsNetworkCorrectionServer.ts",
+      "unchangedFromOriginalPublishedBaseline": true
+    }
+  ]
+}

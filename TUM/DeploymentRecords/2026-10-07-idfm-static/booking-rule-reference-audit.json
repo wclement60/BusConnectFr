@@ -1,0 +1,37 @@
+{
+  "checkedAt": "2026-10-07T16:13:59.811327+00:00",
+  "zipURL": "https://eu.ftp.opendatasoft.com/stif/GTFS/IDFM-gtfs.zip",
+  "etag": "\"6ac655fc-8e9c224\"",
+  "member": "booking_rules.txt",
+  "rangeBytes": 823,
+  "sha256": "31e85d581e853ae9e0571c13b220ee3c22d62ae06d820e2eeda32848a7447a4d",
+  "crc32Verified": true,
+  "columns": [
+    "booking_rule_id",
+    "booking_type",
+    "message",
+    "phone_number",
+    "info_url",
+    "booking_url"
+  ],
+  "ruleCount": 20,
+  "bookingTypeCounts": {
+    "0": 20
+  },
+  "endpointReferences": [
+    "IDFM:SUD_YVELINES:BookingArrangement:daee163f-ca10-4bb2-acf0-f5857dc18c3e:LOC",
+    "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC"
+  ],
+  "allEndpointReferencesUniqueAndPresent": true,
+  "matchingRules": [
+    {
+      "booking_rule_id": "IDFM:SUD_YVELINES:BookingArrangement:daee163f-ca10-4bb2-acf0-f5857dc18c3e:LOC",
+      "booking_type": "0"
+    },
+    {
+      "booking_rule_id": "IDFM:VEXIN:BookingArrangement:3ca04e71-5410-4cc4-b329-274d51b00bc9:LOC",
+      "booking_type": "0"
+    }
+  ],
+  "scope": "Booking references in all 14 problematic trips first/last stops. Intermediate visits were not retained by the endpoint audit; importer must verify each reference independently."
+}

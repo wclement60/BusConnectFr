@@ -1,0 +1,86 @@
+{
+  "checkedAt": "2026-10-07T16:54:37.867852+00:00",
+  "published": true,
+  "version": "c0d98d36fae57165933c5fd7b82ffa9ddb76eccca5dc00d4995773f64b192dd0",
+  "oldCatalogue": [
+    "STAR",
+    "bibus",
+    "lemet",
+    "tbm"
+  ],
+  "newCatalogue": [
+    "IDFM",
+    "STAR",
+    "bibus",
+    "lemet",
+    "tbm"
+  ],
+  "counts": {
+    "agency": 63,
+    "routes": 2026,
+    "stops": 53445,
+    "trips": 557448,
+    "stop_times": 12382509,
+    "calendar": 1092,
+    "calendar_dates": 2914,
+    "shapes": 3476662
+  },
+  "checks": [
+    {
+      "resource": "/v1/networks",
+      "milliseconds": 35.3
+    },
+    {
+      "resource": "/v1/networks",
+      "milliseconds": 23.6
+    },
+    {
+      "resource": "/v1/networks/IDFM/manifest",
+      "milliseconds": 24.9
+    },
+    {
+      "resource": "/v1/networks/IDFM/routes",
+      "milliseconds": 56.1
+    },
+    {
+      "resource": "/v1/networks/IDFM/routes",
+      "milliseconds": 51.7
+    },
+    {
+      "resource": "/v1/networks/IDFM/routes",
+      "milliseconds": 28.7
+    },
+    {
+      "resource": "/v1/networks/IDFM/agencies",
+      "milliseconds": 30.1
+    },
+    {
+      "resource": "/v1/networks/IDFM/trip",
+      "milliseconds": 27.2
+    },
+    {
+      "resource": "/v1/networks/IDFM/departures",
+      "milliseconds": 32.5
+    },
+    {
+      "resource": "/v1/networks/IDFM/itineraries",
+      "milliseconds": 43.5
+    },
+    {
+      "resource": "/v1/networks/IDFM/itineraries",
+      "milliseconds": 1855.1
+    },
+    {
+      "resource": "/v1/networks/IDFM/itineraries",
+      "milliseconds": 2664.9
+    },
+    {
+      "resource": "/v1/networks/STAR/routes",
+      "milliseconds": 26.7
+    },
+    {
+      "resource": "/v1/networks/tbm/routes",
+      "milliseconds": 29.0
+    }
+  ]
+}

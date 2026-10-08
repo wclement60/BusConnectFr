@@ -1,0 +1,27 @@
+{
+  "verifiedAt": "2026-10-05T14:21:00.713666+00:00",
+  "iosBuilds": [
+    {
+      "configuration": "iosDebug",
+      "status": "SUCCEEDED",
+      "logSha256": "6bd3643a2e9b32e0010c3ae626379cba757f629ff17936bde16cf0721bdf2289"
+    },
+    {
+      "configuration": "iosRelease",
+      "status": "SUCCEEDED",
+      "logSha256": "8f441f9718ca86bf68cc4c06352a3eb590ffd47cb73fd5b9cf03b4682adcf37e"
+    }
+  ],
+  "simulator": {
+    "device": "BBAFF7A1-6DF0-49CC-BDAC-82D7D0EADF84",
+    "installed": true,
+    "launchExitCode": 0,
+    "pidAtLaunch": 45505,
+    "visualInspection": "Simulator accessibility control timed out; app launch and read-only API integration verified"
+  },
+  "productionSwiftSmoke": "PASS",
+  "publicApiVersion": "97fe4326f14f9a3b2a25bf228763461eaacdfc79b5edbc01a8e95f5839f8f43f",
+  "productionAdminScreenshot": "admin-published.png",
+  "realUserPushTestSent": false,
+  "appStoreReleaseUploaded": false
+}

@@ -1,0 +1,161 @@
+{
+  "checkedAt": "2026-10-07T16:48:53.508Z",
+  "networkId": "IDFM",
+  "version": "c0d98d36fae57165933c5fd7b82ffa9ddb76eccca5dc00d4995773f64b192dd0",
+  "snapshotBytes": 2959417344,
+  "method": "Real createCloudRuntime/createCloudReader verified local hardlink with isolated store and production query worker limits; in-memory read-only registry, no activation",
+  "materializationTimeoutMs": 60000,
+  "queryTimeoutMs": 5000,
+  "productionHTTPDeadlineMs": 30000,
+  "readings": [
+    {
+      "kind": "STAR_cold_during_IDFM_verification",
+      "networkId": "STAR",
+      "milliseconds": 2286,
+      "status": 200,
+      "items": 1
+    },
+    {
+      "kind": "cold_hash_link_sql",
+      "networkId": "IDFM",
+      "milliseconds": 14684,
+      "status": 200,
+      "items": 1
+    },
+    {
+      "kind": "warm_identical_response_cache",
+      "networkId": "IDFM",
+      "milliseconds": 1,
+      "status": 200,
+      "items": 1
+    },
+    {
+      "kind": "warm_snapshot_different_sql",
+      "networkId": "IDFM",
+      "milliseconds": 8,
+      "status": 200,
+      "items": 1
+    },
+    {
+      "kind": "rematerialize_after_reader_eviction",
+      "networkId": "IDFM",
+      "milliseconds": 7,
+      "status": 200,
+      "items": 1
+    },
+    {
+      "kind": "second_rematerialization",
+      "networkId": "IDFM",
+      "milliseconds": 7,
+      "status": 200,
+      "items": 1
+    }
+  ],
+  "existingService": [
+    {
+      "phase": "before_cold",
+      "resource": "health",
+      "status": 200,
+      "milliseconds": 62
+    },
+    {
+      "phase": "before_cold",
+      "resource": "STAR_routes",
+      "status": 200,
+      "milliseconds": 28
+    },
+    {
+      "phase": "during_cold",
+      "resource": "health",
+      "status": 200,
+      "milliseconds": 26
+    },
+    {
+      "phase": "during_cold",
+      "resource": "STAR_routes",
+      "status": 200,
+      "milliseconds": 6
+    },
+    {
+      "phase": "after_cold",
+      "resource": "health",
+      "status": 200,
+      "milliseconds": 45
+    },
+    {
+      "phase": "after_cold",
+      "resource": "STAR_routes",
+      "status": 200,
+      "milliseconds": 39
+    }
+  ],
+  "peakParentRss": 159653888,
+  "freeBytesBefore": 18805841920,
+  "sameRuntimeSTAR": {
+    "cache": "cold",
+    "IDFMPendingBefore": true,
+    "IDFMPendingAfter": true
+  },
+  "cache": {
+    "localHits": 1,
+    "sharedHits": 0,
+    "misses": 3,
+    "coalesced": 0,
+    "sharedErrors": 0,
+    "entries": 3,
+    "bytes": 1247,
+    "pending": 0,
+    "snapshots": 2,
+    "snapshotBytes": 3175866368,
+    "cachedPhysicalBytes": 216449024,
+    "snapshotEvictions": 0,
+    "catalogue": {
+      "localHits": 0,
+      "sharedHits": 0,
+      "misses": 0,
+      "coalesced": 0,
+      "sharedErrors": 0,
+      "entries": 0,
+      "bytes": 0,
+      "pending": 0
+    }
+  },
+  "worker": {
+    "spawnCount": 1,
+    "completedCount": 3,
+    "timeoutCount": 0,
+    "active": false,
+    "pid": 29011
+  },
+  "cacheAfterRematerialization": {
+    "localHits": 0,
+    "sharedHits": 0,
+    "misses": 1,
+    "coalesced": 0,
+    "sharedErrors": 0,
+    "entries": 1,
+    "bytes": 414,
+    "pending": 0,
+    "snapshots": 1,
+    "snapshotBytes": 2959417344,
+    "cachedPhysicalBytes": 0,
+    "snapshotEvictions": 0,
+    "catalogue": {
+      "localHits": 0,
+      "sharedHits": 0,
+      "misses": 0,
+      "coalesced": 0,
+      "sharedErrors": 0,
+      "entries": 0,
+      "bytes": 0,
+      "pending": 0
+    }
+  },
+  "freeBytesWithCache": 18805829632,
+  "freeBytesAfterCleanup": 18805878784,
+  "caveats": [
+    "Application caches were cold for IDFM and STAR; the OS page cache was not forcibly flushed.",
+    "The same-runtime STAR reading used its existing publication read-only, copied only into isolated cache; production registry and files were not changed.",
+    "A first SHA-256 pass is still required after restart; subsequent rematerialization reuses only a verified inode proof in the same local store instance."
+  ]
+}

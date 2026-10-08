@@ -1,0 +1,103 @@
+{
+  "checkedAt": "2026-10-07T16:30:23.540Z",
+  "networkId": "IDFM",
+  "version": "c0d98d36fae57165933c5fd7b82ffa9ddb76eccca5dc00d4995773f64b192dd0",
+  "snapshotBytes": 2959417344,
+  "method": "Real createCloudRuntime/createCloudReader copy+hash with isolated store and production query worker limits; in-memory read-only registry, no activation",
+  "materializationTimeoutMs": 60000,
+  "queryTimeoutMs": 5000,
+  "productionHTTPDeadlineMs": 30000,
+  "readings": [
+    {
+      "kind": "cold_copy_hash_sql",
+      "milliseconds": 20182,
+      "status": 200,
+      "items": 1
+    },
+    {
+      "kind": "warm_identical_response_cache",
+      "milliseconds": 6,
+      "status": 200,
+      "items": 1
+    },
+    {
+      "kind": "warm_snapshot_different_sql",
+      "milliseconds": 7,
+      "status": 200,
+      "items": 1
+    }
+  ],
+  "existingService": [
+    {
+      "phase": "before_cold",
+      "resource": "health",
+      "status": 200,
+      "milliseconds": 98
+    },
+    {
+      "phase": "before_cold",
+      "resource": "STAR_routes",
+      "status": 200,
+      "milliseconds": 40
+    },
+    {
+      "phase": "during_cold",
+      "resource": "health",
+      "status": 200,
+      "milliseconds": 20
+    },
+    {
+      "phase": "during_cold",
+      "resource": "STAR_routes",
+      "status": 200,
+      "milliseconds": 8
+    },
+    {
+      "phase": "after_cold",
+      "resource": "health",
+      "status": 200,
+      "milliseconds": 80
+    },
+    {
+      "phase": "after_cold",
+      "resource": "STAR_routes",
+      "status": 200,
+      "milliseconds": 41
+    }
+  ],
+  "peakParentRss": 161357824,
+  "freeBytesBefore": 19365863424,
+  "cache": {
+    "localHits": 1,
+    "sharedHits": 0,
+    "misses": 2,
+    "coalesced": 0,
+    "sharedErrors": 0,
+    "entries": 2,
+    "bytes": 802,
+    "pending": 0,
+    "snapshots": 1,
+    "snapshotBytes": 2959417344,
+    "snapshotEvictions": 0,
+    "catalogue": {
+      "localHits": 0,
+      "sharedHits": 0,
+      "misses": 0,
+      "coalesced": 0,
+      "sharedErrors": 0,
+      "entries": 0,
+      "bytes": 0,
+      "pending": 0
+    }
+  },
+  "worker": {
+    "spawnCount": 1,
+    "completedCount": 2,
+    "timeoutCount": 0,
+    "active": false,
+    "pid": 26414
+  },
+  "freeBytesWithCache": 16406429696,
+  "freeBytesAfterCleanup": 19365900288,
+  "coldScope": "Application read cache absent; OS page cache was not flushed. Existing STAR measurements hit the separate published service, not the isolated runtime queue."
+}

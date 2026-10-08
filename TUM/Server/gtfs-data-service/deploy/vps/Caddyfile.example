@@ -1,0 +1,6 @@
+# Set the DNS A record to the VPS before enabling automatic HTTPS.
+gtfs.busconnect.fr {
+    encode zstd gzip
+    header Strict-Transport-Security "max-age=31536000"
+    reverse_proxy 127.0.0.1:8787
+}

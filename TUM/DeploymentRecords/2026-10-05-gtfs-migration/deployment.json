@@ -1,0 +1,91 @@
+{
+  "recordedAt": "2026-10-05T14:17:15.766224+00:00",
+  "backend": {
+    "id": "dpl_5XVe2bM3dUepjbYqvX4JSowo1iit",
+    "url": "https://busconnect-gtfs.vercel.app",
+    "deploymentUrl": "https://busconnect-gtfs-i9zsnbv4p-busconnect.vercel.app",
+    "state": "READY"
+  },
+  "website": {
+    "id": "dpl_H6b7ZU4oWF1wWEGyoWLL8FkQT3s8",
+    "url": "https://www.busconnect.fr/admin/gtfs-auto-update",
+    "deploymentUrl": "https://bus-connect-3c7kxnm6a-busconnect.vercel.app",
+    "state": "READY",
+    "observedUI": [
+      "STAR active",
+      "151 route options",
+      "C1 215 dated trips",
+      "update interval 6 hours",
+      "cron checks every minute"
+    ]
+  },
+  "safety": {
+    "legacyGTFSDataDeleted": false,
+    "legacyAndroidImportJobsChanged": false,
+    "userFavoritesDeleted": false,
+    "manualTestNotificationsSent": false,
+    "appStoreOrTestFlightUploaded": false
+  },
+  "iosSourceHashes": [
+    {
+      "path": "Core/Config.swift",
+      "sha256": "1c0eec0c12c8bdf45dfac8cfdef065939487a1fe53065f124c4c599574be9550"
+    },
+    {
+      "path": "Core/GTFS/GTFSNetworkRegistry.swift",
+      "sha256": "ef71ffb23e441ad7e11972f2ab9cdd45760d83d6f74efb05c8cb776048769c40"
+    },
+    {
+      "path": "Core/GTFS/GTFSPrototypeClient.swift",
+      "sha256": "fd4fd5e4ec623b7776cc5d13f9aa665575e0061f0da7a9210ea70580c2be3e92"
+    },
+    {
+      "path": "Core/GTFS/GTFSAppDataService.swift",
+      "sha256": "c4728c32073a95e89988e11eb8861ed18eadcdffb061d71436580ccadfa83255"
+    },
+    {
+      "path": "Core/Supabase/SupabaseService.swift",
+      "sha256": "fa7212383c676d778ca098953f94ac10d9c5ebecc7db08026df64ee0f08756e6"
+    },
+    {
+      "path": "Core/Favorites/FavoriteTripCreationService.swift",
+      "sha256": "f05308b9dcf38252e5b2ee6ce9555b15a6ad0ba533009f7a8228625f5792341a"
+    },
+    {
+      "path": "Core/Favorites/FavoriteTripCatalogService.swift",
+      "sha256": "d7019f9f2f01385e0bf1ded0f108910b838f958aa034927ef1684b09e2039393"
+    },
+    {
+      "path": "Features/MainTabView.swift",
+      "sha256": "125221830ac93ce0081f70863ddb106e08a4a4aeecc099bb46c4f887aab081b0"
+    },
+    {
+      "path": "Features/Lines/LinesView.swift",
+      "sha256": "d309551f9deeec2d147d97c977c96434109e80d580a7d75ab7eb2626c81a18f7"
+    },
+    {
+      "path": "Features/Lines/DirectionView.swift",
+      "sha256": "bf6e3ebc6c3a7ba45277315cbe835687ff33744e3fc377c05d0edfdafe300077"
+    },
+    {
+      "path": "Features/Lines/LineScheduleMapView.swift",
+      "sha256": "d5551f5e395cba05aaabe537d65449bc809cf846d659cd594501085237153ef6"
+    },
+    {
+      "path": "Features/Map/InteractivePlanView.swift",
+      "sha256": "d6941e8b001abc35bfb4b71444b6cccbce6086a9363f6f9282dbd5dc0dc89a79"
+    },
+    {
+      "path": "Features/Timetable/StopScheduleView.swift",
+      "sha256": "009d83d4ad9aa849e6fe556bf7aae51ca15f99405acee4f648359213c9cdf806"
+    },
+    {
+      "path": "Features/Timetable/ExceptionalTripAdjustments.swift",
+      "sha256": "0bf9a47fe3322348760fa3edfe11699667f9ccda6998135ac59713e164b6910f"
+    },
+    {
+      "path": "../TUMShared/WidgetScheduleFetcher.swift",
+      "sha256": "b77aa6bf79fd6abe0d70b129e7dea494354c47da7196e6a83015bf8b9fde9b68"
+    }
+  ]
+}

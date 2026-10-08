@@ -1,0 +1,66 @@
+[
+  {
+    "path": "src/app/api/plan-interactif/vehicle-stops/route.ts",
+    "sha256": "09b817fea52d5b9222648d7353a05b3763bcac9f2299cd41eea7ed38483596db"
+  },
+  {
+    "path": "src/components/interactive-map/VehicleTimeline.tsx",
+    "sha256": "ed16d1601640f0d5ffce4d3f17badc647403f2331f226460657e367d1d33c29b"
+  },
+  {
+    "path": "src/lib/interactiveMap/types.ts",
+    "sha256": "fb9d5b530f0dbc128ea0a180bbb2676029a569751d53d9d4437b9b305f0e43e3"
+  },
+  {
+    "path": "src/lib/interactiveMap/liveUpdates.ts",
+    "sha256": "f2a9b3c52051d8525b049e22c99ab1be499ab668a70839c94773b24a9181296f"
+  },
+  {
+    "path": "src/lib/interactiveMap/journeyPresentation.ts",
+    "sha256": "7ed84fc9cef89a28a54d4acaae4b4b3b7425a01c34f1941aa07638ee0bb80c11"
+  },
+  {
+    "path": "src/lib/interactiveMap/catalog.ts",
+    "sha256": "5702904f5deca7daae999a0ba1fb302855c58c12f3c715d43dd3db0f17d18e07"
+  },
+  {
+    "path": "src/lib/interactiveMap/timeline.ts",
+    "sha256": "576abb33f1c5d04b50b0b2c0f6b3720539a3bfbb7dc97eca1776e5daa09160e5"
+  },
+  {
+    "path": "src/lib/interactiveMap/publicData.ts",
+    "sha256": "3c186d3dd24832eb65b06f750720d2a4897e7a264ef406837222c416cb58c793"
+  },
+  {
+    "path": "src/lib/interactiveMap/gtfsTripUpdates.ts",
+    "sha256": "2472c5dfc271bc4450d24d13059b309e84e88667ae4460e29689190ffd32f1f2"
+  },
+  {
+    "path": "tests/interactive-map-gtfs-timeline-client.test.cjs",
+    "sha256": "15610b1db9eeccd1f6bcdaebd5cb83ea1e1b5fba95eb245e7d0fc87d062bc13a"
+  },
+  {
+    "path": "tests/interactive-map-gtfs-trip-updates.test.cjs",
+    "sha256": "8f6e2b5a6af244866deb13a4e41db5227222145eb76f8653d88d60a15cdd01de"
+  },
+  {
+    "path": "tests/interactive-map-timeline.test.cjs",
+    "sha256": "f8bdab063745795151ba371f61f4f4419f7e456c96c4c4329cc494ccc9ad070f"
+  },
+  {
+    "path": "tests/interactive-map-catalog.test.cjs",
+    "sha256": "406de1cc327a74a403dd0f6ce9456ec8828dfcff41cbcddc70bdc5edec8b8a45"
+  },
+  {
+    "path": "tests/interactive-map-journey-presentation.test.cjs",
+    "sha256": "ef16cb577ed5260719b773e3803711d0b4d1069a20d9b7ed75073c25a252d94a"
+  },
+  {
+    "path": "tests/fixtures/star-trip-update.json",
+    "sha256": "d93f8820c98c1dc28a54dee3e4b8b6085103b5bce991e89bd6dfcc0cca4007e4"
+  },
+  {
+    "path": "tests/fixtures/star-trip-update-static.json",
+    "sha256": "bbd620c775730d56ca52b5179588e7d260727acb7c6d414dfdafadbc7561c302"
+  }
+]

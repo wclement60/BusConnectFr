@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sources, licence et téléchargement du référentiel des communes utilisé par BusConnect.">
+  <title>Sources géographiques · BusConnect</title>
+  <link rel="stylesheet" href="/status/status.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Aller au contenu</a>
+  <header class="site-header"><div class="header-inner">
+    <a class="brand" href="https://www.busconnect.fr"><img class="brand-logo" src="/status/busconnect.svg" alt="BusConnect" width="136" height="53"></a>
+    <span class="header-label">Sources géographiques</span>
+    <a class="site-link" href="/">État des réseaux</a>
+  </div></header>
+  <main class="page-shell" id="main">
+    <section class="hero" aria-labelledby="title"><div>
+      <p class="eyebrow">Données ouvertes · Millésime 2026</p>
+      <h1 id="title">Les communes de vos arrêts.</h1>
+      <p class="hero-description">BusConnect utilise les contours des communes pour identifier la ville d’un arrêt à partir de ses coordonnées.</p>
+    </div></section>
+    <section class="overview" aria-labelledby="source-heading">
+      <div class="service-banner tone-info"><div>
+        <h2 id="source-heading">Source et attribution</h2>
+        <p>Source : data.gouv.fr, Contours administratifs 2026 à 5 mètres, issus d’IGN ADMIN EXPRESS et des contributeurs indiqués dans le jeu officiel, dont les contributeurs OpenStreetMap pour certaines collectivités d’outre-mer.</p>
+      </div></div>
+      <dl class="date-list">
+        <div class="date-row"><dt>Jeu d’origine et contributeurs</dt><dd><a href="https://www.data.gouv.fr/datasets/contours-administratifs">Contours administratifs sur data.gouv.fr</a></dd></div>
+        <div class="date-row"><dt>Licence de la source et de la base dérivée</dt><dd><a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License 1.0 — ODbL</a></dd></div>
+        <div class="date-row"><dt>Attribution OpenStreetMap</dt><dd><a href="https://www.openstreetmap.org/copyright">© les contributeurs OpenStreetMap</a></dd></div>
+        <div class="date-row"><dt>Fichier officiel</dt><dd><a href="https://etalab-datasets.geo.data.gouv.fr/contours-administratifs/2026/geojson/communes-5m.geojson.gz">Contours 2026 — GeoJSON compressé</a></dd></div>
+      </dl>
+    </section>
+    <section class="networks-section" aria-labelledby="download-heading">
+      <div class="section-heading"><h2 id="download-heading">Télécharger le référentiel BusConnect</h2></div>
+      <p class="hero-description">La base dérivée contient les codes, noms et contours des communes. Elle conserve les trous et les îles des polygones. Les arrondissements municipaux sont exclus ; Paris, Lyon et Marseille restent présents comme communes.</p>
+      <p><a class="refresh-button" href="/geography/municipalities-2026.sqlite.gz" download>Télécharger la base SQLite compressée (.gz)</a></p>
+      <p><a href="/geography/source.json">Consulter la provenance, la date de préparation, les volumes et les empreintes SHA256</a></p>
+      <p class="hero-description">Cette base dérivée est mise à disposition sous ODbL 1.0. Vous pouvez la réutiliser en respectant l’attribution et les conditions de partage de cette licence. Elle ne contient aucune donnée personnelle.</p>
+    </section>
+    <aside class="explanation"><span class="info-icon" aria-hidden="true">i</span><div>
+      <h2>Une limite de précision près des frontières</h2>
+      <p>Les contours sont généralisés à 5 mètres. Leur précision et celle des coordonnées des arrêts peuvent laisser certains points sans commune certaine.</p>
+    </div></aside>
+  </main>
+  <footer class="site-footer"><div><span class="footer-brand">BusConnect</span><a href="/">État des données de transport</a></div></footer>
+</body>
+</html>

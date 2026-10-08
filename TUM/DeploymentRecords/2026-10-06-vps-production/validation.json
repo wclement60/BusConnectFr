@@ -1,0 +1,355 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-10-06",
+  "recordedAt": "2026-10-06T15:42:51Z",
+  "status": "production_deployed_and_verified",
+  "evidenceScope": "Verified production facts reported by the deploying agent and eight inspected read-only result files retained in evidence/. Tests cover the explicitly listed scenarios; no user notifications were sent and no secret values are recorded.",
+  "productionChanged": true,
+  "publicApi": {
+    "baseUrl": "https://gtfs.busconnect.fr",
+    "ipv4": "64.31.63.76",
+    "httpsAvailable": true
+  },
+  "host": {
+    "operatingSystem": "Ubuntu 24.04.3",
+    "nodeVersionReported": "24.21",
+    "caddyVersion": "2.11.7",
+    "storage": "Local immutable SQLite snapshots and transactional SQLite metadata",
+    "importProcess": "Separate child process",
+    "release": "20261006-query-isolation",
+    "sqlQueryProcess": "Separate persistent child process, maximum old-space heap 256 MiB, five-second deadline",
+    "verifiedAccessProtections": {
+      "sshPasswordAuthentication": false,
+      "sshKeyboardInteractiveAuthentication": false,
+      "rootSshAuthentication": "key_only",
+      "ufwAllowedTcpPorts": [
+        22,
+        80,
+        443
+      ],
+      "serviceEnvironmentOwner": "root",
+      "serviceEnvironmentMode": "0600",
+      "temporaryLocalEnvironmentCopiesRemoved": true,
+      "temporaryRootVpsEnvironmentCopyRemoved": true
+    }
+  },
+  "administration": {
+    "url": "https://www.busconnect.fr/admin/gtfs-auto-update",
+    "hosting": "Vercel",
+    "deploymentId": "dpl_xoGqBRhkuGnWWzEj36FR2gapA3SG",
+    "gtfsServiceUrl": "https://gtfs.busconnect.fr",
+    "usesVps": true,
+    "visualVerification": {
+      "tbmEnabled": true,
+      "tbmAutomaticUpdateIntervalHours": 24,
+      "method": "Authenticated administration UI observed by computer-use tool",
+      "screenshot": "admin-tbm.png",
+      "screenshotSha256": "604ebedd30b11362715b071017ac6a91855d89839fbe0c4d48fb9d0c449fa002"
+    }
+  },
+  "networks": {
+    "STAR": {
+      "publishedVersion": "a9b2370796b50cce846a3fdce3fbbbd83870bcbab02cfcc8aee5877c8efe6511",
+      "routes": 151,
+      "automaticUpdateIntervalHours": 6
+    },
+    "TBM": {
+      "importStatus": "succeeded",
+      "importedVersion": "87740a6c3794739c891658dfb512d831dba1be1f8ea2e1aa5079354e6b2f18c4",
+      "routes": 202,
+      "stopTimes": 2976382,
+      "importDurationSeconds": 158,
+      "publicActivationStatus": "enabled_and_public_reads_verified",
+      "automaticUpdateIntervalHours": 24,
+      "nextScheduledCheckAtObserved": "2026-10-07T15:40:53.403Z"
+    }
+  },
+  "measurements": {
+    "peakMemoryBytes": 1342439424,
+    "memoryScope": "Service process group on the VPS during initial deployment validation",
+    "concurrentSourceCheck": {
+      "networkId": "TBM",
+      "release": "20261006-query-isolation",
+      "succeeded": true,
+      "durationSeconds": 1.945,
+      "unchanged": true,
+      "publishedVersionStable": true,
+      "starReads": {
+        "count": 5,
+        "httpStatuses": [
+          200,
+          200,
+          200,
+          200,
+          200
+        ],
+        "minimumMs": 10,
+        "maximumMs": 27
+      },
+      "healthReads": {
+        "count": 5,
+        "httpStatuses": [
+          200,
+          200,
+          200,
+          200,
+          200
+        ],
+        "minimumMs": 10,
+        "maximumMs": 21
+      },
+      "scope": "Read availability during a real repeated source download/check, unchanged feed; not a full rebuild/load capacity test",
+      "sourceResult": "evidence/read-during-source-check.json"
+    }
+  },
+  "tests": {
+    "initialBackendOnVps": {
+      "passed": 148,
+      "failed": 0,
+      "phase": "Initial deployment, before final itinerary and query-executor corrections"
+    },
+    "finalBackend": {
+      "release": "20261006-query-isolation",
+      "mac": {
+        "passed": 174,
+        "failed": 0,
+        "durationSeconds": 4.6
+      },
+      "vps": {
+        "passed": 174,
+        "failed": 0,
+        "durationSeconds": 32.9
+      }
+    }
+  },
+  "sourceDefaultLimits": {
+    "scope": "Current VPS release source and supplied systemd unit; heap limits do not represent total process memory",
+    "maximumSnapshotBytes": 1073741824,
+    "maximumZipBytes": 67108864,
+    "maximumSnapshotCacheBytes": 4294967296,
+    "minimumFreeBytesBeforeImport": 8589934592,
+    "maximumPublicResponseBytes": 4194304,
+    "httpMaxOldSpaceSizeMb": 512,
+    "importMaxOldSpaceSizeMb": 512,
+    "importTimeoutMs": 720000,
+    "importLeaseMs": 900000,
+    "schedulerIntervalMs": 60000,
+    "maintenanceIntervalMs": 3600000,
+    "systemdMemoryHigh": "1280M",
+    "systemdMemoryMax": "1536M",
+    "retention": {
+      "keepsCurrentVersion": true,
+      "minimumRecentVersionsPerNetwork": 2,
+      "recentVersionDays": 7,
+      "abandonedStagingEligibleAfterHours": 24
+    }
+  },
+  "clients": {
+    "iosAndWidget": {
+      "configuredBaseUrl": "https://gtfs.busconnect.fr",
+      "configurationFile": "Core/Config.swift",
+      "debugOverridePreserved": true,
+      "simulatorBuild": "succeeded",
+      "installation": "installed_and_launched_in_simulator",
+      "testFlightOrAppStoreDistribution": "not_published_by_this_deployment",
+      "existingDistributedBinaries": "Retain embedded API URL; legacy GTFS public API redirects to the VPS and Swift compatibility smoke passed",
+      "adapterSmoke": "passed_against_published_api",
+      "adapterSmokeLog": "evidence/ios-adapter-smoke.log",
+      "simulatorId": "BBAFF7A1-6DF0-49CC-BDAC-82D7D0EADF84",
+      "bundleId": "com.bustum.app",
+      "visualValidation": "not_performed_computer_use_tool_timed_out",
+      "legacyUrlAdapterSmoke": "passed_against_legacy_url_following_307_redirect",
+      "legacyUrlAdapterSmokeLog": "evidence/ios-legacy-redirect-smoke.log"
+    },
+    "android": {
+      "migrationStatus": "not_changed_by_this_deployment"
+    },
+    "notifications": {
+      "gtfsServiceUrl": "https://gtfs.busconnect.fr",
+      "environmentVerification": "Matched expected value by digest; secret value not exposed",
+      "existingEnvironmentAwareFunctions": 5,
+      "functionsRedeployed": false,
+      "databasePushPerformed": false,
+      "notificationDeliveryToUsersTested": false,
+      "sourceResult": "evidence/cutover.json"
+    }
+  },
+  "deployedCorrections": {
+    "itineraryCandidatePruning": {
+      "localImplementation": "completed",
+      "productionDeployment": "confirmed_in_release_20261006-query-isolation",
+      "searchBudgetMs": 2000,
+      "maximumEvents": 200000,
+      "maximumExpansions": 400000,
+      "preservesEqualArrivalTieBreakers": true
+    },
+    "isolatedSqlQueries": {
+      "localImplementation": "completed",
+      "productionDeployment": "confirmed_in_release_20261006-query-isolation",
+      "process": "Persistent child process separate from HTTP and import worker",
+      "queryTimeoutMs": 5000,
+      "defaultMaxOldSpaceSizeMb": 256,
+      "timeoutHttpStatus": 503,
+      "timeoutErrorCode": "query_timeout"
+    }
+  },
+  "publicReadValidation": {
+    "STAR": {
+      "ok": true,
+      "requests": 200,
+      "successfulRequests": 200,
+      "configuredConcurrency": 20,
+      "observedMaximumConcurrency": 20,
+      "durationMs": 245.88,
+      "latency": {
+        "count": 200,
+        "p50Ms": 16.8,
+        "p95Ms": 69.67,
+        "maxMs": 153.96
+      },
+      "setup": {
+        "requests": 12,
+        "latency": {
+          "count": 12,
+          "p50Ms": 25.63,
+          "p95Ms": 1534.56,
+          "maxMs": 1534.56
+        }
+      },
+      "errors": {},
+      "cache": "Warm cache after discovery and baseline requests",
+      "limitations": [
+        "Warm cache: repeated immutable URLs after discovery and baseline reads.",
+        "At most 200 measured requests and 20 concurrent requests; this does not validate 1500 simultaneous users."
+      ],
+      "sourceResult": "evidence/read-after-fix.json",
+      "initialFunctionalSmoke": {
+        "status": "PASS",
+        "sourceResult": "evidence/star-public-smoke.json",
+        "scope": "Initial public STAR read-only functional smoke, not a concurrent-user benchmark"
+      }
+    },
+    "TBM": {
+      "ok": true,
+      "networkId": "TBM",
+      "version": "87740a6c3794739c891658dfb512d831dba1be1f8ea2e1aa5079354e6b2f18c4",
+      "routeId": "59",
+      "route": "A",
+      "tripId": "t_268437339_6",
+      "stops": 4,
+      "itineraries": 2,
+      "times": [
+        {
+          "endpoint": "/v1/networks",
+          "ms": 50
+        },
+        {
+          "endpoint": "/v1/networks/TBM/manifest",
+          "ms": 11
+        },
+        {
+          "endpoint": "/v1/networks/TBM/routes",
+          "ms": 3965
+        },
+        {
+          "endpoint": "/v1/networks/TBM/trips",
+          "ms": 37
+        },
+        {
+          "endpoint": "/v1/networks/TBM/trip",
+          "ms": 11
+        },
+        {
+          "endpoint": "/v1/networks/TBM/departures",
+          "ms": 53
+        },
+        {
+          "endpoint": "/v1/networks/TBM/stop-routes",
+          "ms": 17
+        },
+        {
+          "endpoint": "/v1/networks/TBM/itineraries",
+          "ms": 767
+        }
+      ],
+      "requests": 8,
+      "routesReadWasCold": true,
+      "sourceResult": "evidence/tbm-public-smoke.json"
+    }
+  },
+  "legacyVercel": {
+    "baseUrl": "https://busconnect-gtfs.vercel.app",
+    "starSchedule": "disabled",
+    "legacyDataPreserved": true,
+    "compatibilityRedirect": {
+      "httpStatus": 307,
+      "destination": "https://gtfs.busconnect.fr",
+      "deployment": "deployed_and_verified",
+      "deploymentId": "dpl_5MknqycVyt4w8X4m2ZrJsUxxJDnB",
+      "deploymentState": "READY",
+      "deploymentTarget": "production",
+      "deploymentUrl": "https://busconnect-gtfs-ltqtt4o91-busconnect.vercel.app",
+      "alias": "https://busconnect-gtfs.vercel.app",
+      "paths": [
+        "/v1/:path*",
+        "/health"
+      ],
+      "queryParametersPreserved": true,
+      "compatibilitySmoke": "passed",
+      "sourceResult": "evidence/compatibility-smoke.json",
+      "swiftSmokeResult": "evidence/ios-legacy-redirect-smoke.log"
+    },
+    "cron": "removed_from_deployment",
+    "cutoverSourceResult": "evidence/cutover.json"
+  },
+  "scopeLimitations": [
+    "The 200 measured warm-cache reads with maximum observed concurrency 20 do not validate 1500 simultaneous users.",
+    "The concurrent source check downloaded unchanged TBM data and left the published version stable; it does not validate a full rebuild under concurrent read load.",
+    "The simulator app was built, installed and launched, and Swift API tests passed; visual simulator inspection could not be completed because the computer-use tool timed out.",
+    "No TestFlight/App Store publication or Android application migration was performed.",
+    "Notification endpoint configuration was verified without sending test notifications to users.",
+    "The retained legacy API redirect preserves client compatibility tested here; legacy data and services required by existing applications were not removed."
+  ],
+  "evidenceFiles": [
+    {
+      "path": "evidence/read-after-fix.json",
+      "bytes": 2476,
+      "sha256": "d226888cd48cee7b197ce3cd196e80a08f0a0e44f202f6c8de8e21343cf72496"
+    },
+    {
+      "path": "evidence/tbm-public-smoke.json",
+      "bytes": 823,
+      "sha256": "eec286786abacd54fc18ae3d0a5fb07fd1280bba7ebd20450507e68fa2e59290"
+    },
+    {
+      "path": "evidence/star-public-smoke.json",
+      "bytes": 1662,
+      "sha256": "efdca1975a0ec824b6abac54387790c587f66f131f3b3fdf22ad3a12de672992"
+    },
+    {
+      "path": "evidence/compatibility-smoke.json",
+      "bytes": 437,
+      "sha256": "01bdb1418799af862b7d77d6f94d56e28e59e4f3d654533e4ec6615832d406cf"
+    },
+    {
+      "path": "evidence/read-during-source-check.json",
+      "bytes": 1112,
+      "sha256": "fdd7cc2e7480ae992073d46b0f64a7c3826132fd41176a119e3aa980fab28aca"
+    },
+    {
+      "path": "evidence/cutover.json",
+      "bytes": 344,
+      "sha256": "2cf54dc4fc1c0b63e313c72c307f0dbc88c2aa15c38a4961fa9c350e3d707c07"
+    },
+    {
+      "path": "evidence/ios-adapter-smoke.log",
+      "bytes": 246,
+      "sha256": "edf8007c6476db3fc23092fb0b74c10244c45ac768d347ba6bb75ae6562a84a7"
+    },
+    {
+      "path": "evidence/ios-legacy-redirect-smoke.log",
+      "bytes": 246,
+      "sha256": "edf8007c6476db3fc23092fb0b74c10244c45ac768d347ba6bb75ae6562a84a7"
+    }
+  ]
+}

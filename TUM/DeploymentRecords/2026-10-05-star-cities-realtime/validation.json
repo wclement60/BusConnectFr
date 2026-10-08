@@ -1,0 +1,46 @@
+{
+  "date": "2026-10-05",
+  "changes": [
+    "Expose existing STAR stop_desc municipalities through trip API and iOS adapters",
+    "Start timeline realtime and connection hydration concurrently",
+    "Fetch published realtime and manual corrections concurrently while preserving manual precedence"
+  ],
+  "backend": {
+    "deploymentId": "dpl_2H5Mkt4m3B5T4zmAXp76a7h9LZGX",
+    "status": "READY",
+    "alias": "https://busconnect-gtfs.vercel.app",
+    "snapshotVersion": "97fe4326f14f9a3b2a25bf228763461eaacdfc79b5edbc01a8e95f5839f8f43f",
+    "newImportRequired": false,
+    "publicSmokeTest": {
+      "tripId": "6_LUNDI-17818881",
+      "stopCount": 41,
+      "stopsWithMunicipality": 41,
+      "municipalities": ["Chantepie", "Rennes", "Saint-Grégoire"]
+    }
+  },
+  "validation": {
+    "backendTests": {"passed": 60, "failed": 0},
+    "timelineHydrationChecks": 35,
+    "oldSequentialConnectionOrderRegressionDetected": true,
+    "screenSourceChecksPerTimezone": 40,
+    "realtimeConcurrencyChecksPerTimezone": 15,
+    "stopScheduleChecksPerTimezone": 49,
+    "widgetChecksPerTimezone": 29,
+    "timezones": ["Europe/Paris", "America/Los_Angeles"],
+    "iosSimulatorBuild": "BUILD SUCCEEDED",
+    "buildLog": "/private/tmp/gtfs-star-cities-realtime-final-build.log",
+    "backendTestLog": "/private/tmp/gtfs-star-cities-server-tests.log"
+  },
+  "ios": {
+    "installedInSimulator": "BBAFF7A1-6DF0-49CC-BDAC-82D7D0EADF84",
+    "bundleId": "com.bustum.app",
+    "normalSimulatorSigning": true,
+    "appStoreRelease": false,
+    "visualVerification": "C1 bus 714 displays Rennes stop subtitles, Saint-Grégoire endpoint subtitle, connection badges and live +4 minute delays",
+    "screenshot": "c1-cities-realtime.png"
+  },
+  "limitations": [
+    "Actual realtime latency remains dependent on network and provider; no end-to-end latency benchmark was performed",
+    "Higher user traffic can increase Vercel usage despite caching; no fixed production cost guarantee"
+  ]
+}

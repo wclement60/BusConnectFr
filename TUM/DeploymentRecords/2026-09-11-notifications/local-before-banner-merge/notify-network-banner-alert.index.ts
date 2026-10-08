@@ -1,0 +1,662 @@
+// Supabase Edge Function : notify-network-banner-alert
+// Déclenchée par un trigger SQL sur INSERT / UPDATE de `alert_reseau`
+// quand une alerte bandeau est publiée (etat = 1).
+//
+// Notifie tous les utilisateurs qui ont le réseau en favori (`favorite_networks`).
+//
+// Variables d'environnement (identiques à notify-trip-cancellation) :
+//   SUPABASE_URL, SB_SERVICE_KEY, APNS_KEY_ID, APNS_TEAM_ID,
+//   APNS_PRIVATE_KEY, APNS_BUNDLE_ID
+// Optionnel — reformulation IA gratuite via Google Gemini (fallback auto si absent) :
+//   GEMINI_API_KEY   → https://aistudio.google.com/apikey
+
+import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
+import {
+  normalizedNetworkId,
+  resolveNetworkDisplayName,
+} from "../_shared/networkDisplayName.ts";
+import {
+  dedupeTokensByUserDevice,
+  fetchDeviceTokensForUsers,
+  sendPushToDevice,
+  type DeviceTokenRow,
+} from "../_shared/pushDelivery.ts";
+
+const SUPABASE_URL = Deno.env.get("SUPABASE_URL")!;
+const SUPABASE_SERVICE_KEY = Deno.env.get("SB_SERVICE_KEY")!;
+const GEMINI_API_KEY = Deno.env.get("GEMINI_API_KEY") ?? "";
+const GEMINI_MODELS = [
+  "gemini-2.5-flash-lite",
+  "gemini-flash-lite-latest",
+  "gemini-2.5-flash",
+  "gemini-3.1-flash-lite",
+];
+
+const USER_ID_CHUNK = 200;
+const INBOX_BATCH = 200;
+const NOTIF_TITLE_MAX = 60;
+const NOTIF_BODY_MAX = 75;
+
+type NotificationCopy = { title: string; body: string; source: "gemini" | "summary" | "original" };
+
+const NOTIFICATION_TOPICS = [
+  "GRÈVE",
+  "TRAVAUX",
+  "PERTURBATION",
+  "ARRÊT MODIFIÉ",
+  "ÉVÉNEMENT",
+  "INFORMATION",
+] as const;
+
+type NotificationTopic = (typeof NOTIFICATION_TOPICS)[number];
+
+const GEMINI_SUMMARIZE_INSTRUCTION = `Tu reformules une alerte transport pour une notification push iOS.
+Réponds UNIQUEMENT en JSON valide: {"topic":"...","body":"..."}.
+
+topic — choisis EXACTEMENT une valeur parmi:
+- GRÈVE : grève, mouvement social, préavis de grève des agents UNIQUEMENT
+- TRAVAUX : travaux, voirie, chantier, coupure de route pour travaux
+- PERTURBATION : retards, incident technique, panne, trafic perturbé sans cause sociale
+- ARRÊT MODIFIÉ : arrêt non desservi, suppression, déviation, itinéraire modifié
+- ÉVÉNEMENT : événement sportif, course, marathon, festival, fête, concert, marché, cérémonie
+- INFORMATION : info générale sans perturbation claire
+
+Règles topic (critiques):
+- Ne JAMAIS mettre GRÈVE pour un événement sportif, festival, travaux, accident ou intempéries
+- "manifestation" = GRÈVE seulement si manifestation sociale / syndicale explicite, pas événement sportif
+- Si plusieurs causes, privilégie la cause principale (ex. événement sportif → ÉVÉNEMENT même s'il y a des retards)
+- Ignore un titre admin trompeur si le message dit autre chose
+
+body — une phrase ultra-courte, max 75 caractères (espaces inclus):
+- Ne pas répéter le nom du réseau (déjà dans le titre push)
+- Une seule info clé : arrêts concernés OU lignes + date si indispensable
+- Garder les noms de lignes exacts (A, B, C1…)
+- Ne pas inventer grève, travaux ou cause absente du texte source
+- Ton direct, sans guillemets ni emoji
+
+Exemples:
+{"topic":"ÉVÉNEMENT","body":"Événement sportif Creil, arrêts Gambetta-Carnot non desservis, lignes A B C1 C2 D"}
+{"topic":"TRAVAUX","body":"Collège Aubrac fermé dès juillet, lignes A1 A2 C"}
+{"topic":"GRÈVE","body":"Grève mardi, lignes A B perturbées"}`;
+
+function normalizeSpaces(value: string): string {
+  return value.replace(/\s+/g, " ").trim();
+}
+
+function clampText(value: string, max: number): string {
+  const trimmed = normalizeSpaces(value);
+  if (trimmed.length <= max) return trimmed;
+  const slice = trimmed.slice(0, max - 1);
+  const lastSpace = slice.lastIndexOf(" ");
+  const cut = lastSpace > max * 0.55 ? slice.slice(0, lastSpace) : slice;
+  return `${cut.trim()}…`;
+}
+
+function stripLeadingDatePrefix(value: string): string {
+  return normalizeSpaces(
+    value
+      .replace(/^(Du|Le|À partir du|Des le|Dès le)\s+[\d./\s\-–—au]+(?:\s*[-–—:]\s*)?/i, "")
+      .replace(/^\([^)]{1,80}\)\s*/, "")
+      .replace(/^[\-–—:\s]+/, "")
+  );
+}
+
+function formatNotificationTitle(networkDisplayName: string, topicLabel: string): string {
+  const net = clampText(networkDisplayName, NOTIF_TITLE_MAX - topicLabel.length - 3);
+  return `${net} - ${topicLabel}`;
+}
+
+function isSocialStrikeContext(lower: string): boolean {
+  if (/mouvement social|pr[ée]avis de gr[èe]ve|gr[èe]ve(?:\s|$|[,.)])/i.test(lower)) return true;
+  // Manifestation = grève seulement si contexte social, pas sportif/culturel
+  if (/manifestation/.test(lower)) {
+    if (/sportiv|course|marathon|festival|concert|f[êe]te|c[ée]r[ée]monie|d[ée]fil[ée]/.test(lower)) {
+      return false;
+    }
+    return /syndic|social|gr[èe]ve|revendic/.test(lower) || !/sportiv|[ée]v[ée]nement/.test(lower);
+  }
+  return false;
+}
+
+function detectTopicLabel(alertName: string, alertMessage: string): NotificationTopic {
+  const lower = normalizeSpaces(`${alertName} ${alertMessage}`).toLowerCase();
+
+  if (
+    /[ée]v[ée]nement sportif|course(?:\s|$)|marathon|semi[- ]marathon|triathlon|cyclisme|football|rugby|comp[ée]tition sportive|match(?:\s|$)/.test(
+      lower
+    ) ||
+    (/[ée]v[ée]nement|festival|concert|f[êe]te foraine|march[ée]|c[ée]r[ée]monie/.test(lower) &&
+      !isSocialStrikeContext(lower))
+  ) {
+    return "ÉVÉNEMENT";
+  }
+  if (isSocialStrikeContext(lower)) return "GRÈVE";
+  if (/travaux|voirie|chantier|assainissement|r[ée]fection/.test(lower)) return "TRAVAUX";
+  if (/non desservi|pas desservi|plus desservi|supprim|suppression|deviation|d[ée]vi(?:ation|e)|itin[ée]raire modifi/.test(lower)) {
+    return "ARRÊT MODIFIÉ";
+  }
+  if (/retard|perturb|interromp|incident|panne|ralenti/.test(lower)) return "PERTURBATION";
+  return "INFORMATION";
+}
+
+function normalizeTopicLabel(value: unknown): NotificationTopic | null {
+  if (typeof value !== "string") return null;
+  const normalized = normalizeSpaces(value).toUpperCase();
+  const match = NOTIFICATION_TOPICS.find((topic) => topic === normalized);
+  return match ?? null;
+}
+
+function finalizeNotificationCopy(
+  networkName: string,
+  alertName: string,
+  alertMessage: string,
+  body: string,
+  source: NotificationCopy["source"],
+  topicOverride?: NotificationTopic
+): NotificationCopy {
+  const topic = topicOverride ?? detectTopicLabel(alertName, alertMessage);
+  return {
+    title: formatNotificationTitle(networkName, topic),
+    body: clampText(body, NOTIF_BODY_MAX),
+    source,
+  };
+}
+
+function extractLines(...texts: string[]): string | null {
+  for (const text of texts) {
+    const match = text.match(
+      /\blignes?\s+([A-Z0-9][A-Za-z0-9\s, et\-–]+?)(?=\s*[.:;–—\-]|$|\s+(?:ne|sera|sont|est|sur|en raison))/i
+    );
+    if (!match?.[1]) continue;
+    const lines = match[1]
+      .replace(/\s+(et|ou)\s+/gi, ", ")
+      .replace(/\s*,\s*/g, ", ")
+      .replace(/\s+/g, " ")
+      .trim();
+    if (lines.length > 0) return clampText(lines, 32);
+  }
+  return null;
+}
+
+function extractStopName(...texts: string[]): string | null {
+  for (const text of texts) {
+    const match = text.match(
+      /arr[êe]t\s+([A-ZÉÈÀÊËÎÏÔÙÜÇ0-9][A-Za-zÉÈÀêëîïôùüç0-9\s'\-–]+?)(?=\s+ne\s+|\s+n['']|\s*,|\s*\.|\s+sera|\s+est|\s+plus)/i
+    );
+    if (match?.[1]) return normalizeSpaces(match[1]);
+  }
+  return null;
+}
+
+function extractWhen(text: string): string | null {
+  const paren = text.match(/\(([^)]+)\)/)?.[1]?.trim();
+  if (paren && /(partir|dès|jusqu|janv|févr|mars|avr|mai|juin|juil|août|sept|oct|nov|déc|\d)/i.test(paren)) {
+    return paren.replace(/^à partir de\s+/i, "Dès ");
+  }
+  const inline = text.match(/(?:à partir de|dès le|jusqu'au|du)\s+([^.,;]+)/i)?.[1]?.trim();
+  return inline ? clampText(inline, 28) : null;
+}
+
+function summarizeNotificationCopy(
+  networkName: string,
+  alertName: string,
+  alertMessage: string
+): NotificationCopy {
+  const rawMessage = alertMessage.length > 0 ? alertMessage : alertName;
+  const combined = normalizeSpaces(`${alertName}. ${rawMessage}`);
+  const lower = combined.toLowerCase();
+
+  const lines = extractLines(alertName, rawMessage);
+  const stopName = extractStopName(rawMessage, alertName);
+  const when = extractWhen(alertName) ?? extractWhen(rawMessage);
+  const whenShort = when ? ` ${when.toLowerCase()}` : "";
+
+  let body: string;
+  if (stopName && /non desservi|supprim|plus desservi/.test(lower)) {
+    body = `${stopName} fermé${whenShort}`;
+    if (lines) {
+      const withLines = `${body}, lignes ${lines}`;
+      body = withLines.length <= NOTIF_BODY_MAX ? withLines : body;
+    }
+  } else if (/travaux|voirie|chantier/.test(lower)) {
+    if (stopName) {
+      body = `${stopName} fermé${whenShort}`;
+      if (lines) {
+        const withLines = `${body}, lignes ${lines}`;
+        body = withLines.length <= NOTIF_BODY_MAX ? withLines : body;
+      }
+    } else {
+      body = lines
+        ? `Travaux lignes ${lines}${whenShort}`
+        : `Travaux en cours${whenShort}`;
+    }
+  } else if (/[ée]v[ée]nement sportif|course|marathon|festival|concert/.test(lower)) {
+    body = lines
+      ? `Événement, lignes ${lines} perturbées${whenShort}`
+      : clampText(stripLeadingDatePrefix(rawMessage), NOTIF_BODY_MAX);
+  } else if (/retard|perturb|incident/.test(lower)) {
+    body = lines
+      ? `Perturbation lignes ${lines}${whenShort}`
+      : `Perturbation en cours${whenShort}`;
+  } else {
+    body = clampText(stripLeadingDatePrefix(rawMessage), NOTIF_BODY_MAX);
+  }
+
+  body = clampText(body, NOTIF_BODY_MAX);
+  return finalizeNotificationCopy(networkName, alertName, alertMessage, body, "summary");
+}
+
+async function geminiNotificationCopy(
+  networkName: string,
+  alertName: string,
+  alertMessage: string
+): Promise<NotificationCopy | null> {
+  if (!GEMINI_API_KEY) return null;
+
+  const prompt =
+    `${GEMINI_SUMMARIZE_INSTRUCTION}\n\nRéseau: ${networkName}\nTitre admin: ${alertName}\nMessage: ${alertMessage || alertName}`;
+
+  for (const model of GEMINI_MODELS) {
+    const url =
+      `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${GEMINI_API_KEY}`;
+
+    try {
+      const res = await fetch(url, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          contents: [{ parts: [{ text: prompt }] }],
+          generationConfig: {
+            temperature: 0.1,
+            maxOutputTokens: 120,
+            responseMimeType: "application/json",
+          },
+        }),
+        signal: AbortSignal.timeout(9000),
+      });
+
+      if (!res.ok) {
+        const err = await res.text();
+        console.warn(`Gemini [${model}] failed:`, err.slice(0, 200));
+        continue;
+      }
+
+      const data = await res.json();
+      const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text;
+      if (!rawText) continue;
+
+      const parsed = JSON.parse(rawText) as { topic?: string; body?: string };
+      if (!parsed.body) continue;
+
+      const body = normalizeSpaces(parsed.body);
+      if (body.length > NOTIF_BODY_MAX) {
+        console.warn(`Gemini [${model}] body too long (${body.length}), skipping`);
+        continue;
+      }
+
+      const topic = normalizeTopicLabel(parsed.topic) ?? detectTopicLabel(alertName, alertMessage);
+      // Sécurité : ne pas laisser GRÈVE si le texte source parle clairement d'un événement
+      const safeTopic =
+        topic === "GRÈVE" && detectTopicLabel(alertName, alertMessage) !== "GRÈVE"
+          ? detectTopicLabel(alertName, alertMessage)
+          : topic;
+
+      console.log(`✨ Gemini reformulation via ${model} (${safeTopic})`);
+      return finalizeNotificationCopy(
+        networkName,
+        alertName,
+        alertMessage,
+        body,
+        "gemini",
+        safeTopic
+      );
+    } catch (error) {
+      console.warn(`Gemini [${model}] error:`, error);
+    }
+  }
+
+  return null;
+}
+
+function needsNotificationSummary(alertName: string, alertMessage: string): boolean {
+  const message = alertMessage.length > 0 ? alertMessage : alertName;
+  return alertName.length > 42 || message.length > 90;
+}
+
+async function buildNotificationCopy(
+  networkName: string,
+  alertName: string,
+  alertMessage: string
+): Promise<NotificationCopy> {
+  if (!needsNotificationSummary(alertName, alertMessage)) {
+    const body = clampText(alertMessage.length > 0 ? alertMessage : alertName, NOTIF_BODY_MAX);
+    return finalizeNotificationCopy(networkName, alertName, alertMessage, body, "original");
+  }
+
+  const geminiCopy = await geminiNotificationCopy(networkName, alertName, alertMessage);
+  if (geminiCopy) return geminiCopy;
+
+  return summarizeNotificationCopy(networkName, alertName, alertMessage);
+}
+
+function chunk<T>(items: T[], size: number): T[][] {
+  const out: T[][] = [];
+  for (let i = 0; i < items.length; i += size) {
+    out.push(items.slice(i, i + size));
+  }
+  return out;
+}
+
+/** PostgREST plafonne à 1000 lignes par défaut — pagination obligatoire pour les gros réseaux (ex. 60OM). */
+const PAGE_SIZE = 1000;
+
+async function fetchAllUserIds(
+  supabase: ReturnType<typeof createClient>,
+  table: "favorite_networks" | "favorite_lines",
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  applyFilter: (query: any) => any
+): Promise<string[]> {
+  const userIds = new Set<string>();
+  let offset = 0;
+  while (true) {
+    const base = supabase.from(table).select("user_id").range(offset, offset + PAGE_SIZE - 1);
+    const { data, error } = await applyFilter(base);
+    if (error) {
+      console.error(`${table} paginated fetch error:`, error.message);
+      break;
+    }
+    const rows = data ?? [];
+    for (const row of rows) {
+      if (row.user_id) userIds.add(row.user_id as string);
+    }
+    if (rows.length < PAGE_SIZE) break;
+    offset += PAGE_SIZE;
+  }
+  return [...userIds];
+}
+
+/** Utilisateurs ayant le réseau en favori (match exact ou normalisé, insensible à la casse). */
+async function fetchFavoriteNetworkUserIds(
+  supabase: ReturnType<typeof createClient>,
+  networkId: string
+): Promise<string[]> {
+  const canonical = normalizedNetworkId(networkId);
+  const userIds = new Set<string>();
+
+  const queries = [
+    (q: ReturnType<typeof supabase.from>) => q.eq("network_id", networkId.trim()),
+    (q: ReturnType<typeof supabase.from>) => q.eq("network_id", canonical),
+    (q: ReturnType<typeof supabase.from>) => q.ilike("network_id", canonical),
+    (q: ReturnType<typeof supabase.from>) => q.ilike("network_id", `${canonical}:%`),
+  ];
+
+  for (const apply of queries) {
+    for (const id of await fetchAllUserIds(supabase, "favorite_networks", apply)) {
+      userIds.add(id);
+    }
+  }
+
+  return [...userIds];
+}
+
+/** Utilisateurs ayant au moins une ligne favorite sur ce réseau (même logique de match). */
+async function fetchFavoriteLineUserIdsForNetwork(
+  supabase: ReturnType<typeof createClient>,
+  networkId: string
+): Promise<string[]> {
+  const canonical = normalizedNetworkId(networkId);
+  const userIds = new Set<string>();
+
+  const queries = [
+    (q: ReturnType<typeof supabase.from>) => q.eq("network_id", networkId.trim()),
+    (q: ReturnType<typeof supabase.from>) => q.eq("network_id", canonical),
+    (q: ReturnType<typeof supabase.from>) => q.ilike("network_id", canonical),
+    (q: ReturnType<typeof supabase.from>) => q.ilike("network_id", `${canonical}:%`),
+  ];
+
+  for (const apply of queries) {
+    for (const id of await fetchAllUserIds(supabase, "favorite_lines", apply)) {
+      userIds.add(id);
+    }
+  }
+
+  return [...userIds];
+}
+
+/** Réseau favori OU au moins une ligne favorite sur ce réseau. */
+async function fetchUsersForNetworkAlert(
+  supabase: ReturnType<typeof createClient>,
+  networkId: string
+): Promise<{ userIds: string[]; fromNetworks: number; fromLines: number }> {
+  const [networkUsers, lineUsers] = await Promise.all([
+    fetchFavoriteNetworkUserIds(supabase, networkId),
+    fetchFavoriteLineUserIdsForNetwork(supabase, networkId),
+  ]);
+  const networkSet = new Set(networkUsers);
+  const lineOnly = lineUsers.filter((id) => !networkSet.has(id));
+  const userIds = [...new Set([...networkUsers, ...lineUsers])];
+  return {
+    userIds,
+    fromNetworks: networkUsers.length,
+    fromLines: lineOnly.length,
+  };
+}
+
+async function fetchPushTokensForUsers(
+  supabase: ReturnType<typeof createClient>,
+  userIds: string[]
+): Promise<DeviceTokenRow[]> {
+  return fetchDeviceTokensForUsers(supabase, userIds);
+}
+
+type NotificationPrefColumn =
+  | "notify_trip_delay"
+  | "notify_bus_approaching"
+  | "notify_network_alerts";
+
+async function filterUsersByNotificationPref(
+  supabase: ReturnType<typeof createClient>,
+  userIds: string[],
+  column: NotificationPrefColumn
+): Promise<string[]> {
+  if (userIds.length === 0) return [];
+  const disabled = new Set<string>();
+  for (const ids of chunk(userIds, USER_ID_CHUNK)) {
+    const { data: rows, error } = await supabase
+      .from("user_preferences")
+      .select(`user_id, ${column}`)
+      .in("user_id", ids);
+    if (error) {
+      console.error(`user_preferences.${column} fetch error:`, error.message);
+      continue;
+    }
+    for (const row of rows ?? []) {
+      if (row[column] === false) disabled.add(row.user_id as string);
+    }
+  }
+  return userIds.filter((id) => !disabled.has(id));
+}
+
+async function storeInboxNotifications(
+  supabase: ReturnType<typeof createClient>,
+  userIds: string[],
+  alertId: number,
+  networkId: string,
+  title: string,
+  body: string
+): Promise<number> {
+  let stored = 0;
+  const rows = userIds.map((userId) => ({
+    user_id: userId,
+    title,
+    body,
+    type: "network_banner_alert",
+    network_id: networkId,
+    banner_alert_id: alertId,
+    is_read: false,
+  }));
+
+  for (const batch of chunk(rows, INBOX_BATCH)) {
+    const { error } = await supabase.from("user_notifications").upsert(batch, {
+      onConflict: "user_id,banner_alert_id",
+      ignoreDuplicates: true,
+    });
+    if (error) {
+      console.error("user_notifications upsert error:", error.message);
+    } else {
+      stored += batch.length;
+    }
+  }
+  return stored;
+}
+
+async function sendPush(
+  deviceToken: string,
+  platform: string,
+  title: string,
+  body: string,
+  data: Record<string, string>,
+  supabase: ReturnType<typeof createClient>,
+  badge: number = 1
+): Promise<boolean> {
+  return sendPushToDevice(deviceToken, platform, title, body, data, supabase, badge);
+}
+
+// ─── Handler principal ────────────────────────────────────────────────────────
+
+Deno.serve(async (req) => {
+  if (req.method !== "POST") {
+    return new Response("Method Not Allowed", { status: 405 });
+  }
+
+  const { type, record, old_record } = await req.json();
+  if (!record) {
+    return new Response("No record", { status: 200 });
+  }
+
+  const etat = Number(record.etat ?? 0);
+  if (etat !== 1) {
+    return new Response("Not active", { status: 200 });
+  }
+
+  // Notifier uniquement à la publication (INSERT actif ou réactivation 0 → 1)
+  if (type === "UPDATE") {
+    const oldEtat = Number(old_record?.etat ?? 0);
+    if (oldEtat === 1) {
+      return new Response("Already active, no publish event", { status: 200 });
+    }
+  } else if (type !== "INSERT") {
+    return new Response("Ignored", { status: 200 });
+  }
+
+  const alertId = Number(record.id);
+  const networkId: string = record.network_id;
+  const alertName: string = (record.nom ?? "Alerte réseau").trim();
+  const alertMessage: string = (record.message ?? "").trim();
+
+  console.log(`📥 Alerte réseau webhook: id=${alertId}, network=${networkId}, type=${type}`);
+
+  if (!alertId || !networkId) {
+    return new Response("Missing fields", { status: 400 });
+  }
+
+  const supabase = createClient(SUPABASE_URL, SUPABASE_SERVICE_KEY);
+
+  // 1. Utilisateurs ciblés : réseau favori OU au moins une ligne favorite sur ce réseau
+  const { userIds, fromNetworks, fromLines } = await fetchUsersForNetworkAlert(
+    supabase,
+    networkId
+  );
+
+  if (userIds.length === 0) {
+    console.log(`ℹ️ No recipients for network=${networkId} (canonical=${normalizedNetworkId(networkId)})`);
+    return new Response("No matching favorites", { status: 200 });
+  }
+  console.log(
+    `👥 Found ${userIds.length} recipient(s) for ${networkId} (${fromNetworks} réseau, ${fromLines} ligne seule)`
+  );
+
+  const eligibleUserIds = await filterUsersByNotificationPref(
+    supabase,
+    userIds,
+    "notify_network_alerts"
+  );
+
+  if (eligibleUserIds.length === 0) {
+    console.log(`ℹ️ All ${userIds.length} user(s) opted out of network alerts`);
+    return new Response("No eligible users", { status: 200 });
+  }
+  console.log(`👥 ${eligibleUserIds.length}/${userIds.length} user(s) eligible for network alert`);
+
+  // 2. Nom du réseau (+ type Urbain / Interurbain depuis agency)
+  const networkDisplayName = await resolveNetworkDisplayName(supabase, networkId);
+  const notifCopy = await buildNotificationCopy(networkDisplayName, alertName, alertMessage);
+  const title = notifCopy.title;
+  const body = notifCopy.body;
+  console.log(`📝 Notif alerte ${alertId} (${notifCopy.source}): ${title}`);
+
+  const pushData = {
+    type: "network_banner_alert",
+    network_id: networkId,
+    alert_id: String(alertId),
+  };
+
+  // 3. Stocke en base (inbox in-app)
+  const inboxStored = await storeInboxNotifications(
+    supabase,
+    eligibleUserIds,
+    alertId,
+    normalizedNetworkId(networkId),
+    title,
+    body
+  );
+  console.log(`💾 Inbox stored for ${inboxStored}/${eligibleUserIds.length} user(s)`);
+
+  // 4. Device tokens iOS + push APNs (requêtes par paquets pour PostgREST)
+  const tokenRows = await fetchPushTokensForUsers(supabase, eligibleUserIds);
+
+  if (tokenRows.length === 0) {
+    return new Response(JSON.stringify({ sent: 0, total: 0, users: eligibleUserIds.length, inbox: inboxStored }), {
+      status: 200,
+      headers: { "Content-Type": "application/json" },
+    });
+  }
+
+  // Dédoublonnage par appareil + incrément du badge UNE FOIS par user.
+  const tokensByUser = dedupeTokensByUserDevice(tokenRows);
+  const PUSH_BATCH = 50;
+  let sent = 0;
+
+  for (const batch of chunk([...tokensByUser.entries()], PUSH_BATCH)) {
+    const results = await Promise.allSettled(
+      batch.map(async ([userId, tokens]) => {
+        const { data: newCount } = await supabase.rpc("increment_user_badge", { p_user_id: userId });
+        const badge: number = (newCount as number | null) ?? 1;
+        const sends = await Promise.allSettled(
+          tokens.map(({ token, platform }) =>
+            sendPush(token, platform, title, body, pushData, supabase, badge)
+          )
+        );
+        return sends.filter((r) => r.status === "fulfilled" && r.value).length;
+      })
+    );
+    sent += results.reduce(
+      (acc, r) => acc + (r.status === "fulfilled" ? (r.value as number) : 0),
+      0
+    );
+  }
+  console.log(`✅ Alerte réseau ${alertId} : ${sent} push(s) (${tokensByUser.size} user(s), inbox ${inboxStored})`);
+
+  return new Response(JSON.stringify({
+    sent,
+    total: tokenRows.length,
+    users: eligibleUserIds.length,
+    inbox: inboxStored,
+    summary: notifCopy.source,
+    title,
+    body,
+  }), {
+    status: 200,
+    headers: { "Content-Type": "application/json" },
+  });
+});

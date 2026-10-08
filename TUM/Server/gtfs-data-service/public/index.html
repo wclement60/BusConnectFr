@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Tester les horaires · Bus Connect</title>
+    <link rel="stylesheet" href="/test/style.css">
+    <script src="/test/app.js" defer></script>
+  </head>
+  <body>
+    <main class="page">
+      <header class="page-header">
+        <div>
+          <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Horaires théoriques · Pilote STAR</p>
+          <h1>Un arrêt, ses prochains départs.</h1>
+          <p class="subtitle">Explorez les horaires <strong id="network-name">du réseau</strong> et le parcours de chaque bus.</p>
+        </div>
+        <button id="reload" class="button secondary" type="button">Recharger les données</button>
+      </header>
+
+      <div class="dataset-bar">
+        <p id="coverage">Lecture des données…</p>
+        <p id="catalogue-status" role="status" aria-live="polite">Chargement du catalogue.</p>
+      </div>
+      <p id="load-error" class="notice error" role="alert" hidden></p>
+
+      <div class="workspace">
+        <section class="card search-card" aria-labelledby="search-title">
+          <div class="section-heading"><span class="step" aria-hidden="true">1</span><h2 id="search-title">Choisir un départ</h2></div>
+          <form id="search-form">
+            <label for="stop-search">Arrêt ou quai</label>
+            <input id="stop-search" type="search" placeholder="Ex. République, Gare…" autocomplete="off" maxlength="200" aria-describedby="stop-help" disabled>
+            <p id="stop-help" class="hint">Recherchez un nom ou un identifiant, puis choisissez un arrêt dans la liste.</p>
+            <button id="example" class="text-button" type="button" disabled>Essayer République</button>
+            <p id="stop-result-count" class="hint" role="status" aria-live="polite"></p>
+            <ul id="stop-options" class="stop-options" aria-label="Arrêts et quais correspondants"></ul>
+            <div id="selected-stop" class="selected-stop" hidden>
+              <p class="small-label">Arrêt sélectionné</p>
+              <strong id="selected-name"></strong>
+              <p id="selected-meta" class="hint"></p>
+              <p id="station-help" class="hint" hidden>Cette station regroupe plusieurs quais. Si aucun départ n’apparaît, choisissez un quai dans la liste.</p>
+            </div>
+            <div class="field-row">
+              <div><label for="service-date">Jour de service</label><input id="service-date" type="date" required disabled></div>
+              <div><label for="departure-time">À partir de</label><input id="departure-time" type="text" value="08:00" inputmode="text" placeholder="08:00" maxlength="9" required aria-describedby="time-help" disabled></div>
+            </div>
+            <p id="time-help" class="hint">Heure de Paris. <strong>25:10</strong> correspond à <strong>01:10 le lendemain</strong> du jour choisi.</p>
+            <p id="form-error" class="notice error" role="alert" hidden></p>
+            <button id="search-submit" class="button primary full-width" type="submit" disabled>Afficher les départs</button>
+          </form>
+        </section>
+
+        <div class="results-column">
+          <section class="card results-card" aria-labelledby="results-title">
+            <div class="section-heading"><span class="step" aria-hidden="true">2</span><h2 id="results-title">Les départs</h2><span id="departure-count" class="count" hidden></span></div>
+            <p id="search-summary" class="hint"></p>
+            <p id="departures-status" class="empty-state" role="status" aria-live="polite">Choisissez un arrêt et une date pour consulter les horaires.</p>
+            <p id="departures-error" class="notice error" role="alert" hidden></p>
+            <ol id="departures" class="departures"></ol>
+            <button id="more" class="button secondary full-width" type="button" hidden>Afficher les 50 suivants</button>
+          </section>
+
+          <section id="trip-panel" class="card trip-card" aria-labelledby="trip-title" tabindex="-1" hidden>
+            <div class="trip-heading"><div><p class="small-label">Parcours du bus</p><h2 id="trip-title">Détail du départ</h2></div><button id="close-trip" class="text-button" type="button">Fermer</button></div>
+            <p id="trip-context" class="hint"></p>
+            <p id="trip-status" role="status" aria-live="polite"></p>
+            <ol id="trip-stops" class="trip-stops"></ol>
+          </section>
+        </div>
+      </div>
+
+      <footer>
+        <p>Les horaires affichés sont prévus au calendrier, sans estimation en temps réel.</p>
+        <details class="technical"><summary>Détails des données</summary><dl><dt>Version consultée</dt><dd id="data-version">—</dd><dt>Préparée le</dt><dd id="data-generated">—</dd></dl><p>La version reste identique pendant votre consultation. « Recharger les données » relit la dernière version disponible, sans télécharger de nouveau GTFS.</p></details>
+      </footer>
+      <noscript><p class="notice error">Activez JavaScript pour utiliser cette page de test.</p></noscript>
+    </main>
+  </body>
+</html>

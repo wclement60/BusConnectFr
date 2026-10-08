@@ -1,0 +1,1491 @@
+{
+  "stopHours": [
+    {
+      "stop": {
+        "isFirst": true,
+        "isLast": false,
+        "isTimeout": true,
+        "id": 32088,
+        "code": "IDFM:22072",
+        "name": "Nation",
+        "latitude": 48.8484528,
+        "longitude": 2.3957988,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 11e Arrondissement",
+        "accessible": false,
+        "logicalId": 15394,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T17:09:00",
+          "timeDifference": 107,
+          "realDateTime": null,
+          "restriction": "ExitNotAllowed",
+          "codeNotes": null,
+          "destination": {
+            "id": 10056964,
+            "vehicleJourneyId": 126600349,
+            "name": "Porte Dauphine",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T17:16:00",
+          "timeDifference": 114,
+          "realDateTime": null,
+          "restriction": "ExitNotAllowed",
+          "codeNotes": null,
+          "destination": {
+            "id": 10056969,
+            "vehicleJourneyId": 126600355,
+            "name": "Porte Dauphine",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T16:39:00",
+          "timeDifference": 77,
+          "realDateTime": null,
+          "restriction": "ExitNotAllowed",
+          "codeNotes": null,
+          "destination": {
+            "id": 10056964,
+            "vehicleJourneyId": 126600414,
+            "name": "Porte Dauphine",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 1
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": true,
+        "id": 32140,
+        "code": "IDFM:22124",
+        "name": "Avron",
+        "latitude": 48.851819,
+        "longitude": 2.3981038,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 20e Arrondissement",
+        "accessible": false,
+        "logicalId": 23401,
+        "transportMode": "Metro"
+      },
+      "hours": [],
+      "order": 2
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": true,
+        "id": 32140,
+        "code": "IDFM:22124",
+        "name": "Avron",
+        "latitude": 48.851819,
+        "longitude": 2.3981038,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 20e Arrondissement",
+        "accessible": false,
+        "logicalId": 23401,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T17:10:00",
+          "timeDifference": 108,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10056964,
+            "vehicleJourneyId": 126600349,
+            "name": "Porte Dauphine",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T17:18:00",
+          "timeDifference": 116,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10056969,
+            "vehicleJourneyId": 126600355,
+            "name": "Porte Dauphine",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T16:40:00",
+          "timeDifference": 78,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10056964,
+            "vehicleJourneyId": 126600414,
+            "name": "Porte Dauphine",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 3
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": true,
+        "id": 51750,
+        "code": "IDFM:463117",
+        "name": "Alexandre Dumas",
+        "latitude": 48.8560297,
+        "longitude": 2.3948796,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 20e Arrondissement",
+        "accessible": false,
+        "logicalId": 77960,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T17:11:00",
+          "timeDifference": 109,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10056964,
+            "vehicleJourneyId": 126600349,
+            "name": "Porte Dauphine",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T16:41:00",
+          "timeDifference": 79,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10056964,
+            "vehicleJourneyId": 126600414,
+            "name": "Porte Dauphine",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 4
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": true,
+        "id": 51750,
+        "code": "IDFM:463117",
+        "name": "Alexandre Dumas",
+        "latitude": 48.8560297,
+        "longitude": 2.3948796,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 20e Arrondissement",
+        "accessible": false,
+        "logicalId": 77960,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T17:12:00",
+          "timeDifference": 110,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10056964,
+            "vehicleJourneyId": 126600349,
+            "name": "Porte Dauphine",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T17:19:00",
+          "timeDifference": 117,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10056969,
+            "vehicleJourneyId": 126600355,
+            "name": "Porte Dauphine",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T16:42:00",
+          "timeDifference": 80,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10056964,
+            "vehicleJourneyId": 126600414,
+            "name": "Porte Dauphine",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 5
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": true,
+        "id": 32129,
+        "code": "IDFM:22113",
+        "name": "Philippe Auguste",
+        "latitude": 48.8581575,
+        "longitude": 2.3906161,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 20e Arrondissement",
+        "accessible": false,
+        "logicalId": 77963,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T17:12:00",
+          "timeDifference": 110,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10056964,
+            "vehicleJourneyId": 126600349,
+            "name": "Porte Dauphine",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T16:42:00",
+          "timeDifference": 80,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10056964,
+            "vehicleJourneyId": 126600414,
+            "name": "Porte Dauphine",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 6
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": true,
+        "id": 32129,
+        "code": "IDFM:22113",
+        "name": "Philippe Auguste",
+        "latitude": 48.8581575,
+        "longitude": 2.3906161,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 20e Arrondissement",
+        "accessible": false,
+        "logicalId": 77963,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T17:13:00",
+          "timeDifference": 111,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10056964,
+            "vehicleJourneyId": 126600349,
+            "name": "Porte Dauphine",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T17:20:00",
+          "timeDifference": 118,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10056969,
+            "vehicleJourneyId": 126600355,
+            "name": "Porte Dauphine",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T16:43:00",
+          "timeDifference": 81,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10056964,
+            "vehicleJourneyId": 126600414,
+            "name": "Porte Dauphine",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 7
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": true,
+        "id": 32128,
+        "code": "IDFM:22112",
+        "name": "Pere Lachaise",
+        "latitude": 48.8622624,
+        "longitude": 2.3878555,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 20e Arrondissement",
+        "accessible": false,
+        "logicalId": 77962,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T17:21:00",
+          "timeDifference": 119,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10056969,
+            "vehicleJourneyId": 126600355,
+            "name": "Porte Dauphine",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 8
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": true,
+        "id": 32128,
+        "code": "IDFM:22112",
+        "name": "Pere Lachaise",
+        "latitude": 48.8622624,
+        "longitude": 2.3878555,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 20e Arrondissement",
+        "accessible": false,
+        "logicalId": 77962,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T17:14:00",
+          "timeDifference": 112,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10056964,
+            "vehicleJourneyId": 126600349,
+            "name": "Porte Dauphine",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T17:22:00",
+          "timeDifference": 120,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10056969,
+            "vehicleJourneyId": 126600355,
+            "name": "Porte Dauphine",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T16:44:00",
+          "timeDifference": 82,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10056964,
+            "vehicleJourneyId": 126600414,
+            "name": "Porte Dauphine",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 9
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": true,
+        "id": 32132,
+        "code": "IDFM:22116",
+        "name": "Ménilmontant",
+        "latitude": 48.8662885,
+        "longitude": 2.3837732,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 20e Arrondissement",
+        "accessible": false,
+        "logicalId": 77961,
+        "transportMode": "Metro"
+      },
+      "hours": [],
+      "order": 10
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": true,
+        "id": 32132,
+        "code": "IDFM:22116",
+        "name": "Ménilmontant",
+        "latitude": 48.8662885,
+        "longitude": 2.3837732,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 20e Arrondissement",
+        "accessible": false,
+        "logicalId": 77961,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T17:15:00",
+          "timeDifference": 113,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10056964,
+            "vehicleJourneyId": 126600349,
+            "name": "Porte Dauphine",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T17:23:00",
+          "timeDifference": 121,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10056969,
+            "vehicleJourneyId": 126600355,
+            "name": "Porte Dauphine",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T16:45:00",
+          "timeDifference": 83,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10056964,
+            "vehicleJourneyId": 126600414,
+            "name": "Porte Dauphine",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 11
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": true,
+        "id": 32142,
+        "code": "IDFM:22126",
+        "name": "Couronnes",
+        "latitude": 48.8693205,
+        "longitude": 2.3805337,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 20e Arrondissement",
+        "accessible": false,
+        "logicalId": 19490,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T17:16:00",
+          "timeDifference": 114,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10056964,
+            "vehicleJourneyId": 126600349,
+            "name": "Porte Dauphine",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T16:46:00",
+          "timeDifference": 84,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10056964,
+            "vehicleJourneyId": 126600414,
+            "name": "Porte Dauphine",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 12
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": true,
+        "id": 32142,
+        "code": "IDFM:22126",
+        "name": "Couronnes",
+        "latitude": 48.8693205,
+        "longitude": 2.3805337,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 20e Arrondissement",
+        "accessible": false,
+        "logicalId": 19490,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T17:17:00",
+          "timeDifference": 115,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10056964,
+            "vehicleJourneyId": 126600349,
+            "name": "Porte Dauphine",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T17:24:00",
+          "timeDifference": 122,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10056969,
+            "vehicleJourneyId": 126600355,
+            "name": "Porte Dauphine",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T16:47:00",
+          "timeDifference": 85,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10056964,
+            "vehicleJourneyId": 126600414,
+            "name": "Porte Dauphine",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 13
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": true,
+        "id": 32144,
+        "code": "IDFM:22128",
+        "name": "Belleville",
+        "latitude": 48.8723141,
+        "longitude": 2.3768307,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 19e Arrondissement",
+        "accessible": false,
+        "logicalId": 32361,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T17:17:00",
+          "timeDifference": 115,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10056964,
+            "vehicleJourneyId": 126600349,
+            "name": "Porte Dauphine",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T16:47:00",
+          "timeDifference": 85,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10056964,
+            "vehicleJourneyId": 126600414,
+            "name": "Porte Dauphine",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 14
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": true,
+        "id": 32144,
+        "code": "IDFM:22128",
+        "name": "Belleville",
+        "latitude": 48.8723141,
+        "longitude": 2.3768307,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 19e Arrondissement",
+        "accessible": false,
+        "logicalId": 32361,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T17:18:00",
+          "timeDifference": 116,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10056964,
+            "vehicleJourneyId": 126600349,
+            "name": "Porte Dauphine",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T17:25:00",
+          "timeDifference": 123,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10056969,
+            "vehicleJourneyId": 126600355,
+            "name": "Porte Dauphine",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T16:48:00",
+          "timeDifference": 86,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10056964,
+            "vehicleJourneyId": 126600414,
+            "name": "Porte Dauphine",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 15
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": true,
+        "id": 32136,
+        "code": "IDFM:22120",
+        "name": "Colonel Fabien",
+        "latitude": 48.8776953,
+        "longitude": 2.3705761,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 10e Arrondissement",
+        "accessible": false,
+        "logicalId": 15563,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T17:26:00",
+          "timeDifference": 124,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10056969,
+            "vehicleJourneyId": 126600355,
+            "name": "Porte Dauphine",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 16
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": true,
+        "id": 32136,
+        "code": "IDFM:22120",
+        "name": "Colonel Fabien",
+        "latitude": 48.8776953,
+        "longitude": 2.3705761,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 10e Arrondissement",
+        "accessible": false,
+        "logicalId": 15563,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T17:19:00",
+          "timeDifference": 117,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10056964,
+            "vehicleJourneyId": 126600349,
+            "name": "Porte Dauphine",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T17:27:00",
+          "timeDifference": 125,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10056969,
+            "vehicleJourneyId": 126600355,
+            "name": "Porte Dauphine",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T16:49:00",
+          "timeDifference": 87,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10056964,
+            "vehicleJourneyId": 126600414,
+            "name": "Porte Dauphine",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 17
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": true,
+        "id": 32134,
+        "code": "IDFM:22118",
+        "name": "Jaures",
+        "latitude": 48.881597,
+        "longitude": 2.3702971,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 19e Arrondissement",
+        "accessible": false,
+        "logicalId": 15561,
+        "transportMode": "Metro"
+      },
+      "hours": [],
+      "order": 18
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": true,
+        "id": 32134,
+        "code": "IDFM:22118",
+        "name": "Jaures",
+        "latitude": 48.881597,
+        "longitude": 2.3702971,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 19e Arrondissement",
+        "accessible": false,
+        "logicalId": 15561,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T17:20:00",
+          "timeDifference": 118,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10056964,
+            "vehicleJourneyId": 126600349,
+            "name": "Porte Dauphine",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T17:28:00",
+          "timeDifference": 126,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10056969,
+            "vehicleJourneyId": 126600355,
+            "name": "Porte Dauphine",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T16:50:00",
+          "timeDifference": 88,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10056964,
+            "vehicleJourneyId": 126600414,
+            "name": "Porte Dauphine",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 19
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": true,
+        "id": 51884,
+        "code": "IDFM:463252",
+        "name": "Place de Clichy",
+        "latitude": 48.8837452,
+        "longitude": 2.3278987,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 18e Arrondissement",
+        "accessible": false,
+        "logicalId": 14800,
+        "transportMode": "Metro"
+      },
+      "hours": [],
+      "order": 32
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": true,
+        "id": 51884,
+        "code": "IDFM:463252",
+        "name": "Place de Clichy",
+        "latitude": 48.8837452,
+        "longitude": 2.3278987,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 18e Arrondissement",
+        "accessible": false,
+        "logicalId": 14800,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T17:30:00",
+          "timeDifference": 128,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10056964,
+            "vehicleJourneyId": 126600349,
+            "name": "Porte Dauphine",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T17:37:00",
+          "timeDifference": 135,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10056969,
+            "vehicleJourneyId": 126600355,
+            "name": "Porte Dauphine",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T17:00:00",
+          "timeDifference": 98,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10056964,
+            "vehicleJourneyId": 126600414,
+            "name": "Porte Dauphine",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 33
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": true,
+        "id": 32110,
+        "code": "IDFM:22094",
+        "name": "Charles de Gaulle - Étoile",
+        "latitude": 48.8748415,
+        "longitude": 2.2957729,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 17e Arrondissement",
+        "accessible": false,
+        "logicalId": 75913,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T17:37:00",
+          "timeDifference": 135,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10056964,
+            "vehicleJourneyId": 126600349,
+            "name": "Porte Dauphine",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T17:07:00",
+          "timeDifference": 105,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10056964,
+            "vehicleJourneyId": 126600414,
+            "name": "Porte Dauphine",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 44
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": true,
+        "id": 32110,
+        "code": "IDFM:22094",
+        "name": "Charles de Gaulle - Étoile",
+        "latitude": 48.8748415,
+        "longitude": 2.2957729,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 17e Arrondissement",
+        "accessible": false,
+        "logicalId": 75913,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T17:38:00",
+          "timeDifference": 136,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10056964,
+            "vehicleJourneyId": 126600349,
+            "name": "Porte Dauphine",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T17:45:00",
+          "timeDifference": 143,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10056969,
+            "vehicleJourneyId": 126600355,
+            "name": "Porte Dauphine",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T17:08:00",
+          "timeDifference": 106,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10056964,
+            "vehicleJourneyId": 126600414,
+            "name": "Porte Dauphine",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 45
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": true,
+        "id": 51949,
+        "code": "IDFM:463322",
+        "name": "Victor Hugo",
+        "latitude": 48.8700081,
+        "longitude": 2.286009,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 16e Arrondissement",
+        "accessible": false,
+        "logicalId": 77954,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T17:39:00",
+          "timeDifference": 137,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10056964,
+            "vehicleJourneyId": 126600349,
+            "name": "Porte Dauphine",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T17:09:00",
+          "timeDifference": 107,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10056964,
+            "vehicleJourneyId": 126600414,
+            "name": "Porte Dauphine",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 46
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": true,
+        "id": 51949,
+        "code": "IDFM:463322",
+        "name": "Victor Hugo",
+        "latitude": 48.8700081,
+        "longitude": 2.286009,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 16e Arrondissement",
+        "accessible": false,
+        "logicalId": 77954,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T17:40:00",
+          "timeDifference": 138,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10056964,
+            "vehicleJourneyId": 126600349,
+            "name": "Porte Dauphine",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T17:47:00",
+          "timeDifference": 145,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10056969,
+            "vehicleJourneyId": 126600355,
+            "name": "Porte Dauphine",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T17:10:00",
+          "timeDifference": 108,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10056964,
+            "vehicleJourneyId": 126600414,
+            "name": "Porte Dauphine",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 47
+    }
+  ],
+  "notes": [],
+  "legend": {
+    "realTime": false,
+    "entryNotAllowed": true,
+    "exitNotAllowed": true,
+    "modes": [
+      "Metro"
+    ],
+    "lineType": null
+  },
+  "totalVehicleJourneys": 3,
+  "indexVehicleJourney": 0
+}

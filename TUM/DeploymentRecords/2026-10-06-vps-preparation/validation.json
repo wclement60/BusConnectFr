@@ -1,0 +1,33 @@
+{
+  "date": "2026-10-06",
+  "status": "prepared_locally_awaiting_ssh_access",
+  "productionChanged": false,
+  "backendTests": { "passed": 148, "failed": 0, "command": "npm test" },
+  "tbmImport": {
+    "environment": "user Mac, not the VPS",
+    "nodeVersion": "24.15.0",
+    "sqliteTempStore": "FILE",
+    "maxOldSpaceSizeMb": 512,
+    "maxSnapshotBytes": 1073741824,
+    "durationMs": 22441,
+    "peakChildRssBytes": 157908992,
+    "rssMeasurement": "Python resource.getrusage(RUSAGE_CHILDREN), macOS bytes",
+    "counts": {
+      "agency": 1,
+      "routes": 202,
+      "stops": 7411,
+      "trips": 77906,
+      "stop_times": 2976382,
+      "calendar": 310,
+      "calendar_dates": 1642,
+      "shapes": 481504
+    }
+  },
+  "remainingChecks": [
+    "Install and validate the service on the VPS",
+    "Migrate existing registry, network identities, configuration and published snapshots",
+    "Measure memory and response latency during imports on the VPS",
+    "Verify HTTPS and DNS before switching administration and iOS clients",
+    "Retain services needed by currently distributed applications"
+  ]
+}

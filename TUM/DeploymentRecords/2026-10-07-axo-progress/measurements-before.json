@@ -1,0 +1,67 @@
+[
+  {
+    "id": "RCR74",
+    "nextIndex": 30,
+    "stop": "Lycée Malraux",
+    "passed": 30,
+    "status": "unavailable",
+    "reason": "missing-shape",
+    "metersToNext": null,
+    "diagramPosition": null,
+    "progress": null
+  },
+  {
+    "id": "RCR43",
+    "nextIndex": 22,
+    "stop": "Mairie - Place de la Mairie",
+    "passed": 22,
+    "status": "unavailable",
+    "reason": "missing-shape",
+    "metersToNext": null,
+    "diagramPosition": null,
+    "progress": null
+  },
+  {
+    "id": "RCR65",
+    "nextIndex": 21,
+    "stop": "Carnot",
+    "passed": 21,
+    "status": "unavailable",
+    "reason": "missing-shape",
+    "metersToNext": null,
+    "diagramPosition": null,
+    "progress": null
+  },
+  {
+    "id": "RCR55",
+    "nextIndex": 13,
+    "stop": "Jean Moulin",
+    "passed": 13,
+    "status": "unavailable",
+    "reason": "missing-shape",
+    "metersToNext": null,
+    "diagramPosition": null,
+    "progress": null
+  },
+  {
+    "id": "RCR72",
+    "nextIndex": 29,
+    "stop": "Europe",
+    "passed": 29,
+    "status": "unavailable",
+    "reason": "missing-shape",
+    "metersToNext": null,
+    "diagramPosition": null,
+    "progress": null
+  },
+  {
+    "id": "RCR46",
+    "nextIndex": 12,
+    "stop": "Stéphenson",
+    "passed": 12,
+    "status": "ready",
+    "metersToNext": 39.34528917871194,
+    "diagramPosition": 11.8807314251504,
+    "progress": 95.28744139007833
+  }
+]

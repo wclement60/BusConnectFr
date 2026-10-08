@@ -1,0 +1,18 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "outputDirectory": "cloud-public",
+  "regions": ["cdg1"],
+  "functions": {
+    "api/query.mjs": { "maxDuration": 120 },
+    "api/admin.mjs": { "maxDuration": 800 }
+  },
+  "redirects": [
+    { "source": "/v1/:path*", "destination": "https://gtfs.busconnect.fr/v1/:path*", "permanent": false },
+    { "source": "/health", "destination": "https://gtfs.busconnect.fr/health", "permanent": false }
+  ],
+  "rewrites": [
+    { "source": "/v1/:path*", "destination": "/api/query?__gtfs_path=:path*" },
+    { "source": "/health", "destination": "/api/query?__gtfs_path=health" },
+    { "source": "/admin/:action", "destination": "/api/admin?action=:action" }
+  ]
+}

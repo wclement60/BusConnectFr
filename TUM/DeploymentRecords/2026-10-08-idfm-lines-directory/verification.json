@@ -1,0 +1,24 @@
+{
+  "scope": "iOS IDFM line directory presentation",
+  "published_to_app_store": false,
+  "simulator": "iPhone 17 Pro Max / iOS 26.4",
+  "build": "Debug iOS Simulator signed build succeeded",
+  "tests": {
+    "runner": "Tests/run_idfm_bus_catalogue_grouping_tests.py",
+    "passed": 73
+  },
+  "verified_ui": [
+    "Overview shows preserved favorites with destinations and mode counts",
+    "Bus directory shows Noctilien first and numbered groups",
+    "0–99 opens 73 bus routes with destinations",
+    "Searching N12 within 0–99 finds N12, N122 and N123",
+    "Opening N12 reaches direction selection",
+    "Returning retains the N12 search"
+  ],
+  "final_screen": "IDFM overview",
+  "changed_files": [
+    "Features/Lines/LinesView.swift",
+    "Tests/IDFMBusCatalogueGroupingRegressionTests.swift",
+    "Tests/run_idfm_bus_catalogue_grouping_tests.py"
+  ]
+}

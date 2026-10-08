@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "rollback": "dpl_9DzjfVNZiqjsLxkUNe86LEaC8GZz",
+  "website": "https://www.busconnect.fr/plan-interactif",
+  "diagnosis": "AXO A/B/C1/C2 have provider-confirmed current visit but no unambiguous course shape; D, TUS1 and TIC Urbain1 already locate correctly.",
+  "scope": "Provider-confirmed stop progression when metric shape unavailable; same-frame SIRI prefix; cancellation distance-bound correction.",
+  "addedNetworkRequests": 0,
+  "mapTests": 632,
+  "typecheck": "PASS",
+  "eslint": "PASS",
+  "actualMovement": "AXO A:64.7→79.4%; B:62.9→77.1%; C2:39.4→60.6% using confirmed stop visits. D retains metric GPS progress.",
+  "visualQA": "PASS: public AXO A/RCR75 shows Progression par arrêts 21/34 (61.76%), filled timeline through Libération, next stop Déportés, realtime arrivals, and Apple Maps route visible.",
+  "graphPrototypeDeployed": false,
+  "deployment": "dpl_4H4sdrXL2vwAnJxCgJJaxERc32nz",
+  "candidate": "https://bus-connect-oltqjfo9e-busconnect.vercel.app",
+  "candidateQA": "Page and AXO loaded; Apple Maps unavailable on candidate domain. Map and full timeline verified on public domain after promotion.",
+  "screenshot": "axo-progress-production.png"
+}

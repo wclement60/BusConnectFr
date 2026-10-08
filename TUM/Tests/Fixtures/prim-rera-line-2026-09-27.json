@@ -1,0 +1,328 @@
+{
+  "Siri": {
+    "ServiceDelivery": {
+      "ResponseTimestamp": "2026-09-27T02:48:33.304Z",
+      "ProducerRef": "IVTR_HET",
+      "ResponseMessageIdentifier": "IVTR_HET:ResponseMessage:ee10e97b-a4c0-4e96-ae98-93b4011e8199:LOC:",
+      "EstimatedTimetableDelivery": [
+        {
+          "ResponseTimestamp": "2026-09-27T02:48:33.357Z",
+          "Version": "2.0",
+          "Status": "true",
+          "EstimatedJourneyVersionFrame": [
+            {
+              "EstimatedVehicleJourney": [
+                {
+                  "RecordedAtTime": "2026-09-27T02:35:51.026Z",
+                  "LineRef": {
+                    "value": "STIF:Line::C01742:"
+                  },
+                  "DirectionRef": {
+                    "value": "Aller"
+                  },
+                  "DatedVehicleJourneyRef": {
+                    "value": "SNCF_MAGENTA_PRD:VehicleJourney::5f7209cf-9112-435a-9eac-2df9d2649fcd:LOC"
+                  },
+                  "VehicleMode": [
+                    "RAIL"
+                  ],
+                  "VehicleFeatureRef": [
+                    "longTrain"
+                  ],
+                  "RouteRef": {},
+                  "PublishedLineName": [
+                    {
+                      "value": "A"
+                    }
+                  ],
+                  "DirectionName": [],
+                  "OriginRef": {
+                    "value": "STIF:StopArea:SP:43104:"
+                  },
+                  "OriginName": [
+                    {
+                      "value": "Cergy le Haut"
+                    }
+                  ],
+                  "DestinationRef": {
+                    "value": "STIF:StopArea:SP:43207:"
+                  },
+                  "DestinationName": [
+                    {
+                      "value": "Torcy"
+                    }
+                  ],
+                  "OperatorRef": {},
+                  "ProductCategoryRef": {},
+                  "JourneyNote": [
+                    {
+                      "value": "OPPE"
+                    }
+                  ],
+                  "EstimatedCalls": {
+                    "EstimatedCall": [
+                      {
+                        "StopPointRef": {
+                          "value": "STIF:StopArea:SP:45102:"
+                        },
+                        "ExpectedDepartureTime": "2026-09-27T04:26:30.000Z",
+                        "DestinationDisplay": [
+                          {
+                            "value": "Torcy"
+                          }
+                        ],
+                        "ArrivalStopAssignment": {
+                          "ExpectedQuayRef": {
+                            "value": "STIF:StopPoint:Q:473993:"
+                          }
+                        },
+                        "DepartureStopAssignment": {
+                          "ExpectedQuayRef": {
+                            "value": "STIF:StopPoint:Q:473993:"
+                          }
+                        },
+                        "DeparturePlatformName": {
+                          "value": "1A"
+                        },
+                        "ArrivalPlatformName": {
+                          "value": "1A"
+                        },
+                        "DepartureStatus": "ON_TIME",
+                        "ExpectedArrivalTime": "2026-09-27T04:26:10.000Z",
+                        "AimedArrivalTime": "2026-09-27T04:26:10.000Z",
+                        "ArrivalStatus": "ON_TIME",
+                        "AimedDepartureTime": "2026-09-27T04:26:55.000Z"
+                      },
+                      {
+                        "StopPointRef": {
+                          "value": "STIF:StopArea:SP:43191:"
+                        },
+                        "ExpectedDepartureTime": "2026-09-27T04:04:50.000Z",
+                        "DestinationDisplay": [
+                          {
+                            "value": "Torcy"
+                          }
+                        ],
+                        "ArrivalStopAssignment": {
+                          "ExpectedQuayRef": {
+                            "value": "STIF:StopPoint:Q:472009:"
+                          }
+                        },
+                        "DepartureStopAssignment": {
+                          "ExpectedQuayRef": {
+                            "value": "STIF:StopPoint:Q:472009:"
+                          }
+                        },
+                        "DeparturePlatformName": {
+                          "value": "A"
+                        },
+                        "ArrivalPlatformName": {
+                          "value": "A"
+                        },
+                        "DepartureStatus": "ON_TIME",
+                        "ExpectedArrivalTime": "2026-09-27T04:04:20.000Z",
+                        "AimedArrivalTime": "2026-09-27T04:04:20.000Z",
+                        "ArrivalStatus": "ON_TIME",
+                        "AimedDepartureTime": "2026-09-27T04:04:50.000Z"
+                      },
+                      {
+                        "StopPointRef": {
+                          "value": "STIF:StopArea:SP:46647:"
+                        },
+                        "ExpectedDepartureTime": "2026-09-27T03:56:50.000Z",
+                        "DestinationDisplay": [
+                          {
+                            "value": "Torcy"
+                          }
+                        ],
+                        "ArrivalStopAssignment": {
+                          "ExpectedQuayRef": {
+                            "value": "STIF:StopPoint:Q:471010:"
+                          }
+                        },
+                        "DepartureStopAssignment": {
+                          "ExpectedQuayRef": {
+                            "value": "STIF:StopPoint:Q:471010:"
+                          }
+                        },
+                        "DeparturePlatformName": {
+                          "value": "2"
+                        },
+                        "ArrivalPlatformName": {
+                          "value": "2"
+                        },
+                        "DepartureStatus": "ON_TIME",
+                        "ExpectedArrivalTime": "2026-09-27T03:56:20.000Z",
+                        "AimedArrivalTime": "2026-09-27T03:56:20.000Z",
+                        "ArrivalStatus": "ON_TIME",
+                        "AimedDepartureTime": "2026-09-27T03:56:50.000Z"
+                      }
+                    ]
+                  },
+                  "VehicleJourneyName": [
+                    {
+                      "value": "OPPE26"
+                    }
+                  ]
+                },
+                {
+                  "RecordedAtTime": "2026-09-27T02:48:24.964Z",
+                  "LineRef": {
+                    "value": "STIF:Line::C01742:"
+                  },
+                  "DirectionRef": {
+                    "value": "Aller"
+                  },
+                  "DatedVehicleJourneyRef": {
+                    "value": "SNCF_MAGENTA_PRD:VehicleJourney::2b5400b2-4109-4d30-ab3c-fdfb83a1b3d9:LOC"
+                  },
+                  "VehicleMode": [
+                    "RAIL"
+                  ],
+                  "VehicleFeatureRef": [
+                    "longTrain"
+                  ],
+                  "RouteRef": {},
+                  "PublishedLineName": [
+                    {
+                      "value": "A"
+                    }
+                  ],
+                  "DirectionName": [],
+                  "OriginRef": {
+                    "value": "STIF:StopArea:SP:43104:"
+                  },
+                  "OriginName": [
+                    {
+                      "value": "Cergy le Haut"
+                    }
+                  ],
+                  "DestinationRef": {
+                    "value": "STIF:StopArea:SP:43207:"
+                  },
+                  "DestinationName": [
+                    {
+                      "value": "Torcy"
+                    }
+                  ],
+                  "OperatorRef": {},
+                  "ProductCategoryRef": {},
+                  "JourneyNote": [
+                    {
+                      "value": "OPPE"
+                    }
+                  ],
+                  "EstimatedCalls": {
+                    "EstimatedCall": [
+                      {
+                        "StopPointRef": {
+                          "value": "STIF:StopArea:SP:473875:"
+                        },
+                        "ExpectedDepartureTime": "2026-09-27T03:32:38.000Z",
+                        "DestinationDisplay": [
+                          {
+                            "value": "Torcy"
+                          }
+                        ],
+                        "ArrivalStopAssignment": {
+                          "ExpectedQuayRef": {
+                            "value": "STIF:StopPoint:Q:473920:"
+                          }
+                        },
+                        "DepartureStopAssignment": {
+                          "ExpectedQuayRef": {
+                            "value": "STIF:StopPoint:Q:473920:"
+                          }
+                        },
+                        "DeparturePlatformName": {
+                          "value": "1"
+                        },
+                        "ArrivalPlatformName": {
+                          "value": "1"
+                        },
+                        "DepartureStatus": "ON_TIME",
+                        "ExpectedArrivalTime": "2026-09-27T03:32:18.000Z",
+                        "AimedArrivalTime": "2026-09-27T03:32:18.000Z",
+                        "ArrivalStatus": "ON_TIME",
+                        "AimedDepartureTime": "2026-09-27T03:32:58.000Z"
+                      },
+                      {
+                        "StopPointRef": {
+                          "value": "STIF:StopArea:SP:46647:"
+                        },
+                        "ExpectedDepartureTime": "2026-09-27T02:56:50.000Z",
+                        "DestinationDisplay": [
+                          {
+                            "value": "Torcy"
+                          }
+                        ],
+                        "ArrivalStopAssignment": {
+                          "ExpectedQuayRef": {
+                            "value": "STIF:StopPoint:Q:471010:"
+                          }
+                        },
+                        "DepartureStopAssignment": {
+                          "ExpectedQuayRef": {
+                            "value": "STIF:StopPoint:Q:471010:"
+                          }
+                        },
+                        "DeparturePlatformName": {
+                          "value": "2"
+                        },
+                        "ArrivalPlatformName": {
+                          "value": "2"
+                        },
+                        "DepartureStatus": "ON_TIME",
+                        "ExpectedArrivalTime": "2026-09-27T02:56:20.000Z",
+                        "AimedArrivalTime": "2026-09-27T02:56:20.000Z",
+                        "ArrivalStatus": "ON_TIME",
+                        "AimedDepartureTime": "2026-09-27T02:56:50.000Z"
+                      },
+                      {
+                        "StopPointRef": {
+                          "value": "STIF:StopArea:SP:474082:"
+                        },
+                        "ExpectedDepartureTime": "2026-09-27T03:47:47.000Z",
+                        "DestinationDisplay": [
+                          {
+                            "value": "Torcy"
+                          }
+                        ],
+                        "ArrivalStopAssignment": {
+                          "ExpectedQuayRef": {
+                            "value": "STIF:StopPoint:Q:474041:"
+                          }
+                        },
+                        "DepartureStopAssignment": {
+                          "ExpectedQuayRef": {
+                            "value": "STIF:StopPoint:Q:474041:"
+                          }
+                        },
+                        "DeparturePlatformName": {
+                          "value": "1"
+                        },
+                        "ArrivalPlatformName": {
+                          "value": "1"
+                        },
+                        "DepartureStatus": "ON_TIME",
+                        "ExpectedArrivalTime": "2026-09-27T03:47:27.000Z",
+                        "AimedArrivalTime": "2026-09-27T03:47:27.000Z",
+                        "ArrivalStatus": "ON_TIME",
+                        "AimedDepartureTime": "2026-09-27T03:47:57.000Z"
+                      }
+                    ]
+                  },
+                  "VehicleJourneyName": [
+                    {
+                      "value": "OPPE14"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

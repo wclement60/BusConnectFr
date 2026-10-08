@@ -1,0 +1,1049 @@
+{
+  "provenance": {
+    "capturedAt": "2026-10-07T23:53:38Z",
+    "staticURL": "https://gtfs.busconnect.fr/v1/networks/IDFM/trip?trip_id=IDFM:stif:local-264587-C01420-72023",
+    "realtimeURL": "https://bus-connect-idfm-api.vercel.app/api/idfm/gtfs?routeId=IDFM:C01420",
+    "snapshotVersion": "c0d98d36fae57165933c5fd7b82ffa9ddb76eccca5dc00d4995773f64b192dd0",
+    "note": "Public source responses filtered to exact N12 course and static stop clocks. No times synthesized from forecasts."
+  },
+  "routeId": "IDFM:C01420",
+  "tripId": "IDFM:stif:local-264587-C01420-72023",
+  "serviceDay": "2026-10-07",
+  "stopTimes": [
+    {
+      "stop_id": "IDFM:42080",
+      "stop_sequence": 0,
+      "arrival_time": "25:37:00",
+      "departure_time": "25:37:00"
+    },
+    {
+      "stop_id": "IDFM:39459",
+      "stop_sequence": 1,
+      "arrival_time": "25:38:00",
+      "departure_time": "25:38:00"
+    },
+    {
+      "stop_id": "IDFM:41286",
+      "stop_sequence": 2,
+      "arrival_time": "25:39:00",
+      "departure_time": "25:39:00"
+    },
+    {
+      "stop_id": "IDFM:25510",
+      "stop_sequence": 3,
+      "arrival_time": "25:40:00",
+      "departure_time": "25:40:00"
+    },
+    {
+      "stop_id": "IDFM:25509",
+      "stop_sequence": 4,
+      "arrival_time": "25:41:00",
+      "departure_time": "25:41:00"
+    },
+    {
+      "stop_id": "IDFM:37112",
+      "stop_sequence": 5,
+      "arrival_time": "25:42:00",
+      "departure_time": "25:42:00"
+    },
+    {
+      "stop_id": "IDFM:23520",
+      "stop_sequence": 6,
+      "arrival_time": "25:43:00",
+      "departure_time": "25:43:00"
+    },
+    {
+      "stop_id": "IDFM:29783",
+      "stop_sequence": 7,
+      "arrival_time": "25:44:00",
+      "departure_time": "25:44:00"
+    },
+    {
+      "stop_id": "IDFM:8437",
+      "stop_sequence": 8,
+      "arrival_time": "25:44:00",
+      "departure_time": "25:44:00"
+    },
+    {
+      "stop_id": "IDFM:8436",
+      "stop_sequence": 9,
+      "arrival_time": "25:45:00",
+      "departure_time": "25:45:00"
+    },
+    {
+      "stop_id": "IDFM:8443",
+      "stop_sequence": 10,
+      "arrival_time": "25:46:00",
+      "departure_time": "25:46:00"
+    },
+    {
+      "stop_id": "IDFM:8438",
+      "stop_sequence": 11,
+      "arrival_time": "25:46:00",
+      "departure_time": "25:46:00"
+    },
+    {
+      "stop_id": "IDFM:25504",
+      "stop_sequence": 12,
+      "arrival_time": "25:47:00",
+      "departure_time": "25:47:00"
+    },
+    {
+      "stop_id": "IDFM:37368",
+      "stop_sequence": 13,
+      "arrival_time": "25:48:00",
+      "departure_time": "25:48:00"
+    },
+    {
+      "stop_id": "IDFM:26605",
+      "stop_sequence": 14,
+      "arrival_time": "25:50:00",
+      "departure_time": "25:50:00"
+    },
+    {
+      "stop_id": "IDFM:26603",
+      "stop_sequence": 15,
+      "arrival_time": "25:52:00",
+      "departure_time": "25:52:00"
+    },
+    {
+      "stop_id": "IDFM:39818",
+      "stop_sequence": 16,
+      "arrival_time": "25:53:00",
+      "departure_time": "25:53:00"
+    },
+    {
+      "stop_id": "IDFM:22747",
+      "stop_sequence": 17,
+      "arrival_time": "25:57:00",
+      "departure_time": "25:57:00"
+    },
+    {
+      "stop_id": "IDFM:28238",
+      "stop_sequence": 18,
+      "arrival_time": "25:57:00",
+      "departure_time": "25:57:00"
+    },
+    {
+      "stop_id": "IDFM:492187",
+      "stop_sequence": 19,
+      "arrival_time": "25:58:00",
+      "departure_time": "25:58:00"
+    },
+    {
+      "stop_id": "IDFM:37566",
+      "stop_sequence": 20,
+      "arrival_time": "26:00:00",
+      "departure_time": "26:00:00"
+    },
+    {
+      "stop_id": "IDFM:22639",
+      "stop_sequence": 21,
+      "arrival_time": "26:01:00",
+      "departure_time": "26:01:00"
+    },
+    {
+      "stop_id": "IDFM:37140",
+      "stop_sequence": 22,
+      "arrival_time": "26:02:00",
+      "departure_time": "26:02:00"
+    },
+    {
+      "stop_id": "IDFM:22642",
+      "stop_sequence": 23,
+      "arrival_time": "26:03:00",
+      "departure_time": "26:03:00"
+    },
+    {
+      "stop_id": "IDFM:20123",
+      "stop_sequence": 24,
+      "arrival_time": "26:04:00",
+      "departure_time": "26:04:00"
+    },
+    {
+      "stop_id": "IDFM:28529",
+      "stop_sequence": 25,
+      "arrival_time": "26:05:00",
+      "departure_time": "26:05:00"
+    },
+    {
+      "stop_id": "IDFM:28423",
+      "stop_sequence": 26,
+      "arrival_time": "26:06:00",
+      "departure_time": "26:06:00"
+    },
+    {
+      "stop_id": "IDFM:28026",
+      "stop_sequence": 27,
+      "arrival_time": "26:07:00",
+      "departure_time": "26:07:00"
+    },
+    {
+      "stop_id": "IDFM:36484",
+      "stop_sequence": 28,
+      "arrival_time": "26:09:00",
+      "departure_time": "26:09:00"
+    },
+    {
+      "stop_id": "IDFM:427505",
+      "stop_sequence": 29,
+      "arrival_time": "26:11:00",
+      "departure_time": "26:11:00"
+    },
+    {
+      "stop_id": "IDFM:41401",
+      "stop_sequence": 30,
+      "arrival_time": "26:12:00",
+      "departure_time": "26:12:00"
+    },
+    {
+      "stop_id": "IDFM:37538",
+      "stop_sequence": 31,
+      "arrival_time": "26:13:00",
+      "departure_time": "26:13:00"
+    },
+    {
+      "stop_id": "IDFM:37536",
+      "stop_sequence": 32,
+      "arrival_time": "26:15:00",
+      "departure_time": "26:15:00"
+    },
+    {
+      "stop_id": "IDFM:22984",
+      "stop_sequence": 33,
+      "arrival_time": "26:16:00",
+      "departure_time": "26:16:00"
+    },
+    {
+      "stop_id": "IDFM:24791",
+      "stop_sequence": 34,
+      "arrival_time": "26:16:00",
+      "departure_time": "26:16:00"
+    },
+    {
+      "stop_id": "IDFM:39463",
+      "stop_sequence": 35,
+      "arrival_time": "26:18:00",
+      "departure_time": "26:18:00"
+    },
+    {
+      "stop_id": "IDFM:40848",
+      "stop_sequence": 36,
+      "arrival_time": "26:19:00",
+      "departure_time": "26:19:00"
+    },
+    {
+      "stop_id": "IDFM:28400",
+      "stop_sequence": 37,
+      "arrival_time": "26:20:00",
+      "departure_time": "26:20:00"
+    },
+    {
+      "stop_id": "IDFM:463768",
+      "stop_sequence": 38,
+      "arrival_time": "26:22:00",
+      "departure_time": "26:22:00"
+    },
+    {
+      "stop_id": "IDFM:26667",
+      "stop_sequence": 39,
+      "arrival_time": "26:24:00",
+      "departure_time": "26:24:00"
+    },
+    {
+      "stop_id": "IDFM:37570",
+      "stop_sequence": 40,
+      "arrival_time": "26:25:00",
+      "departure_time": "26:25:00"
+    },
+    {
+      "stop_id": "IDFM:37579",
+      "stop_sequence": 41,
+      "arrival_time": "26:27:00",
+      "departure_time": "26:27:00"
+    },
+    {
+      "stop_id": "IDFM:39465",
+      "stop_sequence": 42,
+      "arrival_time": "26:28:00",
+      "departure_time": "26:28:00"
+    },
+    {
+      "stop_id": "IDFM:26664",
+      "stop_sequence": 43,
+      "arrival_time": "26:30:00",
+      "departure_time": "26:30:00"
+    },
+    {
+      "stop_id": "IDFM:39462",
+      "stop_sequence": 44,
+      "arrival_time": "26:32:00",
+      "departure_time": "26:32:00"
+    },
+    {
+      "stop_id": "IDFM:26666",
+      "stop_sequence": 45,
+      "arrival_time": "26:33:00",
+      "departure_time": "26:33:00"
+    },
+    {
+      "stop_id": "IDFM:39461",
+      "stop_sequence": 46,
+      "arrival_time": "26:35:00",
+      "departure_time": "26:35:00"
+    },
+    {
+      "stop_id": "IDFM:36684",
+      "stop_sequence": 47,
+      "arrival_time": "26:36:00",
+      "departure_time": "26:36:00"
+    },
+    {
+      "stop_id": "IDFM:7774",
+      "stop_sequence": 48,
+      "arrival_time": "26:38:00",
+      "departure_time": "26:38:00"
+    },
+    {
+      "stop_id": "IDFM:36896",
+      "stop_sequence": 49,
+      "arrival_time": "26:40:00",
+      "departure_time": "26:40:00"
+    },
+    {
+      "stop_id": "IDFM:491514",
+      "stop_sequence": 50,
+      "arrival_time": "26:41:00",
+      "departure_time": "26:41:00"
+    },
+    {
+      "stop_id": "IDFM:35870",
+      "stop_sequence": 51,
+      "arrival_time": "26:43:00",
+      "departure_time": "26:43:00"
+    },
+    {
+      "stop_id": "IDFM:491524",
+      "stop_sequence": 52,
+      "arrival_time": "26:44:00",
+      "departure_time": "26:44:00"
+    },
+    {
+      "stop_id": "IDFM:491522",
+      "stop_sequence": 53,
+      "arrival_time": "26:45:00",
+      "departure_time": "26:45:00"
+    },
+    {
+      "stop_id": "IDFM:25215",
+      "stop_sequence": 54,
+      "arrival_time": "26:50:00",
+      "departure_time": "26:50:00"
+    },
+    {
+      "stop_id": "IDFM:462661",
+      "stop_sequence": 55,
+      "arrival_time": "26:52:00",
+      "departure_time": "26:52:00"
+    }
+  ],
+  "envelope": {
+    "source": "idfm-gtfs",
+    "fetchedAt": "2026-10-07T23:53:37.915Z",
+    "expiresAt": "2026-10-07T23:54:37.915Z",
+    "feedTimestamp": "2026-10-07T23:53:01.000Z",
+    "calls": [
+      {
+        "id": "gtfs:IDFM:stif:local-264587-C01420-72023|2026-10-07|STIF:StopPoint:Q:8443:|10",
+        "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72023",
+        "lineRef": "STIF:Line::C01420:",
+        "stopRef": "STIF:StopPoint:Q:8443:",
+        "stopName": "",
+        "destination": "",
+        "serviceDay": "2026-10-07",
+        "order": 10,
+        "directionRef": 0,
+        "expectedArrival": "2026-10-07T23:54:00.000Z",
+        "expectedDeparture": "2026-10-07T23:54:00.000Z",
+        "monitored": true,
+        "isCancelled": false
+      },
+      {
+        "id": "gtfs:IDFM:stif:local-264587-C01420-72023|2026-10-07|STIF:StopPoint:Q:8438:|11",
+        "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72023",
+        "lineRef": "STIF:Line::C01420:",
+        "stopRef": "STIF:StopPoint:Q:8438:",
+        "stopName": "",
+        "destination": "",
+        "serviceDay": "2026-10-07",
+        "order": 11,
+        "directionRef": 0,
+        "expectedArrival": "2026-10-07T23:54:00.000Z",
+        "expectedDeparture": "2026-10-07T23:54:00.000Z",
+        "monitored": true,
+        "isCancelled": false
+      },
+      {
+        "id": "gtfs:IDFM:stif:local-264587-C01420-72023|2026-10-07|STIF:StopPoint:Q:25504:|12",
+        "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72023",
+        "lineRef": "STIF:Line::C01420:",
+        "stopRef": "STIF:StopPoint:Q:25504:",
+        "stopName": "",
+        "destination": "",
+        "serviceDay": "2026-10-07",
+        "order": 12,
+        "directionRef": 0,
+        "expectedArrival": "2026-10-07T23:55:00.000Z",
+        "expectedDeparture": "2026-10-07T23:55:00.000Z",
+        "monitored": true,
+        "isCancelled": false
+      },
+      {
+        "id": "gtfs:IDFM:stif:local-264587-C01420-72023|2026-10-07|STIF:StopPoint:Q:37368:|13",
+        "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72023",
+        "lineRef": "STIF:Line::C01420:",
+        "stopRef": "STIF:StopPoint:Q:37368:",
+        "stopName": "",
+        "destination": "",
+        "serviceDay": "2026-10-07",
+        "order": 13,
+        "directionRef": 0,
+        "expectedArrival": "2026-10-07T23:56:00.000Z",
+        "expectedDeparture": "2026-10-07T23:56:00.000Z",
+        "monitored": true,
+        "isCancelled": false
+      },
+      {
+        "id": "gtfs:IDFM:stif:local-264587-C01420-72023|2026-10-07|STIF:StopPoint:Q:26605:|14",
+        "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72023",
+        "lineRef": "STIF:Line::C01420:",
+        "stopRef": "STIF:StopPoint:Q:26605:",
+        "stopName": "",
+        "destination": "",
+        "serviceDay": "2026-10-07",
+        "order": 14,
+        "directionRef": 0,
+        "expectedArrival": "2026-10-07T23:58:00.000Z",
+        "expectedDeparture": "2026-10-07T23:58:00.000Z",
+        "monitored": true,
+        "isCancelled": false
+      },
+      {
+        "id": "gtfs:IDFM:stif:local-264587-C01420-72023|2026-10-07|STIF:StopPoint:Q:26603:|15",
+        "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72023",
+        "lineRef": "STIF:Line::C01420:",
+        "stopRef": "STIF:StopPoint:Q:26603:",
+        "stopName": "",
+        "destination": "",
+        "serviceDay": "2026-10-07",
+        "order": 15,
+        "directionRef": 0,
+        "expectedArrival": "2026-10-08T00:00:00.000Z",
+        "expectedDeparture": "2026-10-08T00:00:00.000Z",
+        "monitored": true,
+        "isCancelled": false
+      },
+      {
+        "id": "gtfs:IDFM:stif:local-264587-C01420-72023|2026-10-07|STIF:StopPoint:Q:39818:|16",
+        "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72023",
+        "lineRef": "STIF:Line::C01420:",
+        "stopRef": "STIF:StopPoint:Q:39818:",
+        "stopName": "",
+        "destination": "",
+        "serviceDay": "2026-10-07",
+        "order": 16,
+        "directionRef": 0,
+        "expectedArrival": "2026-10-08T00:01:00.000Z",
+        "expectedDeparture": "2026-10-08T00:01:00.000Z",
+        "monitored": true,
+        "isCancelled": false
+      },
+      {
+        "id": "gtfs:IDFM:stif:local-264587-C01420-72023|2026-10-07|STIF:StopPoint:Q:22747:|17",
+        "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72023",
+        "lineRef": "STIF:Line::C01420:",
+        "stopRef": "STIF:StopPoint:Q:22747:",
+        "stopName": "",
+        "destination": "",
+        "serviceDay": "2026-10-07",
+        "order": 17,
+        "directionRef": 0,
+        "expectedArrival": "2026-10-08T00:05:00.000Z",
+        "expectedDeparture": "2026-10-08T00:05:00.000Z",
+        "monitored": true,
+        "isCancelled": false
+      },
+      {
+        "id": "gtfs:IDFM:stif:local-264587-C01420-72023|2026-10-07|STIF:StopPoint:Q:28238:|18",
+        "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72023",
+        "lineRef": "STIF:Line::C01420:",
+        "stopRef": "STIF:StopPoint:Q:28238:",
+        "stopName": "",
+        "destination": "",
+        "serviceDay": "2026-10-07",
+        "order": 18,
+        "directionRef": 0,
+        "expectedArrival": "2026-10-08T00:05:00.000Z",
+        "expectedDeparture": "2026-10-08T00:05:00.000Z",
+        "monitored": true,
+        "isCancelled": false
+      },
+      {
+        "id": "gtfs:IDFM:stif:local-264587-C01420-72023|2026-10-07|STIF:StopPoint:Q:492187:|19",
+        "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72023",
+        "lineRef": "STIF:Line::C01420:",
+        "stopRef": "STIF:StopPoint:Q:492187:",
+        "stopName": "",
+        "destination": "",
+        "serviceDay": "2026-10-07",
+        "order": 19,
+        "directionRef": 0,
+        "expectedArrival": "2026-10-08T00:06:00.000Z",
+        "expectedDeparture": "2026-10-08T00:06:00.000Z",
+        "monitored": true,
+        "isCancelled": false
+      },
+      {
+        "id": "gtfs:IDFM:stif:local-264587-C01420-72023|2026-10-07|STIF:StopPoint:Q:37566:|20",
+        "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72023",
+        "lineRef": "STIF:Line::C01420:",
+        "stopRef": "STIF:StopPoint:Q:37566:",
+        "stopName": "",
+        "destination": "",
+        "serviceDay": "2026-10-07",
+        "order": 20,
+        "directionRef": 0,
+        "expectedArrival": "2026-10-08T00:08:00.000Z",
+        "expectedDeparture": "2026-10-08T00:08:00.000Z",
+        "monitored": true,
+        "isCancelled": false
+      },
+      {
+        "id": "gtfs:IDFM:stif:local-264587-C01420-72023|2026-10-07|STIF:StopPoint:Q:22639:|21",
+        "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72023",
+        "lineRef": "STIF:Line::C01420:",
+        "stopRef": "STIF:StopPoint:Q:22639:",
+        "stopName": "",
+        "destination": "",
+        "serviceDay": "2026-10-07",
+        "order": 21,
+        "directionRef": 0,
+        "expectedArrival": "2026-10-08T00:09:00.000Z",
+        "expectedDeparture": "2026-10-08T00:09:00.000Z",
+        "monitored": true,
+        "isCancelled": false
+      },
+      {
+        "id": "gtfs:IDFM:stif:local-264587-C01420-72023|2026-10-07|STIF:StopPoint:Q:37140:|22",
+        "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72023",
+        "lineRef": "STIF:Line::C01420:",
+        "stopRef": "STIF:StopPoint:Q:37140:",
+        "stopName": "",
+        "destination": "",
+        "serviceDay": "2026-10-07",
+        "order": 22,
+        "directionRef": 0,
+        "expectedArrival": "2026-10-08T00:10:00.000Z",
+        "expectedDeparture": "2026-10-08T00:10:00.000Z",
+        "monitored": true,
+        "isCancelled": false
+      },
+      {
+        "id": "gtfs:IDFM:stif:local-264587-C01420-72023|2026-10-07|STIF:StopPoint:Q:22642:|23",
+        "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72023",
+        "lineRef": "STIF:Line::C01420:",
+        "stopRef": "STIF:StopPoint:Q:22642:",
+        "stopName": "",
+        "destination": "",
+        "serviceDay": "2026-10-07",
+        "order": 23,
+        "directionRef": 0,
+        "expectedArrival": "2026-10-08T00:11:00.000Z",
+        "expectedDeparture": "2026-10-08T00:11:00.000Z",
+        "monitored": true,
+        "isCancelled": false
+      },
+      {
+        "id": "gtfs:IDFM:stif:local-264587-C01420-72023|2026-10-07|STIF:StopPoint:Q:20123:|24",
+        "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72023",
+        "lineRef": "STIF:Line::C01420:",
+        "stopRef": "STIF:StopPoint:Q:20123:",
+        "stopName": "",
+        "destination": "",
+        "serviceDay": "2026-10-07",
+        "order": 24,
+        "directionRef": 0,
+        "expectedArrival": "2026-10-08T00:12:00.000Z",
+        "expectedDeparture": "2026-10-08T00:12:00.000Z",
+        "monitored": true,
+        "isCancelled": false
+      },
+      {
+        "id": "gtfs:IDFM:stif:local-264587-C01420-72023|2026-10-07|STIF:StopPoint:Q:28529:|25",
+        "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72023",
+        "lineRef": "STIF:Line::C01420:",
+        "stopRef": "STIF:StopPoint:Q:28529:",
+        "stopName": "",
+        "destination": "",
+        "serviceDay": "2026-10-07",
+        "order": 25,
+        "directionRef": 0,
+        "expectedArrival": "2026-10-08T00:13:00.000Z",
+        "expectedDeparture": "2026-10-08T00:13:00.000Z",
+        "monitored": true,
+        "isCancelled": false
+      },
+      {
+        "id": "gtfs:IDFM:stif:local-264587-C01420-72023|2026-10-07|STIF:StopPoint:Q:28423:|26",
+        "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72023",
+        "lineRef": "STIF:Line::C01420:",
+        "stopRef": "STIF:StopPoint:Q:28423:",
+        "stopName": "",
+        "destination": "",
+        "serviceDay": "2026-10-07",
+        "order": 26,
+        "directionRef": 0,
+        "expectedArrival": "2026-10-08T00:14:00.000Z",
+        "expectedDeparture": "2026-10-08T00:14:00.000Z",
+        "monitored": true,
+        "isCancelled": false
+      },
+      {
+        "id": "gtfs:IDFM:stif:local-264587-C01420-72023|2026-10-07|STIF:StopPoint:Q:28026:|27",
+        "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72023",
+        "lineRef": "STIF:Line::C01420:",
+        "stopRef": "STIF:StopPoint:Q:28026:",
+        "stopName": "",
+        "destination": "",
+        "serviceDay": "2026-10-07",
+        "order": 27,
+        "directionRef": 0,
+        "expectedArrival": "2026-10-08T00:15:00.000Z",
+        "expectedDeparture": "2026-10-08T00:15:00.000Z",
+        "monitored": true,
+        "isCancelled": false
+      },
+      {
+        "id": "gtfs:IDFM:stif:local-264587-C01420-72023|2026-10-07|STIF:StopPoint:Q:36484:|28",
+        "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72023",
+        "lineRef": "STIF:Line::C01420:",
+        "stopRef": "STIF:StopPoint:Q:36484:",
+        "stopName": "",
+        "destination": "",
+        "serviceDay": "2026-10-07",
+        "order": 28,
+        "directionRef": 0,
+        "expectedArrival": "2026-10-08T00:17:00.000Z",
+        "expectedDeparture": "2026-10-08T00:17:00.000Z",
+        "monitored": true,
+        "isCancelled": false
+      },
+      {
+        "id": "gtfs:IDFM:stif:local-264587-C01420-72023|2026-10-07|STIF:StopPoint:Q:427505:|29",
+        "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72023",
+        "lineRef": "STIF:Line::C01420:",
+        "stopRef": "STIF:StopPoint:Q:427505:",
+        "stopName": "",
+        "destination": "",
+        "serviceDay": "2026-10-07",
+        "order": 29,
+        "directionRef": 0,
+        "expectedArrival": "2026-10-08T00:19:00.000Z",
+        "expectedDeparture": "2026-10-08T00:19:00.000Z",
+        "monitored": true,
+        "isCancelled": false
+      },
+      {
+        "id": "gtfs:IDFM:stif:local-264587-C01420-72023|2026-10-07|STIF:StopPoint:Q:41401:|30",
+        "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72023",
+        "lineRef": "STIF:Line::C01420:",
+        "stopRef": "STIF:StopPoint:Q:41401:",
+        "stopName": "",
+        "destination": "",
+        "serviceDay": "2026-10-07",
+        "order": 30,
+        "directionRef": 0,
+        "expectedArrival": "2026-10-08T00:20:00.000Z",
+        "expectedDeparture": "2026-10-08T00:20:00.000Z",
+        "monitored": true,
+        "isCancelled": false
+      },
+      {
+        "id": "gtfs:IDFM:stif:local-264587-C01420-72023|2026-10-07|STIF:StopPoint:Q:37538:|31",
+        "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72023",
+        "lineRef": "STIF:Line::C01420:",
+        "stopRef": "STIF:StopPoint:Q:37538:",
+        "stopName": "",
+        "destination": "",
+        "serviceDay": "2026-10-07",
+        "order": 31,
+        "directionRef": 0,
+        "expectedArrival": "2026-10-08T00:21:00.000Z",
+        "expectedDeparture": "2026-10-08T00:21:00.000Z",
+        "monitored": true,
+        "isCancelled": false
+      },
+      {
+        "id": "gtfs:IDFM:stif:local-264587-C01420-72023|2026-10-07|STIF:StopPoint:Q:37536:|32",
+        "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72023",
+        "lineRef": "STIF:Line::C01420:",
+        "stopRef": "STIF:StopPoint:Q:37536:",
+        "stopName": "",
+        "destination": "",
+        "serviceDay": "2026-10-07",
+        "order": 32,
+        "directionRef": 0,
+        "expectedArrival": "2026-10-08T00:23:00.000Z",
+        "expectedDeparture": "2026-10-08T00:23:00.000Z",
+        "monitored": true,
+        "isCancelled": false
+      },
+      {
+        "id": "gtfs:IDFM:stif:local-264587-C01420-72023|2026-10-07|STIF:StopPoint:Q:22984:|33",
+        "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72023",
+        "lineRef": "STIF:Line::C01420:",
+        "stopRef": "STIF:StopPoint:Q:22984:",
+        "stopName": "",
+        "destination": "",
+        "serviceDay": "2026-10-07",
+        "order": 33,
+        "directionRef": 0,
+        "expectedArrival": "2026-10-08T00:24:00.000Z",
+        "expectedDeparture": "2026-10-08T00:24:00.000Z",
+        "monitored": true,
+        "isCancelled": false
+      },
+      {
+        "id": "gtfs:IDFM:stif:local-264587-C01420-72023|2026-10-07|STIF:StopPoint:Q:24791:|34",
+        "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72023",
+        "lineRef": "STIF:Line::C01420:",
+        "stopRef": "STIF:StopPoint:Q:24791:",
+        "stopName": "",
+        "destination": "",
+        "serviceDay": "2026-10-07",
+        "order": 34,
+        "directionRef": 0,
+        "expectedArrival": "2026-10-08T00:24:00.000Z",
+        "expectedDeparture": "2026-10-08T00:24:00.000Z",
+        "monitored": true,
+        "isCancelled": false
+      },
+      {
+        "id": "gtfs:IDFM:stif:local-264587-C01420-72023|2026-10-07|STIF:StopPoint:Q:39463:|35",
+        "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72023",
+        "lineRef": "STIF:Line::C01420:",
+        "stopRef": "STIF:StopPoint:Q:39463:",
+        "stopName": "",
+        "destination": "",
+        "serviceDay": "2026-10-07",
+        "order": 35,
+        "directionRef": 0,
+        "expectedArrival": "2026-10-08T00:26:00.000Z",
+        "expectedDeparture": "2026-10-08T00:26:00.000Z",
+        "monitored": true,
+        "isCancelled": false
+      },
+      {
+        "id": "gtfs:IDFM:stif:local-264587-C01420-72023|2026-10-07|STIF:StopPoint:Q:40848:|36",
+        "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72023",
+        "lineRef": "STIF:Line::C01420:",
+        "stopRef": "STIF:StopPoint:Q:40848:",
+        "stopName": "",
+        "destination": "",
+        "serviceDay": "2026-10-07",
+        "order": 36,
+        "directionRef": 0,
+        "expectedArrival": "2026-10-08T00:27:00.000Z",
+        "expectedDeparture": "2026-10-08T00:27:00.000Z",
+        "monitored": true,
+        "isCancelled": false
+      },
+      {
+        "id": "gtfs:IDFM:stif:local-264587-C01420-72023|2026-10-07|STIF:StopPoint:Q:28400:|37",
+        "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72023",
+        "lineRef": "STIF:Line::C01420:",
+        "stopRef": "STIF:StopPoint:Q:28400:",
+        "stopName": "",
+        "destination": "",
+        "serviceDay": "2026-10-07",
+        "order": 37,
+        "directionRef": 0,
+        "expectedArrival": "2026-10-08T00:28:00.000Z",
+        "expectedDeparture": "2026-10-08T00:28:00.000Z",
+        "monitored": true,
+        "isCancelled": false
+      },
+      {
+        "id": "gtfs:IDFM:stif:local-264587-C01420-72023|2026-10-07|STIF:StopPoint:Q:463768:|38",
+        "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72023",
+        "lineRef": "STIF:Line::C01420:",
+        "stopRef": "STIF:StopPoint:Q:463768:",
+        "stopName": "",
+        "destination": "",
+        "serviceDay": "2026-10-07",
+        "order": 38,
+        "directionRef": 0,
+        "expectedArrival": "2026-10-08T00:30:00.000Z",
+        "expectedDeparture": "2026-10-08T00:30:00.000Z",
+        "monitored": true,
+        "isCancelled": false
+      },
+      {
+        "id": "gtfs:IDFM:stif:local-264587-C01420-72023|2026-10-07|STIF:StopPoint:Q:26667:|39",
+        "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72023",
+        "lineRef": "STIF:Line::C01420:",
+        "stopRef": "STIF:StopPoint:Q:26667:",
+        "stopName": "",
+        "destination": "",
+        "serviceDay": "2026-10-07",
+        "order": 39,
+        "directionRef": 0,
+        "expectedArrival": "2026-10-08T00:32:00.000Z",
+        "expectedDeparture": "2026-10-08T00:32:00.000Z",
+        "monitored": true,
+        "isCancelled": false
+      },
+      {
+        "id": "gtfs:IDFM:stif:local-264587-C01420-72023|2026-10-07|STIF:StopPoint:Q:37570:|40",
+        "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72023",
+        "lineRef": "STIF:Line::C01420:",
+        "stopRef": "STIF:StopPoint:Q:37570:",
+        "stopName": "",
+        "destination": "",
+        "serviceDay": "2026-10-07",
+        "order": 40,
+        "directionRef": 0,
+        "expectedArrival": "2026-10-08T00:33:00.000Z",
+        "expectedDeparture": "2026-10-08T00:33:00.000Z",
+        "monitored": true,
+        "isCancelled": false
+      },
+      {
+        "id": "gtfs:IDFM:stif:local-264587-C01420-72023|2026-10-07|STIF:StopPoint:Q:37579:|41",
+        "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72023",
+        "lineRef": "STIF:Line::C01420:",
+        "stopRef": "STIF:StopPoint:Q:37579:",
+        "stopName": "",
+        "destination": "",
+        "serviceDay": "2026-10-07",
+        "order": 41,
+        "directionRef": 0,
+        "expectedArrival": "2026-10-08T00:35:00.000Z",
+        "expectedDeparture": "2026-10-08T00:35:00.000Z",
+        "monitored": true,
+        "isCancelled": false
+      },
+      {
+        "id": "gtfs:IDFM:stif:local-264587-C01420-72023|2026-10-07|STIF:StopPoint:Q:39465:|42",
+        "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72023",
+        "lineRef": "STIF:Line::C01420:",
+        "stopRef": "STIF:StopPoint:Q:39465:",
+        "stopName": "",
+        "destination": "",
+        "serviceDay": "2026-10-07",
+        "order": 42,
+        "directionRef": 0,
+        "expectedArrival": "2026-10-08T00:36:00.000Z",
+        "expectedDeparture": "2026-10-08T00:36:00.000Z",
+        "monitored": true,
+        "isCancelled": false
+      },
+      {
+        "id": "gtfs:IDFM:stif:local-264587-C01420-72023|2026-10-07|STIF:StopPoint:Q:26664:|43",
+        "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72023",
+        "lineRef": "STIF:Line::C01420:",
+        "stopRef": "STIF:StopPoint:Q:26664:",
+        "stopName": "",
+        "destination": "",
+        "serviceDay": "2026-10-07",
+        "order": 43,
+        "directionRef": 0,
+        "expectedArrival": "2026-10-08T00:38:00.000Z",
+        "expectedDeparture": "2026-10-08T00:38:00.000Z",
+        "monitored": true,
+        "isCancelled": false
+      },
+      {
+        "id": "gtfs:IDFM:stif:local-264587-C01420-72023|2026-10-07|STIF:StopPoint:Q:39462:|44",
+        "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72023",
+        "lineRef": "STIF:Line::C01420:",
+        "stopRef": "STIF:StopPoint:Q:39462:",
+        "stopName": "",
+        "destination": "",
+        "serviceDay": "2026-10-07",
+        "order": 44,
+        "directionRef": 0,
+        "expectedArrival": "2026-10-08T00:40:00.000Z",
+        "expectedDeparture": "2026-10-08T00:40:00.000Z",
+        "monitored": true,
+        "isCancelled": false
+      },
+      {
+        "id": "gtfs:IDFM:stif:local-264587-C01420-72023|2026-10-07|STIF:StopPoint:Q:26666:|45",
+        "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72023",
+        "lineRef": "STIF:Line::C01420:",
+        "stopRef": "STIF:StopPoint:Q:26666:",
+        "stopName": "",
+        "destination": "",
+        "serviceDay": "2026-10-07",
+        "order": 45,
+        "directionRef": 0,
+        "expectedArrival": "2026-10-08T00:41:00.000Z",
+        "expectedDeparture": "2026-10-08T00:41:00.000Z",
+        "monitored": true,
+        "isCancelled": false
+      },
+      {
+        "id": "gtfs:IDFM:stif:local-264587-C01420-72023|2026-10-07|STIF:StopPoint:Q:39461:|46",
+        "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72023",
+        "lineRef": "STIF:Line::C01420:",
+        "stopRef": "STIF:StopPoint:Q:39461:",
+        "stopName": "",
+        "destination": "",
+        "serviceDay": "2026-10-07",
+        "order": 46,
+        "directionRef": 0,
+        "expectedArrival": "2026-10-08T00:43:00.000Z",
+        "expectedDeparture": "2026-10-08T00:43:00.000Z",
+        "monitored": true,
+        "isCancelled": false
+      },
+      {
+        "id": "gtfs:IDFM:stif:local-264587-C01420-72023|2026-10-07|STIF:StopPoint:Q:36684:|47",
+        "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72023",
+        "lineRef": "STIF:Line::C01420:",
+        "stopRef": "STIF:StopPoint:Q:36684:",
+        "stopName": "",
+        "destination": "",
+        "serviceDay": "2026-10-07",
+        "order": 47,
+        "directionRef": 0,
+        "expectedArrival": "2026-10-08T00:44:00.000Z",
+        "expectedDeparture": "2026-10-08T00:44:00.000Z",
+        "monitored": true,
+        "isCancelled": false
+      },
+      {
+        "id": "gtfs:IDFM:stif:local-264587-C01420-72023|2026-10-07|STIF:StopPoint:Q:7774:|48",
+        "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72023",
+        "lineRef": "STIF:Line::C01420:",
+        "stopRef": "STIF:StopPoint:Q:7774:",
+        "stopName": "",
+        "destination": "",
+        "serviceDay": "2026-10-07",
+        "order": 48,
+        "directionRef": 0,
+        "expectedArrival": "2026-10-08T00:46:00.000Z",
+        "expectedDeparture": "2026-10-08T00:46:00.000Z",
+        "monitored": true,
+        "isCancelled": false
+      },
+      {
+        "id": "gtfs:IDFM:stif:local-264587-C01420-72023|2026-10-07|STIF:StopPoint:Q:36896:|49",
+        "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72023",
+        "lineRef": "STIF:Line::C01420:",
+        "stopRef": "STIF:StopPoint:Q:36896:",
+        "stopName": "",
+        "destination": "",
+        "serviceDay": "2026-10-07",
+        "order": 49,
+        "directionRef": 0,
+        "expectedArrival": "2026-10-08T00:48:00.000Z",
+        "expectedDeparture": "2026-10-08T00:48:00.000Z",
+        "monitored": true,
+        "isCancelled": false
+      },
+      {
+        "id": "gtfs:IDFM:stif:local-264587-C01420-72023|2026-10-07|STIF:StopPoint:Q:491514:|50",
+        "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72023",
+        "lineRef": "STIF:Line::C01420:",
+        "stopRef": "STIF:StopPoint:Q:491514:",
+        "stopName": "",
+        "destination": "",
+        "serviceDay": "2026-10-07",
+        "order": 50,
+        "directionRef": 0,
+        "expectedArrival": "2026-10-08T00:49:00.000Z",
+        "expectedDeparture": "2026-10-08T00:49:00.000Z",
+        "monitored": true,
+        "isCancelled": false
+      },
+      {
+        "id": "gtfs:IDFM:stif:local-264587-C01420-72023|2026-10-07|STIF:StopPoint:Q:35870:|51",
+        "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72023",
+        "lineRef": "STIF:Line::C01420:",
+        "stopRef": "STIF:StopPoint:Q:35870:",
+        "stopName": "",
+        "destination": "",
+        "serviceDay": "2026-10-07",
+        "order": 51,
+        "directionRef": 0,
+        "expectedArrival": "2026-10-08T00:51:00.000Z",
+        "expectedDeparture": "2026-10-08T00:51:00.000Z",
+        "monitored": true,
+        "isCancelled": false
+      },
+      {
+        "id": "gtfs:IDFM:stif:local-264587-C01420-72023|2026-10-07|STIF:StopPoint:Q:491524:|52",
+        "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72023",
+        "lineRef": "STIF:Line::C01420:",
+        "stopRef": "STIF:StopPoint:Q:491524:",
+        "stopName": "",
+        "destination": "",
+        "serviceDay": "2026-10-07",
+        "order": 52,
+        "directionRef": 0,
+        "expectedArrival": "2026-10-08T00:52:00.000Z",
+        "expectedDeparture": "2026-10-08T00:52:00.000Z",
+        "monitored": true,
+        "isCancelled": false
+      },
+      {
+        "id": "gtfs:IDFM:stif:local-264587-C01420-72023|2026-10-07|STIF:StopPoint:Q:491522:|53",
+        "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72023",
+        "lineRef": "STIF:Line::C01420:",
+        "stopRef": "STIF:StopPoint:Q:491522:",
+        "stopName": "",
+        "destination": "",
+        "serviceDay": "2026-10-07",
+        "order": 53,
+        "directionRef": 0,
+        "expectedArrival": "2026-10-08T00:53:00.000Z",
+        "expectedDeparture": "2026-10-08T00:53:00.000Z",
+        "monitored": true,
+        "isCancelled": false
+      },
+      {
+        "id": "gtfs:IDFM:stif:local-264587-C01420-72023|2026-10-07|STIF:StopPoint:Q:25215:|54",
+        "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72023",
+        "lineRef": "STIF:Line::C01420:",
+        "stopRef": "STIF:StopPoint:Q:25215:",
+        "stopName": "",
+        "destination": "",
+        "serviceDay": "2026-10-07",
+        "order": 54,
+        "directionRef": 0,
+        "expectedArrival": "2026-10-08T00:58:00.000Z",
+        "expectedDeparture": "2026-10-08T00:58:00.000Z",
+        "monitored": true,
+        "isCancelled": false
+      },
+      {
+        "id": "gtfs:IDFM:stif:local-264587-C01420-72023|2026-10-07|STIF:StopPoint:Q:462661:|55",
+        "journeyRef": "gtfs:IDFM:stif:local-264587-C01420-72023",
+        "lineRef": "STIF:Line::C01420:",
+        "stopRef": "STIF:StopPoint:Q:462661:",
+        "stopName": "",
+        "destination": "",
+        "serviceDay": "2026-10-07",
+        "order": 55,
+        "directionRef": 0,
+        "expectedArrival": "2026-10-08T01:00:00.000Z",
+        "expectedDeparture": "2026-10-08T01:00:00.000Z",
+        "monitored": true,
+        "isCancelled": false
+      }
+    ],
+    "history": []
+  }
+}

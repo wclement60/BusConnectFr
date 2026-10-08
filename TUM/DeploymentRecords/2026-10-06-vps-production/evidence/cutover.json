@@ -1,0 +1,15 @@
+{
+  "supabaseGTFSUrlVerified": true,
+  "oldEngine": "https://busconnect-gtfs.vercel.app",
+  "oldScheduleBefore": {
+    "enabled": true,
+    "intervalMinutes": 360,
+    "nextRunAt": "2026-10-06T19:09:11.262Z"
+  },
+  "oldScheduleAfter": {
+    "enabled": false,
+    "intervalMinutes": 360,
+    "nextRunAt": null
+  },
+  "legacyDataDeleted": false
+}

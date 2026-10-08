@@ -1,0 +1,6 @@
+{
+  "functions/_shared/favoriteTripSources.ts": "7f8635b6ecbb52c982cc5b248805aad624fd588041d7d09aa8c84df52927f953",
+  "functions/notify-bus-approaching/index.ts": "1b30dee3fc197478e25efa6b2692691b833ca0f1d0aaaac890a795789102d8e6",
+  "tests/favorite-trip-alerts.test.mjs": "eeeeff8eeb4d80bdd574e5a52f920756a665b4e0108fdb0bece2b412f71314e9",
+  "tests/favorite-trip-worker.test.mjs": "fe6f10f6b53ad6006d93110656a0cd42791eaad4bfd1eaf5de8531296f04892d"
+}

@@ -1,0 +1,35 @@
+{
+  "status": "integrated_locally_not_deployed",
+  "files": [
+    {
+      "path": "functions/_shared/favoriteTripAlerts.ts",
+      "baseline_sha256": "ac1d10a997c348e6c2a5133cccce730ef9bec38526aaafb34a12837bf736ef69",
+      "prepared_sha256": "0d1b25d7e4b3378f2fb4d4099178394d630e0e0e216957f8910c6d72283de560"
+    },
+    {
+      "path": "functions/_shared/favoriteTripSources.ts",
+      "baseline_sha256": "df8ebdd04d4fc984dad81c91f0da1f870358eb2ff0123cfce69e1aaf263778f0",
+      "prepared_sha256": "e64f3437f6bb1834d90fd4f69854f82a24e4f4f94ffd842de692403a28f23057"
+    },
+    {
+      "path": "functions/notify-bus-approaching/index.ts",
+      "baseline_sha256": "fd138cac3b76119b0e36053d9b567a6a705c22421c17e67d1f4b4e5ba452b13a",
+      "prepared_sha256": "e60937ed4456de4ba2971d20c039878621f465da4cd36fd4701473f6cf39d440"
+    },
+    {
+      "path": "tests/favorite-trip-alerts.test.mjs",
+      "baseline_sha256": "abf27499d83d5995f77578bc7389c60aeb139e29b230d805cbb554290240cbc4",
+      "prepared_sha256": "0d87c516ba87422bda0c4fd0c0cbb199227b508457fc95b6158aff6755bb3f17"
+    },
+    {
+      "path": "tests/favorite-trip-worker.test.mjs",
+      "baseline_sha256": "58df7844ed107e64532fdae5635e3923bf8d0f254bbaeb496a4a65a17b38b758",
+      "prepared_sha256": "821affba68c7c0ef32ceeb555bf67fc0bfd3e6d9f787b29e75cb8037da78aacf"
+    }
+  ],
+  "validation": {
+    "tests": 147,
+    "failed": 0,
+    "production_io": "none; fixture delivery only"
+  }
+}

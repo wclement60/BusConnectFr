@@ -1,0 +1,24 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "regions": [
+    "cdg1"
+  ],
+  "functions": {
+    "api/idfm/gtfs.ts": {
+      "maxDuration": 15,
+      "supportsCancellation": true
+    },
+    "api/idfm/transit.ts": {
+      "maxDuration": 30,
+      "supportsCancellation": true
+    },
+    "api/idfm/realtime.ts": {
+      "maxDuration": 15,
+      "supportsCancellation": true
+    },
+    "api/idfm/alerts.ts": {
+      "maxDuration": 15,
+      "supportsCancellation": true
+    }
+  }
+}

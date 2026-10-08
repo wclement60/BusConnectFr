@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "status": 307,
+  "location": "https://gtfs.busconnect.fr/v1/networks/STAR/trip?trip_id=6_MARDI-17818690&version=a9b2370796b50cce846a3fdce3fbbbd83870bcbab02cfcc8aee5877c8efe6511",
+  "followedUrl": "https://gtfs.busconnect.fr/v1/networks/STAR/trip?trip_id=6_MARDI-17818690&version=a9b2370796b50cce846a3fdce3fbbbd83870bcbab02cfcc8aee5877c8efe6511",
+  "trip": "6_MARDI-17818690",
+  "networks": [
+    "STAR",
+    "TBM"
+  ]
+}

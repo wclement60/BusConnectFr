@@ -1,0 +1,80 @@
+{
+  "canonical": [
+    {
+      "network_id": "tbm",
+      "network_name": "TBM",
+      "region": "Nouvelle-Aquitaine",
+      "has_gtfs_rt_api": true,
+      "metadata_hash": "91c8a5e054f963afa33a69adaa1dd127"
+    }
+  ],
+  "counts": {
+    "agency": [
+      {
+        "network_id": "tbm",
+        "count": 1
+      }
+    ],
+    "routes": [
+      {
+        "network_id": "tbm",
+        "count": 204
+      }
+    ],
+    "trips": [
+      {
+        "network_id": "tbm",
+        "count": 78083
+      }
+    ],
+    "stops": [
+      {
+        "network_id": "tbm",
+        "count": 7379
+      }
+    ],
+    "stop_times": [
+      {
+        "network_id": "tbm",
+        "count": 2829746
+      }
+    ],
+    "favorite_networks": [
+      {
+        "network_id": "tbm",
+        "count": 67
+      }
+    ],
+    "favorite_lines": [
+      {
+        "network_id": "tbm",
+        "count": 247
+      }
+    ],
+    "favorite_stops": [
+      {
+        "network_id": "tbm",
+        "count": 8
+      }
+    ],
+    "favorite_trips": [
+      {
+        "network_id": "tbm",
+        "count": 11
+      }
+    ],
+    "cancelled_trips": [],
+    "delayed_trips": [],
+    "manual_stop_suppressions": [],
+    "vehicle_details": [
+      {
+        "network_id": "tbm",
+        "count": 261
+      },
+      {
+        "network_id": "TBM",
+        "count": 32
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "migrations": [
+    {
+      "name": "20261005115000_gtfs_notification_prerequisites.sql",
+      "sha256": "65cdca750ee551e74fdb273ced149b78ba832f7cf606067ad4db84251e8eed77",
+      "appliedAt": "2026-10-05T13:39:18.980Z"
+    },
+    {
+      "name": "20261005120000_gtfs_notification_sources.sql",
+      "sha256": "17072c9b5150ddfacaa55cd237d04c74b5db322ba04cdc4e2ac1be5c3f2fafbf",
+      "appliedAt": "2026-10-05T13:39:19.145Z"
+    },
+    {
+      "name": "20261005121000_decouple_manual_gtfs_foreign_keys.sql",
+      "sha256": "7a8c07e494fb2f779537926afcb0a5446ad551a9c4d92d23e19a4814b4adebe2",
+      "appliedAt": "2026-10-05T13:39:19.836Z"
+    }
+  ],
+  "grants": [
+    {
+      "proname": "favorite_trip_alert_candidates_legacy_v2",
+      "anon_execute": false,
+      "authenticated_execute": false,
+      "service_execute": true
+    },
+    {
+      "proname": "favorite_trip_external_recipients_v1",
+      "anon_execute": false,
+      "authenticated_execute": false,
+      "service_execute": true
+    },
+    {
+      "proname": "favorite_trip_external_subscriptions_v1",
+      "anon_execute": false,
+      "authenticated_execute": false,
+      "service_execute": true
+    }
+  ]
+}

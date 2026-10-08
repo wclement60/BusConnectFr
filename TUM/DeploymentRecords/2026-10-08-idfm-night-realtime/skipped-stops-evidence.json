@@ -1,0 +1,160 @@
+{
+  "capturedAt": "2026-10-08T00:25:06.589Z",
+  "feedTimestamp": 1791419041,
+  "entityCount": 16831,
+  "alertCount": 0,
+  "tripRelationshipCounts": {
+    "0": 16533,
+    "1": 20,
+    "3": 278
+  },
+  "skippedCount": 39910,
+  "samples": [
+    {
+      "tripId": "IDFM:TISSE:3044639",
+      "routeId": "IDFM:C01645",
+      "day": "20261007",
+      "stopId": "IDFM:3118",
+      "sequence": 12,
+      "hasArrival": false,
+      "hasDeparture": false
+    },
+    {
+      "tripId": "IDFM:TISSE:3044638",
+      "routeId": "IDFM:C01645",
+      "day": "20261007",
+      "stopId": "IDFM:3118",
+      "sequence": 12,
+      "hasArrival": false,
+      "hasDeparture": false
+    },
+    {
+      "tripId": "IDFM:TISSE:3044640",
+      "routeId": "IDFM:C01645",
+      "day": "20261007",
+      "stopId": "IDFM:3118",
+      "sequence": 12,
+      "hasArrival": false,
+      "hasDeparture": false
+    },
+    {
+      "tripId": "IDFM:RDMANTOIS:7351690",
+      "routeId": "IDFM:C02479",
+      "day": "20261008",
+      "stopId": "IDFM:13656",
+      "sequence": 7,
+      "hasArrival": false,
+      "hasDeparture": false
+    },
+    {
+      "tripId": "IDFM:KVYVS:2617077",
+      "routeId": "IDFM:C01570",
+      "day": "20261008",
+      "stopId": "IDFM:8546",
+      "sequence": 1,
+      "hasArrival": false,
+      "hasDeparture": false
+    },
+    {
+      "tripId": "IDFM:KVYVS:2617077",
+      "routeId": "IDFM:C01570",
+      "day": "20261008",
+      "stopId": "IDFM:17276",
+      "sequence": 2,
+      "hasArrival": false,
+      "hasDeparture": false
+    },
+    {
+      "tripId": "IDFM:KVYVS:2617077",
+      "routeId": "IDFM:C01570",
+      "day": "20261008",
+      "stopId": "IDFM:2867",
+      "sequence": 3,
+      "hasArrival": false,
+      "hasDeparture": false
+    },
+    {
+      "tripId": "IDFM:KVYVS:2617077",
+      "routeId": "IDFM:C01570",
+      "day": "20261008",
+      "stopId": "IDFM:17129",
+      "sequence": 4,
+      "hasArrival": false,
+      "hasDeparture": false
+    },
+    {
+      "tripId": "IDFM:KVYVS:2617077",
+      "routeId": "IDFM:C01570",
+      "day": "20261008",
+      "stopId": "IDFM:495707",
+      "sequence": 5,
+      "hasArrival": false,
+      "hasDeparture": false
+    },
+    {
+      "tripId": "IDFM:KVYVS:2617077",
+      "routeId": "IDFM:C01570",
+      "day": "20261008",
+      "stopId": "IDFM:495795",
+      "sequence": 6,
+      "hasArrival": false,
+      "hasDeparture": false
+    },
+    {
+      "tripId": "IDFM:KVYVS:2617077",
+      "routeId": "IDFM:C01570",
+      "day": "20261008",
+      "stopId": "IDFM:8550",
+      "sequence": 7,
+      "hasArrival": false,
+      "hasDeparture": false
+    },
+    {
+      "tripId": "IDFM:KVYVS:2617077",
+      "routeId": "IDFM:C01570",
+      "day": "20261008",
+      "stopId": "IDFM:2591",
+      "sequence": 8,
+      "hasArrival": false,
+      "hasDeparture": false
+    }
+  ],
+  "tripFeedURL": "http://gtfsidfm.clarifygdps.com/gtfs-rt-trips-idfm",
+  "separateAlertsURL": "http://gtfsidfm.clarifygdps.com/gtfs-rt-alerts-idfm",
+  "statusPolicy": "Only explicit SKIPPED visits with raw trip/line/service day/stop/sequence are passed. NO_DATA and missing predictions are never cancellation. Trip CANCELED remains excluded: producer historically synthesizes cancellations and feed lacks per-entity provenance.",
+  "sourceAudit": {
+    "officialReference": "https://gtfs.org/documentation/realtime/reference/",
+    "producerSource": "https://github.com/Jouca/IDFM_GTFS-RT/blob/main/src/main/java/org/jouca/idfm_gtfs_rt/generator/TripUpdateGenerator.java",
+    "sourceFindings": "processEstimatedCall maps explicit SIRI CANCELLED/MISSED to SKIPPED; applyDisruptionStopClosures marks explicit affected visits. These may have no arrival/departure time. Alerts are generated in a separate feed."
+  },
+  "n12Verified": {
+    "tripId": "IDFM:stif:local-264587-C01420-72013",
+    "routeId": "IDFM:C01420",
+    "serviceDay": "2026-10-07",
+    "headsign": "Pont de Sèvres",
+    "firstDeparture": "25:40:00",
+    "skippedStop": {
+      "id": "IDFM:491762",
+      "name": "Cité - Palais de Justice",
+      "sequence": 22,
+      "scheduledDeparture": "26:11:00"
+    },
+    "tripForecastCount": 16,
+    "staticURL": "https://gtfs.busconnect.fr/v1/networks/IDFM/trip?trip_id=IDFM%3Astif%3Alocal-264587-C01420-72013",
+    "note": "Recorded public source evidence, not a statement that this course remains present or skipped at a later refresh."
+  },
+  "verifiedTests": {
+    "proxyBeforeTrafficAlerts": 75,
+    "parserPerZone": 120,
+    "publishedAdapterPerZone": 94,
+    "publishedPositionsPerZone": 35,
+    "publishedStopBoardPerZone": 69,
+    "orderingPerZone": 41,
+    "legacyStopBoard": "PASS both zones",
+    "zones": [
+      "Europe/Paris",
+      "America/Los_Angeles"
+    ]
+  },
+  "stopBoardFix": "Provider status has its own expiry, separate from predicted time. Fresh exact-trip snapshots can suppress a visit without any call. At expiry, remove provider status and reapply retained admin flags; manual suppressions stay intact."
+}

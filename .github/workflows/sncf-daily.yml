@@ -1,0 +1,37 @@
+name: SNCF data daily build
+
+# Regenere les JSON SNCF (lignes, gares, detail par ligne) depuis le GTFS SNCF
+# et les pousse vers le bucket Supabase Storage "sncf-data" consomme par l'app.
+
+on:
+  schedule:
+    # Tous les jours a 04:15 UTC (SNCF publie un nouveau GTFS chaque jour)
+    - cron: '15 4 * * *'
+  workflow_dispatch: {}
+
+jobs:
+  build-and-upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: scripts/sncf
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install dependencies
+        run: npm install --no-audit --no-fund
+
+      - name: Build SNCF JSON
+        run: node build.js
+
+      - name: Upload to Supabase Storage
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+          BUCKET: sncf-data
+        run: node upload.js

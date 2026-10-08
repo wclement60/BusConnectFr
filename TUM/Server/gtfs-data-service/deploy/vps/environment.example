@@ -1,0 +1,7 @@
+# Install as /etc/busconnect-gtfs/environment, owned by root, permissions 0600.
+# Generate two independent tokens (for example openssl rand -hex 32).
+# Never copy this example's placeholder values into production.
+GTFS_ADMIN_TOKEN=REPLACE_WITH_A_RANDOM_SECRET
+CRON_SECRET=REPLACE_WITH_A_DIFFERENT_RANDOM_SECRET
+# Optional after isolated IDFM validation; absent keeps every existing limit.
+# GTFS_IDFM_IMPORT_PROFILE=large-v1

@@ -1,0 +1,3288 @@
+{
+  "stopHours": [
+    {
+      "stop": {
+        "isFirst": true,
+        "isLast": false,
+        "isTimeout": false,
+        "id": 51705,
+        "code": "IDFM:463073",
+        "name": "Porte de Clignancourt",
+        "latitude": 48.8975256,
+        "longitude": 2.3446241,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 18e Arrondissement",
+        "accessible": false,
+        "logicalId": 15579,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T11:29:00",
+          "timeDifference": 464,
+          "realDateTime": null,
+          "restriction": "ExitNotAllowed",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048773,
+            "vehicleJourneyId": 126603880,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T12:52:00",
+          "timeDifference": 547,
+          "realDateTime": null,
+          "restriction": "ExitNotAllowed",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126603881,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T09:37:00",
+          "timeDifference": 352,
+          "realDateTime": null,
+          "restriction": "ExitNotAllowed",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126604017,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 1
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": false,
+        "id": 32149,
+        "code": "IDFM:22133",
+        "name": "Simplon",
+        "latitude": 48.8938781,
+        "longitude": 2.3477805,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 18e Arrondissement",
+        "accessible": false,
+        "logicalId": 41983,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T12:52:00",
+          "timeDifference": 547,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126603881,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T09:37:00",
+          "timeDifference": 352,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126604017,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 2
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": false,
+        "id": 32149,
+        "code": "IDFM:22133",
+        "name": "Simplon",
+        "latitude": 48.8938781,
+        "longitude": 2.3477805,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 18e Arrondissement",
+        "accessible": false,
+        "logicalId": 41983,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T11:30:00",
+          "timeDifference": 465,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048773,
+            "vehicleJourneyId": 126603880,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T12:53:00",
+          "timeDifference": 548,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126603881,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T09:38:00",
+          "timeDifference": 353,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126604017,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 3
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": false,
+        "id": 51605,
+        "code": "IDFM:462974",
+        "name": "Marcadet - Poissonniers",
+        "latitude": 48.8912797,
+        "longitude": 2.3495452,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 18e Arrondissement",
+        "accessible": false,
+        "logicalId": 48099,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T12:53:00",
+          "timeDifference": 548,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126603881,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T09:38:00",
+          "timeDifference": 353,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126604017,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 4
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": false,
+        "id": 51605,
+        "code": "IDFM:462974",
+        "name": "Marcadet - Poissonniers",
+        "latitude": 48.8912797,
+        "longitude": 2.3495452,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 18e Arrondissement",
+        "accessible": false,
+        "logicalId": 48099,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T11:31:00",
+          "timeDifference": 466,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048773,
+            "vehicleJourneyId": 126603880,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T12:54:00",
+          "timeDifference": 549,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126603881,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T09:39:00",
+          "timeDifference": 354,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126604017,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 5
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": false,
+        "id": 51781,
+        "code": "IDFM:463148",
+        "name": "Château Rouge",
+        "latitude": 48.8869629,
+        "longitude": 2.3495309,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 18e Arrondissement",
+        "accessible": false,
+        "logicalId": 15587,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T12:54:00",
+          "timeDifference": 549,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126603881,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T09:39:00",
+          "timeDifference": 354,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126604017,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 6
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": false,
+        "id": 51781,
+        "code": "IDFM:463148",
+        "name": "Château Rouge",
+        "latitude": 48.8869629,
+        "longitude": 2.3495309,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 18e Arrondissement",
+        "accessible": false,
+        "logicalId": 15587,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T11:32:00",
+          "timeDifference": 467,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048773,
+            "vehicleJourneyId": 126603880,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T12:55:00",
+          "timeDifference": 550,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126603881,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T09:40:00",
+          "timeDifference": 355,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126604017,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 7
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": false,
+        "id": 32146,
+        "code": "IDFM:22130",
+        "name": "Barbes - Rochechouart",
+        "latitude": 48.8834021,
+        "longitude": 2.3496299,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 10e Arrondissement",
+        "accessible": false,
+        "logicalId": 15569,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T11:33:00",
+          "timeDifference": 468,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048773,
+            "vehicleJourneyId": 126603880,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T12:55:00",
+          "timeDifference": 550,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126603881,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T09:40:00",
+          "timeDifference": 355,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126604017,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 8
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": false,
+        "id": 32146,
+        "code": "IDFM:22130",
+        "name": "Barbes - Rochechouart",
+        "latitude": 48.8834021,
+        "longitude": 2.3496299,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 10e Arrondissement",
+        "accessible": false,
+        "logicalId": 15569,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T11:34:00",
+          "timeDifference": 469,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048773,
+            "vehicleJourneyId": 126603880,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T12:56:00",
+          "timeDifference": 551,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126603881,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T09:41:00",
+          "timeDifference": 356,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126604017,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 9
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": false,
+        "id": 32165,
+        "code": "IDFM:22149",
+        "name": "Gare du Nord",
+        "latitude": 48.8795106,
+        "longitude": 2.3567689,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 10e Arrondissement",
+        "accessible": false,
+        "logicalId": 21351,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T12:57:00",
+          "timeDifference": 552,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126603881,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T09:42:00",
+          "timeDifference": 357,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126604017,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 10
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": false,
+        "id": 32165,
+        "code": "IDFM:22149",
+        "name": "Gare du Nord",
+        "latitude": 48.8795106,
+        "longitude": 2.3567689,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 10e Arrondissement",
+        "accessible": false,
+        "logicalId": 21351,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T11:35:00",
+          "timeDifference": 470,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048773,
+            "vehicleJourneyId": 126603880,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T12:58:00",
+          "timeDifference": 553,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126603881,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T09:43:00",
+          "timeDifference": 358,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126604017,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 11
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": false,
+        "id": 32164,
+        "code": "IDFM:22148",
+        "name": "Gare de l'Est",
+        "latitude": 48.8762879,
+        "longitude": 2.3578858,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 10e Arrondissement",
+        "accessible": false,
+        "logicalId": 15478,
+        "transportMode": "Metro"
+      },
+      "hours": [],
+      "order": 12
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": false,
+        "id": 32164,
+        "code": "IDFM:22148",
+        "name": "Gare de l'Est",
+        "latitude": 48.8762879,
+        "longitude": 2.3578858,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 10e Arrondissement",
+        "accessible": false,
+        "logicalId": 15478,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T11:37:00",
+          "timeDifference": 472,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048773,
+            "vehicleJourneyId": 126603880,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T12:59:00",
+          "timeDifference": 554,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126603881,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T09:44:00",
+          "timeDifference": 359,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126604017,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 13
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": false,
+        "id": 51610,
+        "code": "IDFM:462979",
+        "name": "Château d'Eau",
+        "latitude": 48.8726542,
+        "longitude": 2.356131,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 10e Arrondissement",
+        "accessible": false,
+        "logicalId": 22955,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T13:00:00",
+          "timeDifference": 555,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126603881,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T09:45:00",
+          "timeDifference": 360,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126604017,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 14
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": false,
+        "id": 51610,
+        "code": "IDFM:462979",
+        "name": "Château d'Eau",
+        "latitude": 48.8726542,
+        "longitude": 2.356131,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 10e Arrondissement",
+        "accessible": false,
+        "logicalId": 22955,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T11:38:00",
+          "timeDifference": 473,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048773,
+            "vehicleJourneyId": 126603880,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T13:01:00",
+          "timeDifference": 556,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126603881,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T09:46:00",
+          "timeDifference": 361,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126604017,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 15
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": false,
+        "id": 51940,
+        "code": "IDFM:463313",
+        "name": "Strasbourg - Saint-Denis",
+        "latitude": 48.8696414,
+        "longitude": 2.3544641,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 10e Arrondissement",
+        "accessible": false,
+        "logicalId": 77933,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T11:39:00",
+          "timeDifference": 474,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048773,
+            "vehicleJourneyId": 126603880,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T13:01:00",
+          "timeDifference": 556,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126603881,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T09:46:00",
+          "timeDifference": 361,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126604017,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 16
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": false,
+        "id": 51940,
+        "code": "IDFM:463313",
+        "name": "Strasbourg - Saint-Denis",
+        "latitude": 48.8696414,
+        "longitude": 2.3544641,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 10e Arrondissement",
+        "accessible": false,
+        "logicalId": 77933,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T11:40:00",
+          "timeDifference": 475,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048773,
+            "vehicleJourneyId": 126603880,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T13:02:00",
+          "timeDifference": 557,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126603881,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T09:47:00",
+          "timeDifference": 362,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126604017,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 17
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": false,
+        "id": 51704,
+        "code": "IDFM:463072",
+        "name": "Réaumur - Sébastopol",
+        "latitude": 48.8660778,
+        "longitude": 2.3523817,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 2e Arrondissement",
+        "accessible": false,
+        "logicalId": 15483,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T11:40:00",
+          "timeDifference": 475,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048773,
+            "vehicleJourneyId": 126603880,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 18
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": false,
+        "id": 51704,
+        "code": "IDFM:463072",
+        "name": "Réaumur - Sébastopol",
+        "latitude": 48.8660778,
+        "longitude": 2.3523817,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 2e Arrondissement",
+        "accessible": false,
+        "logicalId": 15483,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T11:41:00",
+          "timeDifference": 476,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048773,
+            "vehicleJourneyId": 126603880,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T13:03:00",
+          "timeDifference": 558,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126603881,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T09:48:00",
+          "timeDifference": 363,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126604017,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 19
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": false,
+        "id": 51804,
+        "code": "IDFM:463171",
+        "name": "Étienne Marcel",
+        "latitude": 48.863703,
+        "longitude": 2.3489762,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 1er Arrondissement",
+        "accessible": false,
+        "logicalId": 15584,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T11:41:00",
+          "timeDifference": 476,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048773,
+            "vehicleJourneyId": 126603880,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 20
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": false,
+        "id": 51804,
+        "code": "IDFM:463171",
+        "name": "Étienne Marcel",
+        "latitude": 48.863703,
+        "longitude": 2.3489762,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 1er Arrondissement",
+        "accessible": false,
+        "logicalId": 15584,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T11:42:00",
+          "timeDifference": 477,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048773,
+            "vehicleJourneyId": 126603880,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T13:04:00",
+          "timeDifference": 559,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126603881,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T09:49:00",
+          "timeDifference": 364,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126604017,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 21
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": false,
+        "id": 32162,
+        "code": "IDFM:22146",
+        "name": "Les Halles",
+        "latitude": 48.8627328,
+        "longitude": 2.3458668,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 1er Arrondissement",
+        "accessible": false,
+        "logicalId": 77908,
+        "transportMode": "Metro"
+      },
+      "hours": [],
+      "order": 22
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": false,
+        "id": 32162,
+        "code": "IDFM:22146",
+        "name": "Les Halles",
+        "latitude": 48.8627328,
+        "longitude": 2.3458668,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 1er Arrondissement",
+        "accessible": false,
+        "logicalId": 77908,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T11:43:00",
+          "timeDifference": 478,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048773,
+            "vehicleJourneyId": 126603880,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T13:05:00",
+          "timeDifference": 560,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126603881,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T09:50:00",
+          "timeDifference": 365,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126604017,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 23
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": false,
+        "id": 32108,
+        "code": "IDFM:22092",
+        "name": "Châtelet",
+        "latitude": 48.8597603,
+        "longitude": 2.3466674,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 1er Arrondissement",
+        "accessible": false,
+        "logicalId": 21752,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T13:06:00",
+          "timeDifference": 561,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126603881,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T09:51:00",
+          "timeDifference": 366,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126604017,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 24
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": false,
+        "id": 32108,
+        "code": "IDFM:22092",
+        "name": "Châtelet",
+        "latitude": 48.8597603,
+        "longitude": 2.3466674,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 1er Arrondissement",
+        "accessible": false,
+        "logicalId": 21752,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T11:44:00",
+          "timeDifference": 479,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048773,
+            "vehicleJourneyId": 126603880,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T13:07:00",
+          "timeDifference": 562,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126603881,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T09:52:00",
+          "timeDifference": 367,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126604017,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 25
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": false,
+        "id": 32166,
+        "code": "IDFM:22150",
+        "name": "Cité",
+        "latitude": 48.8549338,
+        "longitude": 2.3472322,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 4e Arrondissement",
+        "accessible": false,
+        "logicalId": 15585,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T11:45:00",
+          "timeDifference": 480,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048773,
+            "vehicleJourneyId": 126603880,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 26
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": false,
+        "id": 32166,
+        "code": "IDFM:22150",
+        "name": "Cité",
+        "latitude": 48.8549338,
+        "longitude": 2.3472322,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 4e Arrondissement",
+        "accessible": false,
+        "logicalId": 15585,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T11:46:00",
+          "timeDifference": 481,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048773,
+            "vehicleJourneyId": 126603880,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T13:08:00",
+          "timeDifference": 563,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126603881,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T09:53:00",
+          "timeDifference": 368,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126604017,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 27
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": false,
+        "id": 32153,
+        "code": "IDFM:22137",
+        "name": "Saint-Michel",
+        "latitude": 48.8534399,
+        "longitude": 2.3437484,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 6e Arrondissement",
+        "accessible": false,
+        "logicalId": 15576,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T11:46:00",
+          "timeDifference": 481,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048773,
+            "vehicleJourneyId": 126603880,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 28
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": false,
+        "id": 32153,
+        "code": "IDFM:22137",
+        "name": "Saint-Michel",
+        "latitude": 48.8534399,
+        "longitude": 2.3437484,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 6e Arrondissement",
+        "accessible": false,
+        "logicalId": 15576,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T11:47:00",
+          "timeDifference": 482,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048773,
+            "vehicleJourneyId": 126603880,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T13:09:00",
+          "timeDifference": 564,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126603881,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T09:54:00",
+          "timeDifference": 369,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126604017,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 29
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": false,
+        "id": 51626,
+        "code": "IDFM:462995",
+        "name": "Odéon",
+        "latitude": 48.8523475,
+        "longitude": 2.3397282,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 6e Arrondissement",
+        "accessible": false,
+        "logicalId": 15446,
+        "transportMode": "Metro"
+      },
+      "hours": [],
+      "order": 30
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": false,
+        "id": 51626,
+        "code": "IDFM:462995",
+        "name": "Odéon",
+        "latitude": 48.8523475,
+        "longitude": 2.3397282,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 6e Arrondissement",
+        "accessible": false,
+        "logicalId": 15446,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T11:48:00",
+          "timeDifference": 483,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048773,
+            "vehicleJourneyId": 126603880,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T13:10:00",
+          "timeDifference": 565,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126603881,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T09:55:00",
+          "timeDifference": 370,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126604017,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 31
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": false,
+        "id": 51624,
+        "code": "IDFM:462993",
+        "name": "Saint-Germain-des-Prés",
+        "latitude": 48.8536737,
+        "longitude": 2.3339874,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 6e Arrondissement",
+        "accessible": false,
+        "logicalId": 15575,
+        "transportMode": "Metro"
+      },
+      "hours": [],
+      "order": 32
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": false,
+        "id": 51624,
+        "code": "IDFM:462993",
+        "name": "Saint-Germain-des-Prés",
+        "latitude": 48.8536737,
+        "longitude": 2.3339874,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 6e Arrondissement",
+        "accessible": false,
+        "logicalId": 15575,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T11:49:00",
+          "timeDifference": 484,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048773,
+            "vehicleJourneyId": 126603880,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T13:11:00",
+          "timeDifference": 566,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126603881,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T09:56:00",
+          "timeDifference": 371,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126604017,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 33
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": false,
+        "id": 32155,
+        "code": "IDFM:22139",
+        "name": "Saint-Sulpice",
+        "latitude": 48.8512367,
+        "longitude": 2.3308024,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 6e Arrondissement",
+        "accessible": false,
+        "logicalId": 15899,
+        "transportMode": "Metro"
+      },
+      "hours": [],
+      "order": 34
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": false,
+        "id": 32155,
+        "code": "IDFM:22139",
+        "name": "Saint-Sulpice",
+        "latitude": 48.8512367,
+        "longitude": 2.3308024,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 6e Arrondissement",
+        "accessible": false,
+        "logicalId": 15899,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T11:50:00",
+          "timeDifference": 485,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048773,
+            "vehicleJourneyId": 126603880,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T13:12:00",
+          "timeDifference": 567,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126603881,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T09:57:00",
+          "timeDifference": 372,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126604017,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 35
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": false,
+        "id": 32154,
+        "code": "IDFM:22138",
+        "name": "Saint-Placide",
+        "latitude": 48.8470961,
+        "longitude": 2.3269719,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 6e Arrondissement",
+        "accessible": false,
+        "logicalId": 77918,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T13:13:00",
+          "timeDifference": 568,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126603881,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T09:58:00",
+          "timeDifference": 373,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126604017,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 36
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": false,
+        "id": 32154,
+        "code": "IDFM:22138",
+        "name": "Saint-Placide",
+        "latitude": 48.8470961,
+        "longitude": 2.3269719,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 6e Arrondissement",
+        "accessible": false,
+        "logicalId": 77918,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T11:51:00",
+          "timeDifference": 486,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048773,
+            "vehicleJourneyId": 126603880,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T13:14:00",
+          "timeDifference": 569,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126603881,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T09:59:00",
+          "timeDifference": 374,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126604017,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 37
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": false,
+        "id": 32159,
+        "code": "IDFM:22143",
+        "name": "Montparnasse Bienvenue",
+        "latitude": 48.8438525,
+        "longitude": 2.3243295,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 6e Arrondissement",
+        "accessible": false,
+        "logicalId": 15502,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T11:52:00",
+          "timeDifference": 487,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048773,
+            "vehicleJourneyId": 126603880,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 38
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": false,
+        "id": 32159,
+        "code": "IDFM:22143",
+        "name": "Montparnasse Bienvenue",
+        "latitude": 48.8438525,
+        "longitude": 2.3243295,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 6e Arrondissement",
+        "accessible": false,
+        "logicalId": 15502,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T11:53:00",
+          "timeDifference": 488,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048773,
+            "vehicleJourneyId": 126603880,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T13:15:00",
+          "timeDifference": 570,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126603881,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T10:00:00",
+          "timeDifference": 375,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126604017,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 39
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": false,
+        "id": 51648,
+        "code": "IDFM:463016",
+        "name": "Vavin",
+        "latitude": 48.8420523,
+        "longitude": 2.3288629,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 14e Arrondissement",
+        "accessible": false,
+        "logicalId": 15574,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T11:53:00",
+          "timeDifference": 488,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048773,
+            "vehicleJourneyId": 126603880,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 40
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": false,
+        "id": 51648,
+        "code": "IDFM:463016",
+        "name": "Vavin",
+        "latitude": 48.8420523,
+        "longitude": 2.3288629,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 14e Arrondissement",
+        "accessible": false,
+        "logicalId": 15574,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T11:54:00",
+          "timeDifference": 489,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048773,
+            "vehicleJourneyId": 126603880,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T13:16:00",
+          "timeDifference": 571,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126603881,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T10:01:00",
+          "timeDifference": 376,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126604017,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 41
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": false,
+        "id": 32147,
+        "code": "IDFM:22131",
+        "name": "Raspail",
+        "latitude": 48.8391564,
+        "longitude": 2.330467,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 14e Arrondissement",
+        "accessible": false,
+        "logicalId": 15571,
+        "transportMode": "Metro"
+      },
+      "hours": [],
+      "order": 42
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": false,
+        "id": 32147,
+        "code": "IDFM:22131",
+        "name": "Raspail",
+        "latitude": 48.8391564,
+        "longitude": 2.330467,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 14e Arrondissement",
+        "accessible": false,
+        "logicalId": 15571,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T11:55:00",
+          "timeDifference": 490,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048773,
+            "vehicleJourneyId": 126603880,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T13:17:00",
+          "timeDifference": 572,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126603881,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T10:02:00",
+          "timeDifference": 377,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126604017,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 43
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": false,
+        "id": 51737,
+        "code": "IDFM:463104",
+        "name": "Denfert-Rochereau",
+        "latitude": 48.8339221,
+        "longitude": 2.3320873,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 14e Arrondissement",
+        "accessible": false,
+        "logicalId": 74297,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T13:18:00",
+          "timeDifference": 573,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126603881,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T10:03:00",
+          "timeDifference": 378,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126604017,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 44
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": false,
+        "id": 51737,
+        "code": "IDFM:463104",
+        "name": "Denfert-Rochereau",
+        "latitude": 48.8339221,
+        "longitude": 2.3320873,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 14e Arrondissement",
+        "accessible": false,
+        "logicalId": 74297,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T11:56:00",
+          "timeDifference": 491,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048773,
+            "vehicleJourneyId": 126603880,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T13:19:00",
+          "timeDifference": 574,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126603881,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T10:04:00",
+          "timeDifference": 379,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126604017,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 45
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": false,
+        "id": 32160,
+        "code": "IDFM:22144",
+        "name": "Mouton-Duvernet",
+        "latitude": 48.831382,
+        "longitude": 2.3297903,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 14e Arrondissement",
+        "accessible": false,
+        "logicalId": 15581,
+        "transportMode": "Metro"
+      },
+      "hours": [],
+      "order": 46
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": false,
+        "id": 32160,
+        "code": "IDFM:22144",
+        "name": "Mouton-Duvernet",
+        "latitude": 48.831382,
+        "longitude": 2.3297903,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 14e Arrondissement",
+        "accessible": false,
+        "logicalId": 15581,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T11:57:00",
+          "timeDifference": 492,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048773,
+            "vehicleJourneyId": 126603880,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T13:19:00",
+          "timeDifference": 574,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126603881,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T10:04:00",
+          "timeDifference": 379,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126604017,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 47
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": false,
+        "id": 32170,
+        "code": "IDFM:22154",
+        "name": "Alésia",
+        "latitude": 48.8282011,
+        "longitude": 2.3270932,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 14e Arrondissement",
+        "accessible": false,
+        "logicalId": 15589,
+        "transportMode": "Metro"
+      },
+      "hours": [],
+      "order": 48
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": false,
+        "id": 32170,
+        "code": "IDFM:22154",
+        "name": "Alésia",
+        "latitude": 48.8282011,
+        "longitude": 2.3270932,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 14e Arrondissement",
+        "accessible": false,
+        "logicalId": 15589,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T11:58:00",
+          "timeDifference": 493,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048773,
+            "vehicleJourneyId": 126603880,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T13:20:00",
+          "timeDifference": 575,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126603881,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T10:05:00",
+          "timeDifference": 380,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126604017,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 49
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": false,
+        "id": 32156,
+        "code": "IDFM:22140",
+        "name": "Porte d'Orléans",
+        "latitude": 48.8234164,
+        "longitude": 2.3254933,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 14e Arrondissement",
+        "accessible": false,
+        "logicalId": 23128,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T13:21:00",
+          "timeDifference": 576,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126603881,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T10:06:00",
+          "timeDifference": 381,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126604017,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 50
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": false,
+        "id": 32156,
+        "code": "IDFM:22140",
+        "name": "Porte d'Orléans",
+        "latitude": 48.8234164,
+        "longitude": 2.3254933,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Paris 14e Arrondissement",
+        "accessible": false,
+        "logicalId": 23128,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T11:59:00",
+          "timeDifference": 494,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048773,
+            "vehicleJourneyId": 126603880,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T13:22:00",
+          "timeDifference": 577,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126603881,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T10:07:00",
+          "timeDifference": 382,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126604017,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 51
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": false,
+        "id": 35976,
+        "code": "IDFM:26602",
+        "name": "Mairie de Montrouge",
+        "latitude": 48.8184719,
+        "longitude": 2.3195238,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Montrouge",
+        "accessible": false,
+        "logicalId": 15192,
+        "transportMode": "Metro"
+      },
+      "hours": [],
+      "order": 52
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": false,
+        "id": 35976,
+        "code": "IDFM:26602",
+        "name": "Mairie de Montrouge",
+        "latitude": 48.8184719,
+        "longitude": 2.3195238,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Montrouge",
+        "accessible": false,
+        "logicalId": 15192,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T12:01:00",
+          "timeDifference": 496,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048773,
+            "vehicleJourneyId": 126603880,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T13:23:00",
+          "timeDifference": 578,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126603881,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T10:08:00",
+          "timeDifference": 383,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126604017,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 53
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": false,
+        "id": 54499,
+        "code": "IDFM:483313",
+        "name": "Barbara",
+        "latitude": 48.8097988,
+        "longitude": 2.3174174,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Bagneux",
+        "accessible": false,
+        "logicalId": 20218,
+        "transportMode": "Metro"
+      },
+      "hours": [],
+      "order": 54
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": false,
+        "isTimeout": false,
+        "id": 54499,
+        "code": "IDFM:483313",
+        "name": "Barbara",
+        "latitude": 48.8097988,
+        "longitude": 2.3174174,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Bagneux",
+        "accessible": false,
+        "logicalId": 20218,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T12:03:00",
+          "timeDifference": 498,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048773,
+            "vehicleJourneyId": 126603880,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T13:25:00",
+          "timeDifference": 580,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126603881,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T10:10:00",
+          "timeDifference": 385,
+          "realDateTime": null,
+          "restriction": "None",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126604017,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 55
+    },
+    {
+      "stop": {
+        "isFirst": false,
+        "isLast": true,
+        "isTimeout": false,
+        "id": 54500,
+        "code": "IDFM:483314",
+        "name": "Lucie Aubrac",
+        "latitude": 48.8035482,
+        "longitude": 2.3174584,
+        "isDisrupted": false,
+        "isCancelled": false,
+        "localityName": "Bagneux",
+        "accessible": false,
+        "logicalId": 21766,
+        "transportMode": "Metro"
+      },
+      "hours": [
+        {
+          "dateTime": "2026-09-27T12:04:00",
+          "timeDifference": 499,
+          "realDateTime": null,
+          "restriction": "EntryNotAllowed",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048773,
+            "vehicleJourneyId": 126603880,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T13:27:00",
+          "timeDifference": 582,
+          "realDateTime": null,
+          "restriction": "EntryNotAllowed",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126603881,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        },
+        {
+          "dateTime": "2026-09-27T10:12:00",
+          "timeDifference": 387,
+          "realDateTime": null,
+          "restriction": "EntryNotAllowed",
+          "codeNotes": null,
+          "destination": {
+            "id": 10048783,
+            "vehicleJourneyId": 126604017,
+            "name": "Bagneux - Lucie Aubrac",
+            "order": 0
+          },
+          "accessible": false,
+          "isCanceled": false,
+          "isDisrupted": false,
+          "isTimeout": false,
+          "trainNumber": null
+        }
+      ],
+      "order": 56
+    }
+  ],
+  "notes": [],
+  "legend": {
+    "realTime": false,
+    "entryNotAllowed": true,
+    "exitNotAllowed": true,
+    "modes": [
+      "Metro"
+    ],
+    "lineType": null
+  },
+  "totalVehicleJourneys": 3,
+  "indexVehicleJourney": 1
+}

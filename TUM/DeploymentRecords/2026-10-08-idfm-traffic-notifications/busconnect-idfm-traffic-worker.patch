@@ -1,0 +1,306 @@
+--- /private/tmp/busconnect-idfm-traffic-before/supabase/functions/notify-line-disruptions/index.ts	2026-10-08 03:22:58
++++ ../supabase/functions/notify-line-disruptions/index.ts	2026-10-08 03:24:11
+@@ -1,5 +1,5 @@
+ // Supabase Edge Function : notify-line-disruptions
+-// Poll Oise Mob + Amétis (Instant System) + Ilévia (MEL GeoServer).
++// Poll Oise Mob + Amétis (Instant System) + Ilévia (MEL GeoServer) + IDFM.
+ // Pour chaque nouvelle perturbation, notifie les users qui ont une ligne
+ // concernée en favori.
+ //
+@@ -10,6 +10,7 @@
+ // Env : SUPABASE_URL, SB_SERVICE_KEY, APNS_*, FCM_SERVICE_ACCOUNT_JSON (opt.)
+ 
+ import { createGTFSNotificationResolver, type GTFSNotificationResolver } from "../_shared/gtfsNotificationContext.ts";
++import { loadIDFMTrafficAlerts } from "../_shared/idfmTrafficAlerts.ts";
+ import { publishedDisruptionRoutes } from "../_shared/gtfsDisruptionRoutes.ts";
+ import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
+ import { resolveNetworkDisplayName } from "../_shared/networkDisplayName.ts";
+@@ -37,7 +38,7 @@
+ const PUSH_BODY_MAX = 280;
+ const INBOX_BODY_MAX = 900;
+ 
+-type Source = "oisemob" | "ametis" | "ilevia";
++type Source = "oisemob" | "ametis" | "ilevia" | "idfm";
+ 
+ type NormalizedDisruption = {
+   source: Source;
+@@ -964,7 +965,8 @@
+ async function fetchFavoriteUsersForRoutes(
+   supabase: ReturnType<typeof createClient>,
+   networkId: string,
+-  routeIds: string[]
++  routeIds: string[],
++  strict = false
+ ): Promise<Map<string, string>> {
+   // userId → first matching routeId
+   const userRoute = new Map<string, string>();
+@@ -982,6 +984,7 @@
+         .range(offset, offset + PAGE - 1);
+       if (error) {
+         console.error("favorite_lines fetch:", error.message);
++        if (strict) throw new Error("Favorite line lookup unavailable");
+         break;
+       }
+       for (const row of data ?? []) {
+@@ -998,15 +1001,17 @@
+ 
+ async function filterUsersByNotificationPref(
+   supabase: ReturnType<typeof createClient>,
+-  userIds: string[]
++  userIds: string[],
++  strict = false
+ ): Promise<string[]> {
+   if (userIds.length === 0) return [];
+   const disabled = new Set<string>();
+   for (const ids of chunk(userIds, USER_CHUNK)) {
+-    const { data } = await supabase
++    const { data, error } = await supabase
+       .from("user_preferences")
+       .select("user_id, notify_network_alerts")
+       .in("user_id", ids);
++    if (error && strict) throw new Error("Notification preferences unavailable");
+     for (const row of data ?? []) {
+       if (row.notify_network_alerts === false) disabled.add(String(row.user_id));
+     }
+@@ -1033,7 +1038,8 @@
+ 
+ async function fetchSeenIds(
+   supabase: ReturnType<typeof createClient>,
+-  source: Source
++  source: Source,
++  strict = false
+ ): Promise<Set<string>> {
+   const ids = new Set<string>();
+   const PAGE = 1000;
+@@ -1043,9 +1049,11 @@
+       .from("seen_traffic_disruptions")
+       .select("external_id")
+       .eq("source", source)
++      .order("id")
+       .range(offset, offset + PAGE - 1);
+     if (error) {
+       console.error("seen fetch:", error.message);
++      if (strict) throw new Error("Traffic notification history unavailable");
+       break;
+     }
+     for (const row of data ?? []) {
+@@ -1074,7 +1082,10 @@
+     },
+     { onConflict: "source,external_id", ignoreDuplicates: true }
+   );
+-  if (error) console.error("seen upsert:", error.message);
++  if (error) {
++    console.error("seen upsert:", error.message);
++    if (disruption.source === "idfm") throw new Error("Traffic notification history write failed");
++  }
+ }
+ 
+ // ─── Push ────────────────────────────────────────────────────────────────────
+@@ -1105,15 +1116,18 @@
+   lineLabel: string
+ ): Promise<number> {
+   const userIds = [...userRoute.keys()];
+-  const eligible = await filterUsersByNotificationPref(supabase, userIds);
++  const isIDFM = disruption.source === "idfm";
++  let eligible = await filterUsersByNotificationPref(supabase, userIds, isIDFM);
+   if (eligible.length === 0) return 0;
+ 
+   const networkName = await resolveNetworkDisplayName(supabase, networkId);
+-  const { title, pushBody, inboxBody } = await buildDisruptionCopy(
+-    networkName,
+-    lineLabel,
+-    disruption
+-  );
++  // Keep the provider's precise scope/dates for IDFM; no AI call per alert.
++  const originalBody = [disruption.title, disruption.message].filter(Boolean).join(" — ");
++  const { title, pushBody, inboxBody } = isIDFM ? {
++    title: truncate(`${networkName} · Ligne${disruption.lineNumbers.length > 1 ? "s" : ""} ${lineLabel}`, 120),
++    pushBody: truncate(originalBody, PUSH_BODY_MAX),
++    inboxBody: truncate(originalBody, 16_000),
++  } : await buildDisruptionCopy(networkName, lineLabel, disruption);
+ 
+   const inboxRows = eligible.map((userId) => ({
+     user_id: userId,
+@@ -1126,20 +1140,39 @@
+     is_read: false,
+   }));
+ 
++  const inserted = new Map<string, { id: string; created_at: string }>();
++  let inboxFailed = false;
+   for (const batch of chunk(inboxRows, INBOX_BATCH)) {
+-    const { error } = await supabase.from("user_notifications").upsert(batch, {
++    const query = supabase.from("user_notifications").upsert(batch, {
+       onConflict: "user_id,external_disruption_id",
+-      ignoreDuplicates: false,
++      ignoreDuplicates: isIDFM,
+     });
+-    if (error) console.error("inbox upsert:", error.message);
++    const { data, error } = isIDFM ? await query.select("id,user_id,created_at") : await query;
++    if (error) {
++      console.error("inbox upsert:", error.message);
++      inboxFailed = true;
++    } else if (isIDFM) {
++      if (!Array.isArray(data)) throw new Error("Inserted notification identities unavailable");
++      for (const row of data) inserted.set(row.user_id, { id: String(row.id), created_at: row.created_at });
++    }
+   }
++  // The UNIQUE inbox key arbitrates concurrent cron runs. Existing rows keep
++  // their read state and are never pushed a second time on a retry.
++  if (isIDFM) eligible = eligible.filter(id => inserted.has(id));
++  if (eligible.length === 0) {
++    if (isIDFM && inboxFailed) throw new Error("Traffic inbox persistence failed");
++    return 0;
++  }
+ 
+   const tokenRows = (await fetchDeviceTokensForUsers(supabase, eligible)).filter((r) => {
+     const platform = (r.platform ?? "ios").toLowerCase();
+     if (platform === "ios") return isValidIosApnsToken(r.token);
+     return Boolean(r.token);
+   });
+-  if (tokenRows.length === 0) return 0;
++  if (tokenRows.length === 0) {
++    if (isIDFM && inboxFailed) throw new Error("Traffic inbox persistence failed");
++    return 0;
++  }
+ 
+   // Tous les appareils du user (iOS + Android), comme trip-delay / banner —
+   // pas seulement le dernier token (sinon iPhone raté si Android plus récent).
+@@ -1147,12 +1180,14 @@
+   const results = await Promise.allSettled(
+     [...tokensByUser.entries()].map(async ([userId, tokens]) => {
+       const routeId = userRoute.get(userId) ?? "";
+-      const pushData = {
++      const pushData: Record<string, string> = {
+         type: "line_disruption",
+         network_id: networkId,
+         route_id: routeId,
+         disruption_id: disruption.externalId,
+         source: disruption.source,
++        ...(inserted.has(userId) ? { notification_id: inserted.get(userId)!.id,
++          sent_at: inserted.get(userId)!.created_at } : {}),
+       };
+       const { data: newCount } = await supabase.rpc("increment_user_badge", {
+         p_user_id: userId,
+@@ -1169,6 +1204,7 @@
+     })
+   );
+ 
++  if (isIDFM && inboxFailed) throw new Error("Traffic inbox persistence failed");
+   return results.reduce(
+     (acc, r) => acc + (r.status === "fulfilled" ? (r.value as number) : 0),
+     0
+@@ -1242,6 +1278,50 @@
+   return { newCount, notified, seeded };
+ }
+ 
++// IDFM uses exact route identities, never public line-number matching.
++async function processIDFMSource(supabase: ReturnType<typeof createClient>, gtfs: GTFSNotificationResolver) {
++  const routes = await publishedDisruptionRoutes(gtfs, "IDFM");
++  if (routes === null) throw new Error("IDFM published catalogue unavailable");
++  const snapshot = await loadIDFMTrafficAlerts(routes);
++  const fresh = () => {
++    if (Date.parse(snapshot.expiresAt) <= Date.now()) throw new Error("IDFM traffic snapshot expired");
++  };
++  fresh();
++  const { data: marker, error: markerError } = await supabase.from("seen_traffic_disruptions")
++    .select("id").eq("source", "idfm_seed").eq("external_id", "v1").maybeSingle();
++  if (markerError) throw new Error("IDFM traffic initialization unavailable");
++  if (!marker) {
++    // Only the first successful run uploads the whole seed to the database.
++    // The RPC serializes concurrent first runs and commits the seed atomically.
++    const { data: seeded, error } = await supabase.rpc("seed_idfm_traffic_notifications", { p_alerts: snapshot.seedAlerts });
++    if (error || typeof seeded !== "boolean") throw new Error("IDFM traffic initialization unavailable");
++    if (!seeded) return { newCount: 0, notified: 0, seeded: false, observed: snapshot.disruptions.length };
++  }
++  const seen = await fetchSeenIds(supabase, "idfm", true);
++  let newCount = 0, notified = 0;
++  // Bound each invocation. Remaining new alerts stay unseen for the next cron.
++  for (const item of snapshot.disruptions.filter(d => !seen.has(d.externalId)).slice(0, 25)) {
++    fresh();
++    const disruption: NormalizedDisruption = { ...item, source: "idfm", citywayNetworkId: null, tumNetworkHint: "IDFM" };
++    const users = await fetchFavoriteUsersForRoutes(supabase, "IDFM", item.routeIds, true);
++    fresh();
++    const sent = users.size ? await notifyUsers(supabase, users, "IDFM", disruption, item.lineNumbers.join(", ")) : 0;
++    await markSeen(supabase, disruption, "IDFM", users.size > 0);
++    notified += sent;
++    newCount++;
++  }
++  return { newCount, notified, seeded: true, observed: snapshot.disruptions.length };
++}
++
++async function processAuthorizedIDFMSource(req: Request, supabase: ReturnType<typeof createClient>, gtfs: GTFSNotificationResolver) {
++  const secret = req.headers.get("x-idfm-traffic-secret");
++  if (!secret || secret.length > 128) return { newCount: 0, notified: 0, skipped: "unauthorized" };
++  const { data, error } = await supabase.rpc("idfm_traffic_invocation_allowed", { p_secret: secret });
++  if (error) throw new Error("IDFM traffic invocation validation unavailable");
++  if (data !== true) return { newCount: 0, notified: 0, skipped: "unauthorized" };
++  return processIDFMSource(supabase, gtfs);
++}
++
+ // ─── Handler ─────────────────────────────────────────────────────────────────
+ 
+ Deno.serve(async (req) => {
+@@ -1262,6 +1342,9 @@
+     try {
+       const externalId = url.searchParams.get("external_id");
+       const source = (url.searchParams.get("source") ?? "oisemob") as Source;
++      if (!["oisemob", "ametis", "ilevia"].includes(source)) {
++        return new Response(JSON.stringify({ error: "unsupported_replay_source" }), { status: 400 });
++      }
+       if (!externalId) {
+         return new Response(JSON.stringify({ error: "external_id required" }), {
+           status: 400,
+@@ -1555,6 +1638,11 @@
+     }
+   }
+ 
++  // Start IDFM independently of the other providers' network calls.
++  const idfmPending = processAuthorizedIDFMSource(req, supabase, gtfs).catch(error => {
++    console.error("IDFM traffic notifications failed:", error instanceof Error ? error.message : "unavailable");
++    return { newCount: 0, notified: 0, error: "idfm_unavailable" };
++  });
+   try {
+     const [oise, ametis, ilevia, citywayMap, ametisNetworkId, ileviaNetworkId] =
+       await Promise.all([
+@@ -1580,28 +1668,35 @@
+       `📦 Oise Mob=${oise.length}, Amétis=${ametis.length}, Ilévia=${ilevia.length}, cityway nets=${citywayMap.size}, KEOL=${ametisNetworkId}, ILE=${ileviaNetworkId}`
+     );
+ 
+-    const oiseResult = await processSource(supabase, "oisemob", oise, citywayMap, hints, gtfs);
+-    const ametisResult = await processSource(supabase, "ametis", ametis, citywayMap, hints, gtfs);
+-    const ileviaResult = await processSource(supabase, "ilevia", ilevia, citywayMap, hints, gtfs);
++    // Provider failures remain isolated. IDFM failures are visible to cron and
++    // never turn into an empty successful seed or a fallback to legacy SQL.
++    const [oiseResult, ametisResult, ileviaResult, idfmResult] = await Promise.all([
++      processSource(supabase, "oisemob", oise, citywayMap, hints, gtfs),
++      processSource(supabase, "ametis", ametis, citywayMap, hints, gtfs),
++      processSource(supabase, "ilevia", ilevia, citywayMap, hints, gtfs),
++      idfmPending,
++    ]);
+ 
+     const summary = {
+       oisemob: oiseResult,
+       ametis: ametisResult,
+       ilevia: ileviaResult,
++      idfm: idfmResult,
+       totals: {
+-        new: oiseResult.newCount + ametisResult.newCount + ileviaResult.newCount,
++        new: oiseResult.newCount + ametisResult.newCount + ileviaResult.newCount + idfmResult.newCount,
+         notified:
+-          oiseResult.notified + ametisResult.notified + ileviaResult.notified,
++          oiseResult.notified + ametisResult.notified + ileviaResult.notified + idfmResult.notified,
+       },
+     };
+     console.log("✅ notify-line-disruptions", JSON.stringify(summary));
+ 
+     return new Response(JSON.stringify(summary), {
+-      status: 200,
++      status: "error" in idfmResult ? 503 : 200,
+       headers: { "Content-Type": "application/json" },
+     });
+   } catch (e) {
+     console.error("fatal:", e);
++    await idfmPending;
+     return new Response(JSON.stringify({ error: String(e) }), {
+       status: 500,
+       headers: { "Content-Type": "application/json" },

@@ -1,0 +1,37 @@
+[
+  {
+    "name": "notify-trip-cancellation",
+    "version_before": 52,
+    "version_after": 53,
+    "status": "ACTIVE",
+    "verify_jwt": true
+  },
+  {
+    "name": "notify-trip-delay",
+    "version_before": 41,
+    "version_after": 42,
+    "status": "ACTIVE",
+    "verify_jwt": true
+  },
+  {
+    "name": "notify-bus-approaching",
+    "version_before": 46,
+    "version_after": 47,
+    "status": "ACTIVE",
+    "verify_jwt": true
+  },
+  {
+    "name": "notify-line-disruptions",
+    "version_before": 49,
+    "version_after": 50,
+    "status": "ACTIVE",
+    "verify_jwt": true
+  },
+  {
+    "name": "notify-network-banner-alert",
+    "version_before": 47,
+    "version_after": 48,
+    "status": "ACTIVE",
+    "verify_jwt": true
+  }
+]

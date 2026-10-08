@@ -1,0 +1,3 @@
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -workspace /Users/weibel/Downloads/TUM/TUM.xcworkspace -scheme TUM -configuration Debug -sdk iphonesimulator -destination id=BBAFF7A1-6DF0-49CC-BDAC-82D7D0EADF84 -derivedDataPath /Volumes/KINGSTON/busconnect-idfm-derived-20261007 CODE_SIGNING_ALLOWED=NO build
+
+** BUILD SUCCEEDED **

@@ -1,0 +1,169 @@
+{
+  "Siri": {
+    "ServiceDelivery": {
+      "ResponseTimestamp": "2026-09-27T02:49:53.112Z",
+      "ProducerRef": "IVTR_HET",
+      "ResponseMessageIdentifier": "IVTR_HET:ResponseMessage:2b4d334b-eb7f-422a-bfac-c1258cd6625b:LOC:",
+      "StopMonitoringDelivery": [
+        {
+          "ResponseTimestamp": "2026-09-27T02:49:53.114Z",
+          "Version": "2.0",
+          "Status": "true",
+          "MonitoredStopVisit": [
+            {
+              "RecordedAtTime": "2026-09-27T02:30:44.184Z",
+              "ItemIdentifier": "MeC_Bus_PC:Item::20260926.42.PALS.IDFM.C01413.R.EXP.50114135.1008:LOC",
+              "MonitoringRef": {
+                "value": "STIF:StopPoint:Q:28394:"
+              },
+              "MonitoredVehicleJourney": {
+                "LineRef": {
+                  "value": "STIF:Line::C01413:"
+                },
+                "OperatorRef": {
+                  "value": "MeC_Bus_PC:Operator::100:"
+                },
+                "FramedVehicleJourneyRef": {
+                  "DataFrameRef": {
+                    "value": "any"
+                  },
+                  "DatedVehicleJourneyRef": "MeC_Bus_PC:VehicleJourney::20260926.42.R.C01413:LOC"
+                },
+                "DirectionName": [
+                  {
+                    "value": "Circulaire intérieure"
+                  }
+                ],
+                "DestinationRef": {
+                  "value": "STIF:StopPoint:Q:479504:"
+                },
+                "DestinationName": [
+                  {
+                    "value": "Gare de l'Est"
+                  }
+                ],
+                "VehicleJourneyName": [],
+                "JourneyNote": [],
+                "MonitoredCall": {
+                  "StopPointName": [
+                    {
+                      "value": "Saint-Gilles - Chemin Vert"
+                    }
+                  ],
+                  "VehicleAtStop": false,
+                  "DestinationDisplay": [
+                    {
+                      "value": "Barbes"
+                    }
+                  ],
+                  "ExpectedDepartureTime": "2026-09-27T02:32:33.000Z",
+                  "DepartureStatus": "onTime",
+                  "ArrivalStatus": ""
+                },
+                "TrainNumbers": {
+                  "TrainNumberRef": []
+                },
+                "VehicleFeatureRef": [],
+                "DirectionRef": {
+                  "value": "Retour"
+                },
+                "DestinationShortName": [
+                  {
+                    "value": "Circulaire Int"
+                  }
+                ]
+              }
+            },
+            {
+              "RecordedAtTime": "2026-09-27T02:29:02.902Z",
+              "ItemIdentifier": "MeC_Bus_PC:Item::20260926.43.PALS.IDFM.C01413.R.EXP.50114135.1008:LOC",
+              "MonitoringRef": {
+                "value": "STIF:StopPoint:Q:28394:"
+              },
+              "MonitoredVehicleJourney": {
+                "LineRef": {
+                  "value": "STIF:Line::C01413:"
+                },
+                "OperatorRef": {
+                  "value": "MeC_Bus_PC:Operator::100:"
+                },
+                "FramedVehicleJourneyRef": {
+                  "DataFrameRef": {
+                    "value": "any"
+                  },
+                  "DatedVehicleJourneyRef": "MeC_Bus_PC:VehicleJourney::20260926.43.R.C01413:LOC"
+                },
+                "DirectionName": [
+                  {
+                    "value": "Circulaire intérieure"
+                  }
+                ],
+                "DestinationRef": {
+                  "value": "STIF:StopPoint:Q:479504:"
+                },
+                "DestinationName": [
+                  {
+                    "value": "Gare de l'Est"
+                  }
+                ],
+                "VehicleJourneyName": [],
+                "JourneyNote": [],
+                "MonitoredCall": {
+                  "StopPointName": [
+                    {
+                      "value": "Saint-Gilles - Chemin Vert"
+                    }
+                  ],
+                  "VehicleAtStop": false,
+                  "DestinationDisplay": [
+                    {
+                      "value": "Circulaire Int"
+                    }
+                  ],
+                  "ExpectedDepartureTime": "2026-09-27T02:46:39.000Z",
+                  "DepartureStatus": "onTime",
+                  "ArrivalStatus": ""
+                },
+                "TrainNumbers": {
+                  "TrainNumberRef": []
+                },
+                "VehicleFeatureRef": [],
+                "DirectionRef": {
+                  "value": "Retour"
+                },
+                "DestinationShortName": [
+                  {
+                    "value": "Circulaire Int"
+                  }
+                ]
+              }
+            }
+          ],
+          "StopLineNotice": [],
+          "ServiceException": [
+            {
+              "RecordedAtTime": "2026-09-27T04:32:39.118Z",
+              "StopPointRef": {
+                "value": "STIF:StopPoint:Q:28394:"
+              },
+              "LineRef": {
+                "value": "STIF:Line::C01122:"
+              },
+              "DirectionRef": {
+                "value": "Retour"
+              },
+              "Notice": [
+                {
+                  "value": "SERVICE\nNON COMMENCE"
+                }
+              ],
+              "ServiceStatus": {
+                "value": "beforeFirstJourney"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

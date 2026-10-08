@@ -1,0 +1,549 @@
+{
+  "checkedAt": "2026-10-07T23:35:45Z",
+  "queries": [
+    {
+      "path": "/health",
+      "method": "GET",
+      "milliseconds": 36,
+      "status": 200
+    },
+    {
+      "path": "/v1/networks/IDFM/stops?version=c0d98d36fae57165933c5fd7b82ffa9ddb76eccca5dc00d4995773f64b192dd0&limit=1000",
+      "method": "GET",
+      "milliseconds": 13096,
+      "status": 200
+    },
+    {
+      "path": "/v1/networks/IDFM/trip?version=c0d98d36fae57165933c5fd7b82ffa9ddb76eccca5dc00d4995773f64b192dd0&trip_id=IDFM%3ARCPLAINESAINTDENIS%3A50163849",
+      "method": "GET",
+      "milliseconds": 53,
+      "status": 200
+    },
+    {
+      "path": "/v1/networks/IDFM/trip?version=c0d98d36fae57165933c5fd7b82ffa9ddb76eccca5dc00d4995773f64b192dd0&trip_id=IDFM%3ARATP%3ACOU_RATP_02JOCAMELIA4_2026_Daup01Nat221-22",
+      "method": "GET",
+      "milliseconds": 38,
+      "status": 200
+    },
+    {
+      "path": "/v1/networks/IDFM/trip?version=c0d98d36fae57165933c5fd7b82ffa9ddb76eccca5dc00d4995773f64b192dd0&trip_id=IDFM%3ATN%3ASNCF%3A0359add1-49d1-40c8-aaf5-72e2bf2660fc",
+      "method": "GET",
+      "milliseconds": 39,
+      "status": 200
+    },
+    {
+      "path": "/v1/networks/IDFM/trip?version=c0d98d36fae57165933c5fd7b82ffa9ddb76eccca5dc00d4995773f64b192dd0&trip_id=IDFM%3ATN%3ASNCF%3A0054cf1c-36f3-4daf-8fdb-1b83547565da",
+      "method": "GET",
+      "milliseconds": 33,
+      "status": 200
+    },
+    {
+      "path": "/v1/networks/IDFM/trip?version=c0d98d36fae57165933c5fd7b82ffa9ddb76eccca5dc00d4995773f64b192dd0&trip_id=IDFM%3ARATP%3ACOU_RATP_011LAJ01L-Ma-Me-J14T012026_254_545818641",
+      "method": "GET",
+      "milliseconds": 46,
+      "status": 200
+    },
+    {
+      "path": "/v1/networks/STAR/stops?version=6db36f2cf1463554b3d8598aee2be75735e8ff52c6cb9a26b74e43281788f71c&query=Rosa+Parks&limit=5",
+      "method": "GET",
+      "milliseconds": 1711,
+      "status": 200
+    },
+    {
+      "path": "/v1/networks/tbm/stops?version=49d9e162bc3087bcc93630b095fce9daa5425c7d329fb34ff85d6266fff8908a&query=Avenue+Gambetta&limit=5",
+      "method": "GET",
+      "milliseconds": 3618,
+      "status": 200
+    },
+    {
+      "path": "/geography/source.json",
+      "method": "GET",
+      "milliseconds": 26,
+      "status": 200
+    },
+    {
+      "path": "/geography/",
+      "method": "GET",
+      "milliseconds": 24,
+      "status": 200
+    },
+    {
+      "path": "/geography/municipalities-2026.sqlite.gz",
+      "method": "HEAD",
+      "milliseconds": 26,
+      "status": 200
+    },
+    {
+      "path": "/v1/networks",
+      "method": "GET",
+      "milliseconds": 26,
+      "status": 200
+    },
+    {
+      "path": "/v1/networks?idfm_static=1",
+      "method": "GET",
+      "milliseconds": 42,
+      "status": 200
+    },
+    {
+      "path": "/status.json",
+      "method": "GET",
+      "milliseconds": 33,
+      "status": 200
+    }
+  ],
+  "status": "passed",
+  "examples": [
+    {
+      "network": "IDFM",
+      "label": "catalogue1000",
+      "count": 1000,
+      "cities": [
+        "Ablon-sur-Seine",
+        "Achères",
+        "Aigremont",
+        "Alfortville",
+        "Allainville",
+        "Amponville",
+        "Angerville",
+        "Antony",
+        "Argenteuil",
+        "Asnières-sur-Oise",
+        "Asnières-sur-Seine",
+        "Athis-Mons",
+        "Aubergenville",
+        "Aubervilliers",
+        "Aulnay-sous-Bois",
+        "Auvers-sur-Oise",
+        "Bagneaux-sur-Loing",
+        "Bagneux",
+        "Bailly",
+        "Ballancourt-sur-Essonne",
+        "Barbizon",
+        "Berville",
+        "Bessancourt",
+        "Beynes",
+        "Bezons",
+        "Bièvres",
+        "Bois-Colombes",
+        "Bondy",
+        "Bonneuil-sur-Marne",
+        "Bouffémont",
+        "Bougival",
+        "Boulogne-Billancourt",
+        "Brie-Comte-Robert",
+        "Brunoy",
+        "Bry-sur-Marne",
+        "Brétigny-sur-Orge",
+        "Buchelay",
+        "Bures-sur-Yvette",
+        "Carrières-sous-Poissy",
+        "Carrières-sur-Seine",
+        "Cesson",
+        "Chamigny",
+        "Champigny-sur-Marne",
+        "Champs-sur-Marne",
+        "Chaville",
+        "Chelles",
+        "Chennevières-sur-Marne",
+        "Chevilly-Larue",
+        "Choisy-le-Roi",
+        "Combs-la-Ville",
+        "Conflans-Sainte-Honorine",
+        "Corbeil-Essonnes",
+        "Corbreuse",
+        "Cormeilles-en-Parisis",
+        "Coulommes",
+        "Coulommiers",
+        "Courbevoie",
+        "Courtry",
+        "Croissy-Beaubourg",
+        "Croissy-sur-Seine",
+        "Deuil-la-Barre",
+        "Drancy",
+        "Dugny",
+        "Eaubonne",
+        "Enghien-les-Bains",
+        "Ermont",
+        "Fontainebleau",
+        "Fontenay-aux-Roses",
+        "Fontenay-en-Parisis",
+        "Forges-les-Bains",
+        "Fosses",
+        "Fouju",
+        "Fresnes",
+        "Gambais",
+        "Garges-lès-Gonesse",
+        "Gastins",
+        "Gazeran",
+        "Gennevilliers",
+        "Gentilly",
+        "Gif-sur-Yvette",
+        "Gonesse",
+        "Goussainville",
+        "Gretz-Armainvilliers",
+        "Guiry-en-Vexin",
+        "Guyancourt",
+        "Herblay-sur-Seine",
+        "Hermeray",
+        "Houilles",
+        "Igny",
+        "Issy-les-Moulineaux",
+        "Joinville-le-Pont",
+        "Jouy-en-Josas",
+        "La Ferté-sous-Jouarre",
+        "La Queue-les-Yvelines",
+        "Lagny-sur-Marne",
+        "Lardy",
+        "Le Blanc-Mesnil",
+        "Le Bourget",
+        "Le Chesnay-Rocquencourt",
+        "Le Mée-sur-Seine",
+        "Le Pecq",
+        "Le Perray-en-Yvelines",
+        "Le Perreux-sur-Marne",
+        "Le Plessis-Bouchard",
+        "Le Raincy",
+        "Le Thillay",
+        "Le Tremblay-sur-Mauldre",
+        "Le Vésinet",
+        "Les Clayes-sous-Bois",
+        "Les Mureaux",
+        "Les Pavillons-sous-Bois",
+        "Levallois-Perret",
+        "Limay",
+        "Limeil-Brévannes",
+        "Limetz-Villez",
+        "Maffliers",
+        "Maisons-Alfort",
+        "Malakoff",
+        "Marly-la-Ville",
+        "Marly-le-Roi",
+        "Massy",
+        "Meaux",
+        "Melun",
+        "Mennecy",
+        "Meudon",
+        "Mitry-Mory",
+        "Moissy-Cramayel",
+        "Montereau-Fault-Yonne",
+        "Montereau-sur-le-Jard",
+        "Montgeron",
+        "Montigny-sur-Loing",
+        "Montmagny",
+        "Montreuil",
+        "Montrouge",
+        "Montévrain",
+        "Moret-Loing-et-Orvanne",
+        "Mousseaux-sur-Seine",
+        "Moussy-le-Neuf",
+        "Méry-sur-Marne",
+        "Mézy-sur-Seine",
+        "Nanterre",
+        "Neuilly-Plaisance",
+        "Neuilly-sur-Marne",
+        "Noiseau",
+        "Noisy-le-Sec",
+        "Noyen-sur-Seine",
+        "Orgerus",
+        "Orgeval",
+        "Ormesson-sur-Marne",
+        "Orsay",
+        "Palaiseau",
+        "Pantin",
+        "Paris",
+        "Plaisir",
+        "Pontoise",
+        "Porcheville",
+        "Puiselet-le-Marais",
+        "Puiseux-en-France",
+        "Rambouillet",
+        "Roissy-en-Brie",
+        "Roissy-en-France",
+        "Romainville",
+        "Rosny-sous-Bois",
+        "Rueil-Malmaison",
+        "Réau",
+        "Saint-Cyr-l'École",
+        "Saint-Denis",
+        "Saint-Fargeau-Ponthierry",
+        "Saint-Germain-en-Laye",
+        "Saint-Gratien",
+        "Saint-Mandé",
+        "Saint-Maur-des-Fossés",
+        "Saint-Michel-sur-Orge",
+        "Saint-Rémy-lès-Chevreuse",
+        "Sainte-Geneviève-des-Bois",
+        "Samoreau",
+        "Sannois",
+        "Sarcelles",
+        "Sartrouville",
+        "Savigny-le-Temple",
+        "Savigny-sur-Orge",
+        "Sevran",
+        "Soisy-sous-Montmorency",
+        "Sucy-en-Brie",
+        "Sèvres",
+        "Thiais",
+        "Thorigny-sur-Marne",
+        "Trappes",
+        "Tremblay-en-France",
+        "Triel-sur-Seine",
+        "Valenton",
+        "Vanves",
+        "Vauhallan",
+        "Vaujours",
+        "Vaux-le-Pénil",
+        "Verneuil-sur-Seine",
+        "Vernouillet",
+        "Verrières-le-Buisson",
+        "Versailles",
+        "Vigneux-sur-Seine",
+        "Villecresnes",
+        "Villejuif",
+        "Villemomble",
+        "Villeneuve-Saint-Georges",
+        "Villeneuve-la-Garenne",
+        "Villeneuve-le-Roi",
+        "Villennes-sur-Seine",
+        "Villepinte",
+        "Viroflay",
+        "Vulaines-sur-Seine",
+        "Vélizy-Villacoublay",
+        "Yerres",
+        "Élancourt",
+        "Émerainville",
+        "Épinay-sur-Seine",
+        "Épône",
+        "Éragny-sur-Oise",
+        "Étréchy",
+        "Évry-Courcouronnes"
+      ],
+      "examples": [
+        {
+          "stop_id": "IDFM:31481",
+          "name": "1 Route Nationale",
+          "city": "La Queue-les-Yvelines"
+        },
+        {
+          "stop_id": "IDFM:31482",
+          "name": "1 Route Nationale",
+          "city": "La Queue-les-Yvelines"
+        },
+        {
+          "stop_id": "IDFM:63978",
+          "name": "1 Route Nationale",
+          "city": "La Queue-les-Yvelines"
+        }
+      ]
+    },
+    {
+      "network": "IDFM",
+      "label": "bus",
+      "count": 17,
+      "cities": [
+        "Aubervilliers",
+        "Paris"
+      ],
+      "examples": [
+        {
+          "stop_id": "IDFM:36330",
+          "name": "André Karman",
+          "city": "Aubervilliers"
+        },
+        {
+          "stop_id": "IDFM:40025",
+          "name": "Villebois - Mareuil",
+          "city": "Aubervilliers"
+        },
+        {
+          "stop_id": "IDFM:483908",
+          "name": "Aimé Césaire",
+          "city": "Aubervilliers"
+        }
+      ]
+    },
+    {
+      "network": "IDFM",
+      "label": "metro",
+      "count": 25,
+      "cities": [
+        "Paris"
+      ],
+      "examples": [
+        {
+          "stop_id": "IDFM:22111",
+          "name": "Porte Dauphine",
+          "city": "Paris"
+        },
+        {
+          "stop_id": "IDFM:22109",
+          "name": "Victor Hugo",
+          "city": "Paris"
+        },
+        {
+          "stop_id": "IDFM:463043",
+          "name": "Charles de Gaulle - Étoile",
+          "city": "Paris"
+        }
+      ]
+    },
+    {
+      "network": "IDFM",
+      "label": "rer",
+      "count": 22,
+      "cities": [
+        "Boissy-Saint-Léger",
+        "Fontenay-sous-Bois",
+        "Houilles",
+        "Joinville-le-Pont",
+        "Maisons-Laffitte",
+        "Nanterre",
+        "Nogent-sur-Marne",
+        "Paris",
+        "Poissy",
+        "Puteaux",
+        "Saint-Germain-en-Laye",
+        "Saint-Maur-des-Fossés",
+        "Sartrouville",
+        "Sucy-en-Brie",
+        "Vincennes"
+      ],
+      "examples": [
+        {
+          "stop_id": "IDFM:monomodalStopPlace:47874",
+          "name": "Poissy",
+          "city": "Poissy"
+        },
+        {
+          "stop_id": "IDFM:monomodalStopPlace:47915",
+          "name": "Achères Grand Cormier",
+          "city": "Saint-Germain-en-Laye"
+        },
+        {
+          "stop_id": "IDFM:monomodalStopPlace:473109",
+          "name": "Maisons-Laffitte",
+          "city": "Maisons-Laffitte"
+        }
+      ]
+    },
+    {
+      "network": "IDFM",
+      "label": "train",
+      "count": 11,
+      "cities": [
+        "Enghien-les-Bains",
+        "Ermont",
+        "Franconville",
+        "Paris",
+        "Pierrelaye",
+        "Pontoise",
+        "Saint-Ouen-l'Aumône",
+        "Épinay-sur-Seine"
+      ],
+      "examples": [
+        {
+          "stop_id": "IDFM:monomodalStopPlace:44411",
+          "name": "Pontoise",
+          "city": "Pontoise"
+        },
+        {
+          "stop_id": "IDFM:monomodalStopPlace:47599",
+          "name": "Saint-Ouen-l'Aumône",
+          "city": "Saint-Ouen-l'Aumône"
+        },
+        {
+          "stop_id": "IDFM:monomodalStopPlace:43150",
+          "name": "Saint-Ouen-l'Aumône Liesse",
+          "city": "Saint-Ouen-l'Aumône"
+        }
+      ]
+    },
+    {
+      "network": "IDFM",
+      "label": "tram",
+      "count": 37,
+      "cities": [
+        "Asnières-sur-Seine",
+        "Bobigny",
+        "Drancy",
+        "Gennevilliers",
+        "L'Île-Saint-Denis",
+        "La Courneuve",
+        "Noisy-le-Sec",
+        "Saint-Denis",
+        "Villeneuve-la-Garenne"
+      ],
+      "examples": [
+        {
+          "stop_id": "IDFM:23310",
+          "name": "Gare de Noisy-le-Sec",
+          "city": "Noisy-le-Sec"
+        },
+        {
+          "stop_id": "IDFM:23311",
+          "name": "Petit Noisy",
+          "city": "Noisy-le-Sec"
+        },
+        {
+          "stop_id": "IDFM:22264",
+          "name": "Pont de Bondy",
+          "city": "Noisy-le-Sec"
+        }
+      ]
+    },
+    {
+      "network": "STAR",
+      "label": "Rosa Parks",
+      "count": 3,
+      "cities": [
+        "Chantepie",
+        "Rennes"
+      ],
+      "examples": [
+        {
+          "stop_id": "7-1569",
+          "name": "Collège Rosa Parks",
+          "city": "Rennes"
+        },
+        {
+          "stop_id": "7-3028",
+          "name": "Rosa Parks",
+          "city": "Chantepie"
+        },
+        {
+          "stop_id": "7-3043",
+          "name": "Rosa Parks",
+          "city": "Chantepie"
+        }
+      ]
+    },
+    {
+      "network": "tbm",
+      "label": "Avenue Gambetta",
+      "count": 5,
+      "cities": [
+        "Mérignac"
+      ],
+      "examples": [
+        {
+          "stop_id": "135",
+          "name": "Avenue Gambetta",
+          "city": "Mérignac"
+        },
+        {
+          "stop_id": "282",
+          "name": "Avenue Gambetta",
+          "city": "Mérignac"
+        },
+        {
+          "stop_id": "3212",
+          "name": "Avenue Gambetta",
+          "city": "Mérignac"
+        }
+      ]
+    }
+  ],
+  "referenceVersion": "2026",
+  "nextIDFMUpdate": "2026-10-08T16:52:28.071Z"
+}

@@ -1,0 +1,193 @@
+{
+  "checkedAt": "2026-10-07T16:28:45.895Z",
+  "source": "isolated snapshot, version-pinned queryApi; no production registry mutation",
+  "version": "c0d98d36fae57165933c5fd7b82ffa9ddb76eccca5dc00d4995773f64b192dd0",
+  "snapshotBytes": 2959417344,
+  "counts": {
+    "agency": 63,
+    "routes": 2026,
+    "stops": 53445,
+    "trips": 557448,
+    "stop_times": 12382509,
+    "calendar": 1092,
+    "calendar_dates": 2914,
+    "shapes": 3476662
+  },
+  "capturedRealtimeAt": "2026-10-07T16:00:12.713229+00:00",
+  "scope": "Identity, service calendars, exact stop occurrence and scheduled-event consistency against captured public RT; this does not certify realtime freshness at later display time.",
+  "modes": [
+    {
+      "mode": "bus",
+      "routeId": "IDFM:C01680",
+      "routeType": 3,
+      "sampleFeedTimestamp": "2026-10-07T15:59:07.000Z",
+      "uniqueTrips": 1,
+      "activeCalendars": 1,
+      "exactStopSequenceMatches": 6,
+      "verifiedEvents": 12,
+      "minDelaySeconds": 12,
+      "maxDelaySeconds": 12,
+      "firstTripStops": 17,
+      "firstShapePointsPage": 118,
+      "shapeHasMore": false
+    },
+    {
+      "mode": "metro",
+      "routeId": "IDFM:C01372",
+      "routeType": 1,
+      "sampleFeedTimestamp": "2026-10-07T15:59:07.000Z",
+      "uniqueTrips": 2,
+      "activeCalendars": 2,
+      "exactStopSequenceMatches": 6,
+      "verifiedEvents": 12,
+      "minDelaySeconds": -42,
+      "maxDelaySeconds": 42,
+      "firstTripStops": 25,
+      "firstShapePointsPage": 186,
+      "shapeHasMore": false
+    },
+    {
+      "mode": "rer",
+      "routeId": "IDFM:C01742",
+      "routeType": 2,
+      "sampleFeedTimestamp": "2026-10-07T15:59:07.000Z",
+      "uniqueTrips": 1,
+      "activeCalendars": 1,
+      "exactStopSequenceMatches": 6,
+      "verifiedEvents": 12,
+      "minDelaySeconds": 89,
+      "maxDelaySeconds": 89,
+      "firstTripStops": 22,
+      "firstShapePointsPage": 540,
+      "shapeHasMore": false
+    },
+    {
+      "mode": "train",
+      "routeId": "IDFM:C01737",
+      "routeType": 2,
+      "sampleFeedTimestamp": "2026-10-07T15:59:07.000Z",
+      "uniqueTrips": 1,
+      "activeCalendars": 1,
+      "exactStopSequenceMatches": 6,
+      "verifiedEvents": 11,
+      "minDelaySeconds": 0,
+      "maxDelaySeconds": 0,
+      "firstTripStops": 11,
+      "firstShapePointsPage": 274,
+      "shapeHasMore": false
+    },
+    {
+      "mode": "tram",
+      "routeId": "IDFM:C01389",
+      "routeType": 0,
+      "sampleFeedTimestamp": "2026-10-07T15:59:07.000Z",
+      "uniqueTrips": 1,
+      "activeCalendars": 1,
+      "exactStopSequenceMatches": 6,
+      "verifiedEvents": 12,
+      "minDelaySeconds": 127,
+      "maxDelaySeconds": 127,
+      "firstTripStops": 37,
+      "firstShapePointsPage": 368,
+      "shapeHasMore": false
+    }
+  ],
+  "timings": [
+    {
+      "resource": "routes",
+      "milliseconds": 9.2
+    },
+    {
+      "resource": "agencies",
+      "milliseconds": 3.5
+    },
+    {
+      "resource": "route",
+      "milliseconds": 0.7
+    },
+    {
+      "resource": "trip",
+      "milliseconds": 9.1
+    },
+    {
+      "resource": "trip-service",
+      "milliseconds": 2.5
+    },
+    {
+      "resource": "shape",
+      "milliseconds": 3.1
+    },
+    {
+      "resource": "route",
+      "milliseconds": 0.7
+    },
+    {
+      "resource": "trip",
+      "milliseconds": 8.8
+    },
+    {
+      "resource": "trip-service",
+      "milliseconds": 1
+    },
+    {
+      "resource": "trip",
+      "milliseconds": 5.9
+    },
+    {
+      "resource": "trip-service",
+      "milliseconds": 1.1
+    },
+    {
+      "resource": "shape",
+      "milliseconds": 2.5
+    },
+    {
+      "resource": "route",
+      "milliseconds": 0.5
+    },
+    {
+      "resource": "trip",
+      "milliseconds": 3.3
+    },
+    {
+      "resource": "trip-service",
+      "milliseconds": 0.9
+    },
+    {
+      "resource": "shape",
+      "milliseconds": 3.2
+    },
+    {
+      "resource": "route",
+      "milliseconds": 0.6
+    },
+    {
+      "resource": "trip",
+      "milliseconds": 2.3
+    },
+    {
+      "resource": "trip-service",
+      "milliseconds": 0.8
+    },
+    {
+      "resource": "shape",
+      "milliseconds": 3.3
+    },
+    {
+      "resource": "route",
+      "milliseconds": 0.6
+    },
+    {
+      "resource": "trip",
+      "milliseconds": 9
+    },
+    {
+      "resource": "trip-service",
+      "milliseconds": 1.6
+    },
+    {
+      "resource": "shape",
+      "milliseconds": 3.5
+    }
+  ]
+}

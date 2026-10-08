@@ -1,0 +1,64 @@
+{
+  "baseURL": "https://gtfs.busconnect.fr",
+  "status": "PASS",
+  "networkId": "STAR",
+  "version": "a9b2370796b50cce846a3fdce3fbbbd83870bcbab02cfcc8aee5877c8efe6511",
+  "routeId": "7-0001",
+  "tripId": "6_MARDI-17818890",
+  "serviceDate": "2026-10-06",
+  "batchStopCount": 41,
+  "associationCount": 113,
+  "boundsStopCount": 1802,
+  "searchResults": 17,
+  "requests": [
+    {
+      "endpoint": "/v1/networks",
+      "responseBytes": 558,
+      "elapsedSeconds": 0.146
+    },
+    {
+      "endpoint": "/v1/networks/STAR/routes",
+      "responseBytes": 43561,
+      "elapsedSeconds": 1.405
+    },
+    {
+      "endpoint": "/v1/networks/STAR/trips",
+      "responseBytes": 72976,
+      "elapsedSeconds": 0.07
+    },
+    {
+      "endpoint": "/v1/networks/STAR/trip",
+      "responseBytes": 15458,
+      "elapsedSeconds": 0.032
+    },
+    {
+      "endpoint": "/v1/networks/STAR/stop-routes-batch",
+      "responseBytes": 32794,
+      "elapsedSeconds": 0.095
+    },
+    {
+      "endpoint": "/v1/networks/STAR/stop-routes",
+      "responseBytes": 1516,
+      "elapsedSeconds": 0.054
+    },
+    {
+      "endpoint": "/v1/networks/STAR/stop-bounds",
+      "responseBytes": 290,
+      "elapsedSeconds": 0.052
+    },
+    {
+      "endpoint": "/v1/networks/STAR/stop-search",
+      "responseBytes": 4991,
+      "elapsedSeconds": 0.072
+    },
+    {
+      "endpoint": "/v1/networks/STAR/stop-routes-batch",
+      "responseBytes": 32794,
+      "elapsedSeconds": 0.031
+    }
+  ],
+  "limitations": [
+    "Read-only functional smoke, not a concurrent-user or billing benchmark",
+    "Cache identity is checked; this does not prove requests reached different server processes"
+  ]
+}
